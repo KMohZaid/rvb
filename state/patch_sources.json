@@ -59,7 +59,7 @@
     "blocked": false,
     "host": "github",
     "repo": "ImNoammm/Noams-Morphe-Patches",
-    "stable": "",
+    "stable": "v1.6.1",
     "stable_date": "2026-12-03T13:05:04Z"
   },
   "MorpheApp/morphe-patches": {
@@ -140,7 +140,7 @@
     "blocked": false,
     "host": "github",
     "repo": "SatanMerde/D-moniakPatches",
-    "stable": "",
+    "stable": "v1.73.1",
     "stable_date": "2026-11-11T17:14:38Z"
   },
   "Smart123s/morphe-patches": {
@@ -158,7 +158,7 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushFacebook",
-    "stable": "",
+    "stable": "v0.27.0",
     "stable_date": "2026-12-06T14:21:19Z"
   },
   "SysAdminDoc/HushGram": {
@@ -257,7 +257,7 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "",
+    "stable": "v1.63.2",
     "stable_date": "2026-12-09T13:15:45Z"
   },
   "andrewliang25/morphe-patches": {
@@ -266,7 +266,7 @@
     "blocked": false,
     "host": "github",
     "repo": "andrewliang25/morphe-patches",
-    "stable": "",
+    "stable": "v4.3.0",
     "stable_date": "2026-12-05T11:22:23Z"
   },
   "arandomhooman/hoomans-morphe-patches": {
@@ -284,7 +284,7 @@
     "blocked": false,
     "host": "github",
     "repo": "balu100/GoogleDialerEnableCallRecording",
-    "stable": "",
+    "stable": "v1.2.0",
     "stable_date": "2026-12-08T18:40:10Z"
   },
   "bearinmindcat/morphe-patches": {
@@ -320,7 +320,7 @@
     "blocked": false,
     "host": "github",
     "repo": "browzomje/browzomje-patches",
-    "stable": "",
+    "stable": "v1.22.1",
     "stable_date": "2026-12-06T00:24:20Z"
   },
   "bufferk/morphe-patches": {
@@ -338,7 +338,7 @@
     "blocked": false,
     "host": "github",
     "repo": "byehi98/okish-morphe-patches",
-    "stable": "",
+    "stable": "v1.54.0",
     "stable_date": "2026-12-06T12:32:26Z"
   },
   "crimera/piko": {
@@ -365,7 +365,7 @@
     "blocked": false,
     "host": "github",
     "repo": "dh6k/morphe-patches",
-    "stable": "",
+    "stable": "v1.9.0",
     "stable_date": "2026-10-22T16:40:51Z"
   },
   "dhrubonai/morphe-patches": {
@@ -392,7 +392,7 @@
     "blocked": false,
     "host": "github",
     "repo": "dunecache/oyasumi-patches",
-    "stable": "",
+    "stable": "v0.5.3",
     "stable_date": "2026-09-30T21:30:22Z"
   },
   "durgesh0505/chiggi_morphe_patches": {
@@ -473,7 +473,7 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "",
+    "stable": "v1.100.0",
     "stable_date": "2026-12-08T14:18:42Z"
   },
   "hyzor/hyzor-morphe-patches": {
@@ -482,7 +482,7 @@
     "blocked": false,
     "host": "github",
     "repo": "hyzor/hyzor-morphe-patches",
-    "stable": "",
+    "stable": "v1.22.0",
     "stable_date": "2026-12-08T04:02:57Z"
   },
   "hyzor/hyzor-morphe-patchess": {
@@ -500,7 +500,7 @@
     "blocked": false,
     "host": "github",
     "repo": "icysymmetra/tiktok-patches-for-morphe",
-    "stable": "",
+    "stable": "v0.10.0",
     "stable_date": "2026-11-11T21:26:37Z"
   },
   "ineednotitle/Proteus-Patches": {
@@ -509,7 +509,7 @@
     "blocked": false,
     "host": "github",
     "repo": "ineednotitle/Proteus-Patches",
-    "stable": "",
+    "stable": "v2.3.0",
     "stable_date": "2026-11-14T08:27:45Z"
   },
   "instafel/pc-rel": {
@@ -536,7 +536,7 @@
     "blocked": false,
     "host": "github",
     "repo": "jasonwu1994/Gboard-patches",
-    "stable": "",
+    "stable": "v5.0.0",
     "stable_date": "2026-12-09T04:00:01Z"
   },
   "jkennethcarino/adobo": {
@@ -563,7 +563,7 @@
     "blocked": false,
     "host": "github",
     "repo": "kinoosaki/Kinos-Patches",
-    "stable": "",
+    "stable": "v4.1.4",
     "stable_date": "2026-11-21T11:28:49Z"
   },
   "kiraio-moe/Lain-Patches": {
@@ -635,7 +635,7 @@
     "blocked": false,
     "host": "github",
     "repo": "lokesh-sparrow/loki-patches",
-    "stable": "",
+    "stable": "v3.8.1",
     "stable_date": "2026-12-06T12:01:36Z"
   },
   "mich111discord/MightyMichs-Patches": {
@@ -680,7 +680,7 @@
     "blocked": false,
     "host": "github",
     "repo": "newuser7171/telegram-morphe-patches-",
-    "stable": "",
+    "stable": "v1.0.0",
     "stable_date": "2026-09-25T21:48:26Z"
   },
   "pablobaro/pablobaro-morphe-patches": {
@@ -707,7 +707,7 @@
     "blocked": false,
     "host": "codeberg",
     "repo": "raincord/rainXposed",
-    "stable": "",
+    "stable": "1130",
     "stable_date": "2026-09-17T18:20:44+02:00"
   },
   "revenge-mod/revenge-xposed": {
@@ -743,7 +743,7 @@
     "blocked": false,
     "host": "github",
     "repo": "salmanbappi/Quwis-Patches",
-    "stable": "",
+    "stable": "v1.9.33",
     "stable_date": "2026-11-17T19:54:24Z"
   },
   "shaun-the-sheep-patches/morphe-patches": {
@@ -761,7 +761,7 @@
     "blocked": false,
     "host": "github",
     "repo": "spicetify/morphe-patches",
-    "stable": "",
+    "stable": "v1.4.0",
     "stable_date": "2026-12-07T14:29:10Z"
   },
   "springfurst/morphe-patches": {
@@ -779,7 +779,7 @@
     "blocked": false,
     "host": "github",
     "repo": "vortexnode/SBrowserX",
-    "stable": "",
+    "stable": "v1.5.4",
     "stable_date": "2026-12-07T18:48:30Z"
   },
   "wchill/patcheddit": {
