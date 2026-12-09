@@ -914,6 +914,18 @@
       "kinds": [
         "apk"
       ]
+    },
+    "mimo-hoodles-v9.30-arm-v7a": {
+      "hash": "3bf1690fad7a422836006dd4a49276da",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "mimo-hoodles-v9.30-arm64-v8a": {
+      "hash": "b47510569013800db3fe3c3d7c21fff7",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
