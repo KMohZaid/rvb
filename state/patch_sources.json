@@ -1,4 +1,13 @@
 {
+  "AWTMODS/AWT-Morphe": {
+    "beta": "v1.3.0-dev.7",
+    "beta_date": "2026-12-06T08:36:25Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "AWTMODS/AWT-Morphe",
+    "stable": "v1.2.0",
+    "stable_date": "2026-11-29T15:23:26Z"
+  },
   "Akash-Sriram/morphe-google-photos": {
     "beta": "v1.20.0-dev.7",
     "beta_date": "2026-12-06T15:05:47Z",

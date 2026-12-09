@@ -63,6 +63,16 @@
       "tv.twitch.android.app": "ae990bd92ef0f6fb56cab8da0398e711"
     }
   },
+  "awtmods/awt-morphe": {
+    "beta": {
+      "com.getmimo": "a5664cc5bdd64bf085b0805106e87b36",
+      "shared": "41691274dc1b4a9aabfdf5a405cc6970"
+    },
+    "stable": {
+      "com.getmimo": "a5664cc5bdd64bf085b0805106e87b36",
+      "shared": "1af9cdad85c64bfa82c4163302757e19"
+    }
+  },
   "balu100/googledialerenablecallrecording": {
     "beta": {},
     "stable": {
