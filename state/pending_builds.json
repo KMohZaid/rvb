@@ -12,15 +12,15 @@
     }
   },
   "beta": {
-    "Mimo-hoodles": {
-      "reason": "new",
+    "YouTubeMusic-Morphe-Experimental": {
+      "reason": "retry",
       "arches": [
-        "arm-v7a",
-        "arm64-v8a"
+        "arm-v7a"
       ],
-      "attempts": 0,
+      "attempts": 1,
       "parked": false,
-      "cfg": "31dd13f6f73dd2494bbf37cf7f07dc625f12e123"
+      "run": 48225036842,
+      "ts": "2026-12-09T04:26:18Z"
     }
   }
 }
