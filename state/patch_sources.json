@@ -108,8 +108,8 @@
     "stable_date": "2026-06-02T20:22:14Z"
   },
   "RashKash103/sync-up": {
-    "beta": "v1.17.0-dev.10",
-    "beta_date": "2026-12-09T06:05:58Z",
+    "beta": "v1.17.0-dev.11",
+    "beta_date": "2026-12-09T18:40:25Z",
     "blocked": false,
     "host": "github",
     "repo": "RashKash103/sync-up",
