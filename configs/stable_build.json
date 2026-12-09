@@ -484,7 +484,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
   },
   "Mimo-hoodles": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.getmimo",
     "app-name": "Mimo",
     "brand": "hoodles",
@@ -2409,7 +2409,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/microsoft-swiftkey-ai-keyboard/com.touchtype.swiftkey"
   },
   "SyncForReddit-RashKash103": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.laurencedawson.reddit_sync",
     "app-name": "Sync For Reddit",
     "brand": "RashKash103",
@@ -2829,7 +2829,7 @@
     "apkpure-dlurl": "https://apkpure.com/web-video-cast-browser-to-tv-app/com.instantbits.cast.webvideo"
   },
   "WhatsApp-MightyMich": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.whatsapp",
     "app-name": "WhatsApp",
     "brand": "MightyMich",

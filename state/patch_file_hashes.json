@@ -134,6 +134,10 @@
       "shared": "7b70a7b28c6865e35204c69530c650f6"
     }
   },
+  "imxeren/mix-patches": {
+    "beta": {},
+    "stable": {}
+  },
   "instafel/pc-rel": {
     "beta": {},
     "stable": {}
@@ -160,7 +164,7 @@
   "mich111discord/mightymichs-patches": {
     "beta": {},
     "stable": {
-      "com.whatsapp": "7d56c6e73771998543de3c28334d7ce5",
+      "com.whatsapp": "46389d3c1ac3f0c2dee6a6b30afd6de4",
       "shared": "ebdf6acdd01b8316f43f6f5a3eb36bc2"
     }
   },
@@ -207,7 +211,10 @@
   },
   "rashkash103/sync-up": {
     "beta": {},
-    "stable": {}
+    "stable": {
+      "com.laurencedawson.reddit_sync": "4b42160ecd546e0cbec75cb5d42513f7",
+      "shared": "207132fdcf0d5b0c01fed1ffe62e8f88"
+    }
   },
   "shaun-the-sheep-patches/morphe-patches": {
     "beta": {},

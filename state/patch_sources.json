@@ -45,8 +45,8 @@
     "stable_date": "2026-09-30T17:03:44Z"
   },
   "IMXEren/mix-patches": {
-    "beta": "v2.1.0-dev.2",
-    "beta_date": "2026-12-08T17:13:41.575Z",
+    "beta": "v2.1.0-dev.3",
+    "beta_date": "2026-12-09T22:23:21.424Z",
     "blocked": false,
     "host": "gitlab",
     "repo": "IMXEren/mix-patches",
@@ -113,8 +113,8 @@
     "blocked": false,
     "host": "github",
     "repo": "RashKash103/sync-up",
-    "stable": "v1.16.0",
-    "stable_date": "2026-11-28T23:05:42Z"
+    "stable": "v1.17.0",
+    "stable_date": "2026-12-09T22:05:17Z"
   },
   "RookieEnough/De-Vanced": {
     "beta": "v1.6.6-dev.1",
@@ -477,8 +477,8 @@
     "stable_date": "2026-09-27T18:29:23Z"
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.101.1-dev.1",
-    "beta_date": "2026-12-09T18:01:29Z",
+    "beta": "v1.102.0-dev.1",
+    "beta_date": "2026-12-09T20:07:56Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
@@ -653,8 +653,8 @@
     "blocked": false,
     "host": "github",
     "repo": "mich111discord/MightyMichs-Patches",
-    "stable": "v1.20.0",
-    "stable_date": "2026-12-09T17:45:02Z"
+    "stable": "v1.21.0",
+    "stable_date": "2026-12-09T20:56:09Z"
   },
   "murilosimao/swiftkey-patch": {
     "beta": "v0.1.1",
