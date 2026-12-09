@@ -1,1 +1,441 @@
-{}
+{
+  "stable": {
+    "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all": {
+      "hash": "05e2876fa82cb9b57184b099b352ca9c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a": {
+      "hash": "b82730e50724a42e5878212e55c172d8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "imdb-adobo-v9.3.8.109380200-all": {
+      "hash": "ee6d5c395082fd755e9bd39b08e6fdb6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-clone-v6.24.13+v16.0.1.93-allAbis-arm-v7a": {
+      "hash": "c29939fe78b721df9cebfd02945c285a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "hbo-max-ajstrick81-android-tv-v7.9.0.61-all": {
+      "hash": "90cc37cdab355528aa839fc3e71b2d46",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "peacock-ajstrick81-android-tv-v7.10.102-all": {
+      "hash": "ca1de04f9c4c35c19568e1b7b34a887f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "vix-ajstrick81-android-tv-v4.52.0_tv-all": {
+      "hash": "1e4e3e26738aac640dea038721ce63a0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tubi-ajstrick81-android-tv-v10.40.5000-all": {
+      "hash": "c2e75862d1fa96aa002b755973ecded9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "plutotv-ajstrick81-android-tv-v5.66.0-leanback-all": {
+      "hash": "76c16b468cdc9ca814a74593aaa2a665",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "netflix-ajstrick81-android-tv-v13.0.1build25028-arm-v7a": {
+      "hash": "33a2a84e7db251770c3088dee027011b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-heval99-v1.100.59-arm64-v8a": {
+      "hash": "8343b7686779ca99188d28496b2a9fe5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-heval99-v1.100.59-arm-v7a": {
+      "hash": "807411625005631b38cda0e425ecbce6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-prathxm-v4.10.29-googleplay-arm64-v8a": {
+      "hash": "241643deb528fe45bdce55f60c1d972c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "meesho-debakarr-v29.6-arm64-v8a": {
+      "hash": "49ee9d1019e2549aa16b5354648ab263",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-prathxm-v4.10.29-googleplay-arm-v7a": {
+      "hash": "b804a1a67d092d6b461a2f1c9a727d93",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "meesho-debakarr-v29.6-arm-v7a": {
+      "hash": "7f51aaa732b73645f7e2adc0d81a8b02",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "flipkart-debakarr-v9.15-arm64-v8a": {
+      "hash": "bdf1f2bb5d9dc0223e3647cc26af61d5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "flipkart-debakarr-v9.15-arm-v7a": {
+      "hash": "d99e0dec94924704dc00b090a4bdea41",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a": {
+      "hash": "4ca2388bb616493c915ed094afdc8c8c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-recorder-devanced-v4.2.20261122.1036639304-arm64-v8a": {
+      "hash": "b4902a5b0c5de13268c88432e0f44393",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "photomath-devanced-v8.48.0-arm64-v8a": {
+      "hash": "02c7c022efcbd1e252bac0f727da4efe",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "photomath-devanced-v8.48.0-arm-v7a": {
+      "hash": "16e3b2f9f270f72555e62ee7bb3973a8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "viber-devanced-v26.1.2.0-arm64-v8a": {
+      "hash": "121aa82e924e13d4dfb790c06b7b1691",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "viber-devanced-v26.1.2.0-arm-v7a": {
+      "hash": "af496bd6e965e1597c39350027878fbd",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "strava-devanced-v477.14-arm64-v8a": {
+      "hash": "a3e3f3a5c8bfa4f24c6d3e59541adc01",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "strava-devanced-v477.14-arm-v7a": {
+      "hash": "18f7b666accdf32346294b2fd617af84",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-froggo-v573.0.0.37.74-arm64-v8a": {
+      "hash": "26081a074500705f0595f1001329cfb3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "offline-games-ggyasin-v3.15.3-arm64-v8a": {
+      "hash": "057b19261e6e41f298e11903eb63db25",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "offline-games-ggyasin-v3.14.1-arm-v7a": {
+      "hash": "be4899d77b4a68e059076cc2cad02913",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-devanced-v580.0.0.51.74-arm64-v8a": {
+      "hash": "8209619e8bcfcf8e441144e212d0edbb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm64-v8a": {
+      "hash": "c45a5f4846e64ee5f3eb3b03f559c526",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "hermit-mwbra130-v31.8.0-arm64-v8a": {
+      "hash": "9ebb1ce6e6977a46ada7448971313787",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm-v7a": {
+      "hash": "ffebe4dcd84610c599ce31501138e6b2",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "hermit-mwbra130-v31.8.0-arm-v7a": {
+      "hash": "997a34f9f945d232be1a4c0dd5764643",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "fairemail-heval99-v1.2343-arm64-v8a": {
+      "hash": "c3ee4806e211c3d7369ddc9a7e80ce7f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "fairemail-heval99-v1.2343-arm-v7a": {
+      "hash": "b97d2fbce00eae0a644dcc9b13e8fbc6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "sofascore-heval99-v26.11.23-arm64-v8a": {
+      "hash": "21cfbcf962a40a6a2227c92c789f0063",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "sofascore-heval99-v26.11.23-arm-v7a": {
+      "hash": "be4420aaddb96a02dac148b071321210",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-aunali321-v458.0.0.58.163-arm64-v8a": {
+      "hash": "e0e8120d746e25ef34e0cddbef694dc9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-aunali321-v458.0.0.58.163-arm-v7a": {
+      "hash": "c4297835e92380f21ece036d6d0a5713",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-v457.0.0.55.73-arm64-v8a": {
+      "hash": "eeca463ea66e4ce52e2333ee7eae8769",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-v457.0.0.55.73-arm-v7a": {
+      "hash": "67a9dffba8a78623870ca58c6a6cb7f2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-clone-v457.0.0.55.73-arm64-v8a": {
+      "hash": "e3142b8741706dccd3aff03082899549",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-clone-v457.0.0.55.73-arm-v7a": {
+      "hash": "74901ba07f7ee6ede9e3e40d645daf67",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-devanced-v586.0.0.55.92-arm64-v8a": {
+      "hash": "2203c52129b6a01c313041c347d3e667",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-devanced-v586.0.0.55.92-arm-v7a": {
+      "hash": "9f068cf80a82d1a42db03d78c22ef30b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "myfitnesspal-heval99-v26.47.0-arm64-v8a": {
+      "hash": "50df0e9b56c8a5887f8640523d19b720",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-michii-v4.1.1261-arm64-v8a": {
+      "hash": "c53d062b6ceaeed141b73f9d0f80e7fe",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-michii-v4.1.1261-arm-v7a": {
+      "hash": "948d05c45c519a2bfa33a89cbf590669",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "myfitnesspal-heval99-v26.47.0-arm-v7a": {
+      "hash": "d62d039174b2b2fc865bd1189b49d468",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-devanced-v6.202.1-arm64-v8a": {
+      "hash": "5fa034518ed2088850b62a7ced1b9736",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "picsart-waggbr-v30.9.5-all": {
+      "hash": "3e4efb2a4b5ef7ebfce8452b7698d107",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-devanced-v6.202.1-arm-v7a": {
+      "hash": "56f40b1a6b04f6cb358b09e5d93e4410",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-piracola-v6.203.0-arm64-v8a": {
+      "hash": "2e821efab83ef7a2db47a03209f9a44f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-piracola-v6.203.0-arm-v7a": {
+      "hash": "8a37e7ab0689c2dc3d8572a25ed76be7",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-adobo-v2026.47.0-arm64-v8a": {
+      "hash": "f90941a47eb48aa6a01cbb39e6c357f0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-adobo-v2026.47.0-arm-v7a": {
+      "hash": "c836a41d05896fdab346c32c9111ae44",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "remote-for-android-tv-xbadfellax-v6.1.0-all": {
+      "hash": "95df1fe4139cd8dca9d1db1d09a292d1",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-google-play-v13.4.6-arm-v7a": {
+      "hash": "f54385f1c034b64ba41cb33480f6a00e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-google-play-v13.4.6-arm64-v8a": {
+      "hash": "0b3104c2fed2b6499953a6ea2129a84e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-foss-v13.4.4-arm64-v8a": {
+      "hash": "1f40bcfdc2d8f33d80930a9b9a7ed850",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-foss-v13.4.4-arm-v7a": {
+      "hash": "62a991d644e6efd373f92c9beeabab41",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-imxeren-v3.19.0-arm64-v8a": {
+      "hash": "e7b386bf697dcb9d8e1cf9c523a33a97",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-arm64-v8a": {
+      "hash": "5fa526678b85a9cdae2532bd585f3fa8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-arm-v7a": {
+      "hash": "1f8afe0c8c5433e69f3d037f2e6f0c44",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-imxeren-v3.19.0-arm-v7a": {
+      "hash": "73f8459c59b8c960e5c79b8b2c82c14f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-arm64-v8a": {
+      "hash": "2fd329f0585c704bf8a8d5582dff7a18",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-arm-v7a": {
+      "hash": "4625f76709744a189d57e20f37237d08",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitch-ajstrick81-android-tv-v13.0.0.2-all": {
+      "hash": "a8987ad39840e648906754f7f851f3c6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "unified-remote-mwbra130-v3.25.1-all": {
+      "hash": "7fa423b6184844f819dbfea91e14d096",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "zalo-zeldrisho-v26.11.01-all": {
+      "hash": "b2676cebe38e00619586a8cfbc5185f4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "zalo-zeldrisho-clone-v26.11.01-all": {
+      "hash": "10d17b2940c868de3322b6b4e4a493ce",
+      "kinds": [
+        "apk"
+      ]
+    }
+  }
+}
