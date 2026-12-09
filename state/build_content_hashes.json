@@ -605,6 +605,18 @@
         "apk",
         "module"
       ]
+    },
+    "mimo-awtmods-v9.39-arm-v7a": {
+      "hash": "074ae0df255ffd504fbf689e16a790d5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "mimo-awtmods-v9.39-arm64-v8a": {
+      "hash": "df92663b5d916e8d525a22c40f23d69c",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "stable": {
