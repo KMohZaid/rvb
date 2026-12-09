@@ -10,6 +10,16 @@
       "run": 48339227217,
       "ts": "2026-12-09T16:27:28Z",
       "cfg": "8f34ba00046271139b4248f3faef52b6bfcba2c6"
+    },
+    "Mimo-hoodles": {
+      "reason": "config",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "c28078d62251feb5af804de7d5303cbc50896133"
     }
   },
   "beta": {
@@ -23,6 +33,16 @@
       "run": 48305211369,
       "ts": "2026-12-09T12:53:02Z",
       "cfg": "eef02ba8ff5abee16ac2a493944373c3f40a88a9"
+    },
+    "Mimo-hoodles": {
+      "reason": "config",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "c28078d62251feb5af804de7d5303cbc50896133"
     }
   }
 }
