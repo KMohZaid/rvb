@@ -10,7 +10,7 @@ apkpure-dlurl = "https://apkpure.com/mimo-learn-coding-programming/com.getmimo"
 apkcombo-dlurl = "https://apkcombo.com/mimo/com.getmimo"
 
 [Mimo-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.getmimo"
 app-name = "Mimo"
 brand = "hoodles"
