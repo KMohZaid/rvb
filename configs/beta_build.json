@@ -11,27 +11,6 @@
     "github-dlurl": "https://github.com/rubenmayayo/boost-for-reddit",
     "github-regex": "^boost-for-reddit-.*\\.apk$"
   },
-  "Mimo-awt": {
-    "enabled": false,
-    "pkg-name": "com.getmimo",
-    "app-name": "Mimo",
-    "brand": "AWTMODS",
-    "patches-source": "AWTMODS/AWT-Morphe",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/mimohello/mimo",
-    "apkpure-dlurl": "https://apkpure.com/mimo-learn-coding-programming/com.getmimo",
-    "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
-  },
-  "Mimo-hoodles": {
-    "enabled": false,
-    "pkg-name": "com.getmimo",
-    "app-name": "Mimo",
-    "brand": "hoodles",
-    "patches-source": "hoodles/morphe-patches",
-    "patches-source-host": "codeberg",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/mimohello/mimo",
-    "apkpure-dlurl": "https://apkpure.com/mimo-learn-coding-programming/com.getmimo",
-    "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
-  },
   "GooglePhotos-DeVanced": {
     "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
@@ -166,7 +145,7 @@
     "github-regex": "app-full-universal-release\\.apk"
   },
   "Reddit-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -179,7 +158,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
   },
   "Reddit-Morphe-Experimental": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -274,7 +253,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "YouTubeMusic-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -304,7 +283,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTube-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
@@ -320,7 +299,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-Morphe-Experimental": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",

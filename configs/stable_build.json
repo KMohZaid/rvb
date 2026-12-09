@@ -84,7 +84,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/niagara-launcher/bitpit.launcher"
   },
   "aCalendar-binarymend": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.withouthat.acalendar",
     "app-name": "aCalendar",
     "patches-source": "binarymend/morphe-patches",
@@ -113,7 +113,7 @@
     "apkpure-dlurl": "https://apkpure.com/adguard/com.adguard.android"
   },
   "AdGuard-rushiranpise-Nightly": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.adguard.android",
     "app-name": "AdGuard",
     "patches-source": "rushiranpise/morphe-patches",
@@ -269,7 +269,7 @@
     "apkpure-dlurl": "https://apkpure.com/albo-save-organize/com.thesortdapp.sortd"
   },
   "AliExpress-Quantro100": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.alibaba.aliexpresshd",
     "app-name": "AliExpress",
     "patches-source": "Quantro100/Morphe-patches",
@@ -304,7 +304,7 @@
   "Symfonium-binarymend": {
     "patches-source": "binarymend/morphe-patches",
     "brand": "binarymend",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "app.symfonik.music.player",
     "app-name": "Symfonium",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/tolriq/symfonium-music-player-cast",
@@ -314,7 +314,7 @@
   "CalcNote-binarymend": {
     "patches-source": "binarymend/morphe-patches",
     "brand": "binarymend",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.appumstudios.calcnote",
     "app-name": "CalcNote",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/burton999/calcnote-notepad-calculator",
@@ -483,27 +483,6 @@
     "apkpure-dlurl": "https://apkpure.com/chess-play-and-learn-online/com.chess",
     "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
   },
-  "Mimo-awt": {
-    "enabled": false,
-    "pkg-name": "com.getmimo",
-    "app-name": "Mimo",
-    "brand": "AWTMODS",
-    "patches-source": "AWTMODS/AWT-Morphe",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/mimohello/mimo",
-    "apkpure-dlurl": "https://apkpure.com/mimo-learn-coding-programming/com.getmimo",
-    "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
-  },
-  "Mimo-hoodles": {
-    "enabled": true,
-    "pkg-name": "com.getmimo",
-    "app-name": "Mimo",
-    "brand": "hoodles",
-    "patches-source": "hoodles/morphe-patches",
-    "patches-source-host": "codeberg",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/mimohello/mimo",
-    "apkpure-dlurl": "https://apkpure.com/mimo-learn-coding-programming/com.getmimo",
-    "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
-  },
   "Meesho-debakarr": {
     "enabled": false,
     "pkg-name": "com.meesho.supply",
@@ -608,7 +587,7 @@
   "GoogleNews-docbt": {
     "patches-source": "docbt/patched-up",
     "brand": "docbt",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.magazines",
     "app-name": "Google News",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/google-news/",
@@ -733,7 +712,7 @@
   "ByAir-franticg33k": {
     "patches-source": "franticg33k/morphe-patches",
     "brand": "franticg33k",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.byairapp.android",
     "app-name": "ByAir",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/byairapp-s-l/byair-flight-tracker-status",
@@ -752,7 +731,7 @@
     "apkpure-dlurl": "https://apkpure.com/offline-games-no-wifi-games/com.JindoBlu.OfflineGames"
   },
   "Gmail-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.gm",
     "app-name": "Gmail",
     "brand": "bearinmindcat",
@@ -763,7 +742,7 @@
     "apkpure-dlurl": "https://apkpure.com/gmail/com.google.android.gm"
   },
   "GoogleMaps-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -777,7 +756,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -789,7 +768,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled-MicroG": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -837,7 +816,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-rushiranpise": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "rushiranpise",
@@ -847,7 +826,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -859,7 +838,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram-Unclone": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -1291,7 +1270,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram"
   },
   "Instagram-Piko": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "crimera/piko",
@@ -1302,7 +1281,7 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-Piko-Clone": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "sub-variant": "Clone",
@@ -1389,7 +1368,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/jiostar-india-private-limited/jiohotstar-4"
   },
   "Kick-Lurk": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.kick.mobile",
     "app-name": "Kick",
     "brand": "Lurk",
@@ -1401,7 +1380,7 @@
   "CalorieCounter-kondratjev": {
     "patches-source": "kondratjev/morphe-patches",
     "brand": "kondratjev",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.fatsecret.android",
     "app-name": "Calorie Counter",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/fatsecret/calorie-counter-by-fatsecret/",
@@ -1470,7 +1449,7 @@
     "uptodown-dlurl": "https://macrodroid.en.uptodown.com/android"
   },
   "MacroDroid-rushiranpise": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.arlosoft.macrodroid",
     "app-name": "MacroDroid",
     "patches-source": "rushiranpise/morphe-patches",
@@ -1492,7 +1471,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook-messenger/com.facebook.orca"
   },
   "Messenger-rushiranpise": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.facebook.orca",
     "app-name": "Messenger",
     "patches-source": "rushiranpise/morphe-patches",
@@ -1504,7 +1483,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook-messenger/com.facebook.orca"
   },
   "Messenger-HushMessenger": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.facebook.orca",
     "app-name": "Messenger",
     "patches-source": "SysAdminDoc/HushMessenger",
@@ -1536,7 +1515,7 @@
     "apkpure-dlurl": "https://apkpure.com/linkedin-network-job-finder/com.linkedin.android"
   },
   "MoonPlusReader-binarymend": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.flyersoft.moonreader",
     "app-name": "Moon+ Reader",
     "brand": "binarymend",
@@ -1557,7 +1536,7 @@
     "apkpure-dlurl": "https://apkpure.com/moon-reader/com.flyersoft.moonreader"
   },
   "MicrosoftWord-rushiranpise": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.microsoft.office.word",
     "app-name": "Microsoft Word",
     "brand": "rushiranpise",
@@ -1718,7 +1697,7 @@
     "uptodown-dlurl": "https://fing-network-tools.en.uptodown.com/android"
   },
   "Fdroid-patchweaver": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.fdroid.fdroid",
     "app-name": "F-Droid",
     "brand": "patchweaver",
@@ -1727,7 +1706,7 @@
     "apkpure-dlurl": "https://apkpure.com/f-droid/org.fdroid.fdroid"
   },
   "PicsArt-rushiranpise": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.picsart.studio",
     "app-name": "PicsArt",
     "arch": "all",
@@ -1747,7 +1726,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/picsart/com.picsart.studio"
   },
   "Pinterest-binarymend": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.pinterest",
     "app-name": "Pinterest",
     "patches-source": "binarymend/morphe-patches",
@@ -1793,7 +1772,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
   },
   "pixiv-Fripe070": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "jp.pxv.android",
     "app-name": "pixiv",
     "brand": "Fripe070",
@@ -1907,7 +1886,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/ch.protonmail.android"
   },
   "ProtonMail-rushiranpise": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ch.protonmail.android",
     "app-name": "Proton Mail",
     "patches-source": "rushiranpise/morphe-patches",
@@ -1952,7 +1931,7 @@
   "MicrosoftEdge-quantavil": {
     "patches-source": "quantavil/edge-morphe-patches",
     "brand": "quantavil",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.microsoft.emmx",
     "app-name": "Microsoft Edge",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/microsoft-corporation/microsoft-edge",
@@ -2049,7 +2028,7 @@
     "apkpure-dlurl": "https://apkpure.com/rumble-app/com.rumble.battles"
   },
   "Rumble-Lurk": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.rumble.battles",
     "app-name": "Rumble",
     "brand": "Lurk",
@@ -2061,7 +2040,7 @@
   "Cloudflare-WARP-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.cloudflare.onedotonedotonedotone",
     "app-name": "Cloudflare WARP",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/cloudflare/1-1-1-1-faster-safer-internet",
@@ -2070,7 +2049,7 @@
   "HolaVPN-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.hola.play",
     "app-name": "Hola VPN",
     "arch": "arm64-v8a",
@@ -2081,7 +2060,7 @@
   "NinjaVPN-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "app.ninjavpn.android",
     "app-name": "Ninja VPN",
     "patch-folder": "ninjvapn",
@@ -2092,7 +2071,7 @@
   "WindscribeVPN-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.windscribe.vpn",
     "app-name": "Windscribe VPN",
     "arch": "all",
@@ -2103,7 +2082,7 @@
   "AccuWeather-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.accuweather.android",
     "app-name": "AccuWeather",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/accuweather/accuweather",
@@ -2114,7 +2093,7 @@
   "TheWeatherChannel-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.weather.Weather",
     "app-name": "The Weather Channel",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/the-weather-channel/the-weather-channel-local-forecast-weather-maps",
@@ -2125,7 +2104,7 @@
   "BetaManiac-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "it.mirko.beta",
     "app-name": "Beta Maniac",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/mirko-dimartino/beta-maniac-life-of-a-beta-tester-2",
@@ -2134,7 +2113,7 @@
   "PocketCasts-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "au.com.shiftyjelly.pocketcasts",
     "app-name": "Pocket Casts",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/automattic-inc/pocket-casts",
@@ -2144,7 +2123,7 @@
   "RAR-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.rarlab.rar",
     "app-name": "RAR",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/rar-lab/rar-for-android",
@@ -2155,7 +2134,7 @@
   "AmazonIndia-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "in.amazon.mShop.android.shopping",
     "app-name": "Amazon India",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-india-shop-pay",
@@ -2166,7 +2145,7 @@
   "Calm-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.calm.android",
     "app-name": "Calm",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/calm-com-inc/calm-meditate-sleep-relax/",
@@ -2177,7 +2156,7 @@
   "BluetoothKeyboardAndMouse-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "io.appground.blek",
     "app-name": "Bluetooth Keyboard & Mouse",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/appground-io/bluetooth-keyboard-mouse-2",
@@ -2188,7 +2167,7 @@
   "SendFilesToTV-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.yablio.sendfilestotv",
     "app-name": "Send Files to TV",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/yablio/send-files-to-tv/",
@@ -2199,7 +2178,7 @@
   "AdobeScan-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.adobe.scan.android",
     "app-name": "Adobe Scan",
     "arch": "arm64-v8a",
@@ -2210,7 +2189,7 @@
   "Citymapper-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.citymapper.app.release",
     "app-name": "Citymapper",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/citymapper-limited/citymapper",
@@ -2221,7 +2200,7 @@
   "AmazonShopping-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.amazon.mShop.android.shopping",
     "app-name": "Amazon Shopping",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-shopping",
@@ -2232,7 +2211,7 @@
   "Termius-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.server.auditor.ssh.client",
     "app-name": "Termius",
     "patch-folder": "serverauditor",
@@ -2289,7 +2268,7 @@
   "RikardoNemlopot-Smart123s": {
     "patches-source": "Smart123s/morphe-patches",
     "brand": "Smart123s",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ricardonemlopot.nemlopot",
     "app-name": "Rikardo Nemlopot",
     "arch": "all",
@@ -2318,7 +2297,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/solid-explorer/pl.solidexplorer2"
   },
   "SonyMusic-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.sonyericsson.music",
     "app-name": "Sony Music",
     "brand": "bearinmindcat",
@@ -2341,7 +2320,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/soundcloud/com.soundcloud.android"
   },
   "SoundCloud-kondratjev": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.soundcloud.android",
     "app-name": "SoundCloud",
     "patches-source": "kondratjev/morphe-patches",
@@ -2486,7 +2465,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/plus-messenger/org.telegram.plus"
   },
   "Telegram-rushiranpise-GooglePlay": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -2527,7 +2506,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/plus-messenger/org.telegram.plus"
   },
   "Telegram-HushTelegram-FOSS": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -2538,7 +2517,7 @@
     "direct-dlurl": "https://telegram.org/dl/android/apk"
   },
   "Telegram-HushTelegram-GooglePlay": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -2587,7 +2566,7 @@
     "apkpure-dlurl": "https://apkpure.com/threads-app/com.instagram.barcelona"
   },
   "TikTok-hushfeed": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "SysAdminDoc/hushfeed",
@@ -2655,7 +2634,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/titanium-browser/io.github.jqssun.helium"
   },
   "TouchTheNotch-epxec": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.notch.touch",
     "app-name": "Touch The Notch",
     "brand": "epxec",
@@ -2744,7 +2723,7 @@
     "apkpure-dlurl": "https://apkpure.com/twitch-livestream-multiplayer-games-esports-app/tv.twitch.android.app"
   },
   "Twitch-Lurk": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "tv.twitch.android.app",
     "app-name": "Twitch",
     "patches-source": "jordanwoodson/lurk-morphe-patches",
@@ -2767,7 +2746,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/twitch/tv.twitch.android.app"
   },
   "Twitter-Piko": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "patches-source": "crimera/piko",
@@ -2778,7 +2757,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-MaterialYou": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "variant": "Material You",
@@ -2791,7 +2770,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-NewX": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "brand": "Piko",
@@ -2814,7 +2793,7 @@
     "apkpure-dlurl": "https://apkpure.com/unified-remote/com.Relmtech.Remote"
   },
   "Waze-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.waze",
     "app-name": "Waze",
     "brand": "bearinmindcat",
@@ -2859,7 +2838,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-plore-file-manager-app/com.lonelycatgames.Xplore"
   },
   "XiaomiRecorder-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.android.soundrecorder",
     "app-name": "Xiaomi Recorder",
     "brand": "bearinmindcat",
@@ -2870,7 +2849,7 @@
     "apkpure-dlurl": "https://apkpure.com/xiaomi-recorder/com.android.soundrecorder"
   },
   "XiaomiScreenRecorder-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.miui.screenrecorder",
     "app-name": "Xiaomi Screen Recorder",
     "brand": "bearinmindcat",

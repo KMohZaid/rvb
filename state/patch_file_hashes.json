@@ -1,1 +1,170 @@
-{}
+{
+  "akash-sriram/morphe-google-photos": {
+    "beta": {},
+    "stable": {
+      "com.google.android.apps.photos": "bdceb2c2ef98c1dea818817a27d3bd22",
+      "shared": "04d5197d575f3a40e9426ab78d72b80f"
+    }
+  },
+  "bearinmindcat/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.android.soundrecorder": "1c735904bcf29bd7fba766c4c4ab7d28",
+      "com.google.android.apps.maps": "97162041f3c0be92113a7e10440a6f84",
+      "com.google.android.gm": "9688161eb7b93ee173d90a2792593c1a",
+      "com.miui.screenrecorder": "77415904a7b8640e021e4cfd0659cd63",
+      "com.sonyericsson.music": "0708582858c9ce095cecc46b5642a0f5",
+      "com.waze": "f1fad8f456a77adb941c24a575a88839",
+      "shared": "c63f07c314989943536bdb445115d004"
+    }
+  },
+  "binarymend/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "app.symfonik.music.player": "8cfef52a3486255c89bf81a7c49781ca",
+      "com.appumstudios.calcnote": "e2d29ab1994876c03ac081c5d5750058",
+      "com.flyersoft.moonreader": "cfd4af65ebb112b623c2e2e7ad485907",
+      "com.pinterest": "007c767c26845eeaea62ceec052d840b",
+      "org.withouthat.acalendar": "422d5b041c385cd6e88a7683c1ccdf16",
+      "shared": "1ac28049aa7feccb4a6e0d4d9506b2ab"
+    }
+  },
+  "byehi98/okish-morphe-patches": {
+    "beta": {},
+    "stable": {}
+  },
+  "crimera/piko": {
+    "beta": {},
+    "stable": {
+      "com.instagram.android": "ccb19d971da0e3be6213da3eb2d8c0de",
+      "com.twitter.android": "191376a2b4968d579f96e95f82bfe024",
+      "shared": "d137aa2f035da05edb86a97ec52307f7"
+    }
+  },
+  "docbt/patched-up": {
+    "beta": {},
+    "stable": {
+      "com.google.android.apps.magazines": "a765480374e5f1fd8fc44e5f79f77231",
+      "shared": "3aed0ea8a858129ac4e26835181f1815"
+    }
+  },
+  "epxec/android-patches": {
+    "beta": {},
+    "stable": {
+      "com.notch.touch": "fe2130e18c9eca4650959ad801541551",
+      "shared": "e4b7f67cfc9a47792a88c86bf3a91ae7"
+    }
+  },
+  "franticg33k/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.byairapp.android": "157660c3c12693836ea1920e2f198f8f",
+      "shared": "aedfe78b1b856af9f9df16fc8f02ae48"
+    }
+  },
+  "fripe070/pixivpatches": {
+    "beta": {},
+    "stable": {
+      "jp.pxv.android": "cb347dcaeb3eca77a0075faaff082188",
+      "shared": "88145df615f85fd9e698657c6942f52f"
+    }
+  },
+  "ispacecase/patchweaver": {
+    "beta": {},
+    "stable": {
+      "org.fdroid.fdroid": "c0ba98882a8920bfcee663d5eda4ba18",
+      "shared": "8df4e5dc87993591a38292ccbd6d1f19"
+    }
+  },
+  "jordanwoodson/lurk-morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.kick.mobile": "c65f2e114e38012b25b035e6e3394e91",
+      "com.rumble.battles": "d1e2d41f460e80e3c8a378d6fcd8c36c",
+      "shared": "607beab51fd69f0bda3d395ac13217e2",
+      "tv.twitch.android.app": "22a9a4b9ad93c760561af4fdec9c51a1"
+    }
+  },
+  "kondratjev/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.fatsecret.android": "6ba7f7963e19d692c45891bb74f1f48f",
+      "com.soundcloud.android": "838bacba1749fd0a0586d8202441e916",
+      "shared": "eeeba4a4264fe2fcc53a5bbcaa76733b"
+    }
+  },
+  "quantavil/edge-morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.microsoft.emmx": "d1c41aebb58d0edd60db17d7abb8fa66",
+      "shared": "492f74a9ccd3749d3979d08dd93a06ea"
+    }
+  },
+  "quantro100/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.alibaba.aliexpresshd": "db1739d61bbc548a390d6c39dcf6f2f9",
+      "shared": "29ccc7f8306a556542e4d41b869adf94"
+    }
+  },
+  "rushiranpise/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "app.ninjavpn.android": "01e1199d55f1d9c661299790f3325a98",
+      "au.com.shiftyjelly.pocketcasts": "dbdcc297ed2b56149bcfeeac2ec73b4f",
+      "ch.protonmail.android": "d41d8cd98f00b204e9800998ecf8427e",
+      "com.accuweather.android": "42a081e400d6cbbee9bc6d19c4c2e1b6",
+      "com.adguard.android": "06593189cdf76cd931c15cec8974f22e",
+      "com.adobe.scan.android": "dfa21e9a6594658071677df882af8676",
+      "com.amazon.mShop.android.shopping": "c9b41c6667c9bb196c0f5aee7257b216",
+      "com.arlosoft.macrodroid": "e4ec5da20b2546062493621825ce00fe",
+      "com.calm.android": "c0789d8b23ccbad58299a8eba8e8b407",
+      "com.citymapper.app.release": "53dba88bb473095ed7dbd018e18db2da",
+      "com.cloudflare.onedotonedotonedotone": "f36f6725d225d52448f42f1ae2209e0a",
+      "com.facebook.orca": "44312d1bf9dc25c26531f6a331278346",
+      "com.google.android.apps.photos": "5e8e110864c04c249da8f5156883b096",
+      "com.microsoft.office.word": "3c846d5202ba1beaba1f1d3a26ed886e",
+      "com.picsart.studio": "55df05494b02e7a2052648c79d8395e6",
+      "com.rarlab.rar": "05cebbe281a1f30f452906a3e6a6269e",
+      "com.server.auditor.ssh.client": "202cf3d98b71f430ac660c7ee2dbaba8",
+      "com.weather.Weather": "dfa21e9a6594658071677df882af8676",
+      "com.windscribe.vpn": "17c75ffb548098327f1f305aea9b9108",
+      "com.yablio.sendfilestotv": "1c9c3a34ea0e07234df319427b311d6b",
+      "in.amazon.mShop.android.shopping": "c9b41c6667c9bb196c0f5aee7257b216",
+      "io.appground.blek": "8fead7785cf15f5692681ebdc111c40f",
+      "it.mirko.beta": "11406f13d03be74117db959c5b2559f6",
+      "org.hola.play": "dfa21e9a6594658071677df882af8676",
+      "org.telegram.messenger": "3e51cf6710096419c12acd858aa146b9",
+      "shared": "3feee68e9fca7acb1461160dc0edc12a"
+    }
+  },
+  "smart123s/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "ricardonemlopot.nemlopot": "676a38b74591109236fe20c5d099423b",
+      "shared": "a65da4d8a71727219704e113ffd61b4f"
+    }
+  },
+  "sysadmindoc/hushfeed": {
+    "beta": {},
+    "stable": {
+      "com.zhiliaoapp.musically": "031a4655d81305b07888efbb31821b46",
+      "shared": "a4ac4fbcdde567b6237b98ebc7ff79f2"
+    }
+  },
+  "sysadmindoc/hushmessenger": {
+    "beta": {},
+    "stable": {
+      "com.facebook.orca": "a07828d17254d93d755899a27fe1e972",
+      "shared": "e4bd6faa292bd8ca4a790e035f549fd5"
+    }
+  },
+  "sysadmindoc/hushtelegram": {
+    "beta": {},
+    "stable": {
+      "org.telegram.messenger": "b795b01d5de2f6fbeffae9de4ebbaa51",
+      "org.telegram.messenger.web": "10b9a299633f34f36db3c550fd3faf93",
+      "shared": "df2882482c5e4feeba1cd0f78baa714c"
+    }
+  }
+}
