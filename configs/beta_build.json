@@ -12,7 +12,7 @@
     "github-regex": "^boost-for-reddit-.*\\.apk$"
   },
   "Mimo-hoodles": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.getmimo",
     "app-name": "Mimo",
     "brand": "hoodles",
