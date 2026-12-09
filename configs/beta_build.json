@@ -12,7 +12,7 @@
     "github-regex": "^boost-for-reddit-.*\\.apk$"
   },
   "Mimo-awt": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.getmimo",
     "app-name": "Mimo",
     "brand": "AWTMODS",
@@ -22,7 +22,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
   },
   "Mimo-hoodles": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.getmimo",
     "app-name": "Mimo",
     "brand": "hoodles",
@@ -43,7 +43,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -55,7 +55,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram-Unclone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -67,7 +67,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "Instagram-brosssh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "brosssh/morphe-patches",
@@ -77,7 +77,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-brosssh-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "variant": "Clone",
@@ -144,7 +144,7 @@
   "Nuvio-liongalahad-AndroidTV": {
     "patches-source": "liongalahad/nuviotv-morphe-patches",
     "brand": "liongalahad",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.nuvio.tv",
     "app-name": "Nuvio",
     "variant": "Android TV",
@@ -156,7 +156,7 @@
   "Nuvio-liongalahad-AndroidTV-Clone": {
     "patches-source": "liongalahad/nuviotv-morphe-patches",
     "brand": "liongalahad",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.nuvio.tv",
     "app-name": "Nuvio",
     "variant": "Android TV",
@@ -204,7 +204,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "TikTok-icysymmetra": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "icysymmetra/tiktok-patches-for-morphe",
@@ -226,7 +226,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "brand": "heval99",
