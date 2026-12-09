@@ -4643,6 +4643,8 @@
       "cfg": {
         "patches-source": "hoodles/morphe-patches",
         "patches-source-host": "codeberg",
+        "cli-source": "MorpheApp/morphe-cli",
+        "cli-version": "beta",
         "brand": "hoodles",
         "app-name": "Mimo",
         "pkg-name": "com.getmimo",
