@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260258",
+    "channel": "beta",
+    "publishedAt": "2026-12-09T03:40:38Z"
+  },
+  "files": {
+    "mimo-awtmods-v9.39-arm-v7a.apk": {
+      "name": "mimo-awtmods",
+      "version": "9.39",
+      "appKey": "mimo",
+      "appName": "Mimo",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "awtmods",
+      "brandName": "AWTMODS",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.getmimo",
+      "patchSources": [
+        "AWTMODS/patches-1.3.0-dev.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.7"
+      ],
+      "appliedPatches": [
+        "Force premium subscription tier",
+        "Signature spoof"
+      ],
+      "originBuild": "260258",
+      "publishedAt": "2026-12-09T03:40:38Z"
+    },
+    "mimo-awtmods-v9.39-arm64-v8a.apk": {
+      "name": "mimo-awtmods",
+      "version": "9.39",
+      "appKey": "mimo",
+      "appName": "Mimo",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "awtmods",
+      "brandName": "AWTMODS",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.getmimo",
+      "patchSources": [
+        "AWTMODS/patches-1.3.0-dev.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.7"
+      ],
+      "appliedPatches": [
+        "Force premium subscription tier",
+        "Signature spoof"
+      ],
+      "originBuild": "260258",
+      "publishedAt": "2026-12-09T03:40:38Z"
+    }
+  }
+}
