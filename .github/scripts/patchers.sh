@@ -98,7 +98,7 @@ resolve_patcher() {
 			# Reseam has no experimental-version channel; prereleases are bundle
 			# releases, not per-app versions. version=exp must fail loudly.
 			exp_unsup=true; mount="--mount"; dedup=false; binary=true ;;
-		*"morphe-desktop"*)
+		*"morphe-desktop"*|*"morphe-cli"*)
 			kind=morphe; flow=cli-patch; bundle_re="\\.(rvp|mpp|jar)$"
 			list_arg="--patches"; list_x="-x"; list_b=""; lv_sub="list-versions"; lp_sub="list-patches"
 			has_list=true; any_ver=false; needs_bks=false; signing=true
