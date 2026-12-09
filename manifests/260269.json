@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260269",
+    "channel": "stable",
+    "publishedAt": "2026-12-09T19:37:37Z"
+  },
+  "files": {
+    "mimo-hoodles-v9.30-arm-v7a.apk": {
+      "name": "mimo-hoodles",
+      "version": "9.30",
+      "appKey": "mimo",
+      "appName": "Mimo",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hoodles",
+      "brandName": "hoodles",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.getmimo",
+      "patchSources": [
+        "hoodles/patches-1.47.1.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/hoodles/morphe-patches/releases/tag/v1.47.1"
+      ],
+      "appliedPatches": [
+        "Enable Pro"
+      ],
+      "originBuild": "260269",
+      "publishedAt": "2026-12-09T19:37:37Z"
+    },
+    "mimo-hoodles-v9.30-arm64-v8a.apk": {
+      "name": "mimo-hoodles",
+      "version": "9.30",
+      "appKey": "mimo",
+      "appName": "Mimo",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hoodles",
+      "brandName": "hoodles",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.getmimo",
+      "patchSources": [
+        "hoodles/patches-1.47.1.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/hoodles/morphe-patches/releases/tag/v1.47.1"
+      ],
+      "appliedPatches": [
+        "Enable Pro"
+      ],
+      "originBuild": "260269",
+      "publishedAt": "2026-12-09T19:37:37Z"
+    }
+  }
+}
