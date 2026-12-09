@@ -4134,23 +4134,6 @@
         "arch": "both",
         "build-mode": "apk"
       }
-    },
-    "Mimo-hoodles": {
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "cfg": {
-        "patches-source": "hoodles/morphe-patches",
-        "patches-source-host": "codeberg",
-        "cli-source": "MorpheApp/morphe-cli",
-        "cli-version": "beta",
-        "brand": "hoodles",
-        "app-name": "Mimo",
-        "pkg-name": "com.getmimo",
-        "arch": "both",
-        "build-mode": "apk"
-      }
     }
   },
   "beta": {
@@ -4631,23 +4614,6 @@
       "cfg": {
         "patches-source": "AWTMODS/AWT-Morphe",
         "brand": "AWTMODS",
-        "app-name": "Mimo",
-        "pkg-name": "com.getmimo",
-        "arch": "both",
-        "build-mode": "apk"
-      }
-    },
-    "Mimo-hoodles": {
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "cfg": {
-        "patches-source": "hoodles/morphe-patches",
-        "patches-source-host": "codeberg",
-        "cli-source": "MorpheApp/morphe-cli",
-        "cli-version": "beta",
-        "brand": "hoodles",
         "app-name": "Mimo",
         "pkg-name": "com.getmimo",
         "arch": "both",
