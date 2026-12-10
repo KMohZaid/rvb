@@ -668,13 +668,13 @@
       ]
     },
     "aliexpress-hxreborn-v8.180.1-arm64-v8a": {
-      "hash": "9e3379c2e61cdf6c26be8a09c7fc5c93",
+      "hash": "af6ed3f494863ba3632029dc56847521",
       "kinds": [
         "apk"
       ]
     },
     "aliexpress-hxreborn-v8.180.1-arm-v7a": {
-      "hash": "653345a791def1c0ef44bb111d54725a",
+      "hash": "c9b3206222e5227d221421595e741ea3",
       "kinds": [
         "apk"
       ]
@@ -746,7 +746,7 @@
       ]
     },
     "terabox-hxreborn-v4.30.0-arm64-v8a": {
-      "hash": "783cd8338111f992b6a75400b32e93db",
+      "hash": "3889a49c3459c92f705793ae7beb7c08",
       "kinds": [
         "apk"
       ]
@@ -758,19 +758,19 @@
       ]
     },
     "terabox-hxreborn-v4.30.0-arm-v7a": {
-      "hash": "25c64744363323004dfae0a130196db0",
+      "hash": "52993317ff23ed72f9af11751a44f0f2",
       "kinds": [
         "apk"
       ]
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a": {
-      "hash": "3d4f0ae84757e69d824652df9be18176",
+      "hash": "80f2cb109506cd4ecb4abf1bfbbe9603",
       "kinds": [
         "apk"
       ]
     },
     "proton-pass-hxreborn-v1.43.0-arm-v7a": {
-      "hash": "c5af6ff71571ce6a20879579efcb4b91",
+      "hash": "bf77b4f70e16e2c847e37ae773960a5c",
       "kinds": [
         "apk"
       ]
@@ -832,25 +832,25 @@
       ]
     },
     "proton-mail-hxreborn-v7.12.13-arm64-v8a": {
-      "hash": "5df30b06b73d9542362c3b4578485c72",
+      "hash": "0ad9b2f7770e6299c182d7f223b3a9d7",
       "kinds": [
         "apk"
       ]
     },
     "proton-mail-hxreborn-v7.12.13-arm-v7a": {
-      "hash": "7d319db010a57ff8056a71802a9ea6fc",
+      "hash": "7196aef538710a5255ac227c44190c32",
       "kinds": [
         "apk"
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "1d6935cf5b572b37be2df98428736256",
+      "hash": "1031bf5329394bfffdb3dca0d1262141",
       "kinds": [
         "apk"
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a": {
-      "hash": "dec1fea95dcac6d7b684b6e86abc9758",
+      "hash": "0e0f3008a8fb9e5f3ecf7034442d2bac",
       "kinds": [
         "apk"
       ]
@@ -886,7 +886,7 @@
       ]
     },
     "readera-hxreborn-v26.11.06+2360-all": {
-      "hash": "a297a5c39c36ea3a26943afd6ea4b26d",
+      "hash": "71bb23ebfd406992f2b3831e460f7164",
       "kinds": [
         "apk"
       ]
@@ -953,6 +953,90 @@
     },
     "picsart-waggbr-v30.9.5-all": {
       "hash": "2a848270a22801c6fe1cfa436c469878",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all": {
+      "hash": "05e2876fa82cb9b57184b099b352ca9c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a": {
+      "hash": "b82730e50724a42e5878212e55c172d8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "hbo-max-ajstrick81-android-tv-v7.9.0.61-all": {
+      "hash": "90cc37cdab355528aa839fc3e71b2d46",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-clone-v6.24.13+v16.0.1.93-allAbis-arm-v7a": {
+      "hash": "c29939fe78b721df9cebfd02945c285a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "peacock-ajstrick81-android-tv-v7.10.102-all": {
+      "hash": "ca1de04f9c4c35c19568e1b7b34a887f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "vix-ajstrick81-android-tv-v4.52.0_tv-all": {
+      "hash": "1e4e3e26738aac640dea038721ce63a0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tubi-ajstrick81-android-tv-v10.40.5000-all": {
+      "hash": "c2e75862d1fa96aa002b755973ecded9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "plutotv-ajstrick81-android-tv-v5.66.0-leanback-all": {
+      "hash": "76c16b468cdc9ca814a74593aaa2a665",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "netflix-ajstrick81-android-tv-v13.0.1build25028-arm-v7a": {
+      "hash": "769b6a9bffe29bd774f9c8b299df2aaa",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "showly-hxreborn-v3.73.0-arm64-v8a": {
+      "hash": "db398bff7064053946f510d0d3623625",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "showly-hxreborn-v3.73.0-arm-v7a": {
+      "hash": "fb53d478bf273930e5f3edec2f52752e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "athan-hxreborn-v11.0.9-all": {
+      "hash": "75cf3c00de51e8fe49e3018b9ad43c02",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitch-ajstrick81-android-tv-v13.0.0.2-all": {
+      "hash": "a8987ad39840e648906754f7f851f3c6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "ridmik-keyboard-hxreborn-v21.1.0-all": {
+      "hash": "cb7ba627216bde1f972c4ad923cc90eb",
       "kinds": [
         "apk"
       ]
