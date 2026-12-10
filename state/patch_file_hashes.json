@@ -56,7 +56,12 @@
   },
   "byehi98/okish-morphe-patches": {
     "beta": {},
-    "stable": {}
+    "stable": {
+      "com.hyperdotstudios.swampattack2": "b1ad981cd1ad6f6de75ac10baf45145c",
+      "com.outfit7.movingeye.swampattack": "bfaac8a94b1b87a830be03c96c5ff11d",
+      "org.swiftapps.swiftbackup": "51ad50d97a1c349fe5459b959fec0726",
+      "shared": "9ff8e804f714f25ee1cbf03d7b965fc3"
+    }
   },
   "dhrubonai/morphe-patches": {
     "beta": {},
@@ -268,6 +273,10 @@
       "com.sec.android.app.sbrowser": "5efa27d101403c768b406522a0bd42d0",
       "shared": "e4df997210623f848d72082c10123c21"
     }
+  },
+  "waggbr/wagg13patch_morphe": {
+    "beta": {},
+    "stable": {}
   },
   "wchill/patcheddit": {
     "beta": {},
