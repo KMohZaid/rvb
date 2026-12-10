@@ -964,6 +964,82 @@
       "kinds": [
         "apk"
       ]
+    },
+    "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
+      "hash": "e969071fc727f0d807c9c9b528cc6b22",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-arm64-v8a": {
+      "hash": "b0bd5f679ec370e33baea4c6903f591e",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
+      "hash": "8b25b13b28594bd1025b32dd38568389",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-arm-v7a": {
+      "hash": "d50b456f1851ff639c27db62b06332e7",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-arm64-v8a": {
+      "hash": "5895c4820e45f776d2eedf9782764a50",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-arm-v7a": {
+      "hash": "ebeff83fdbc0ebbb1b42a31e00582ce8",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-v9.35.54-arm64-v8a": {
+      "hash": "6ba778be4eab30431d729cfcdebd508e",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-v9.35.54-arm-v7a": {
+      "hash": "64855620c300bc048824ce402141fd2c",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-experimental-v9.49.53-arm64-v8a": {
+      "hash": "dddf29bf9b1b4ea2be82d8f1a0d8ad49",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-v21.35.448-all": {
+      "hash": "ecfcb15aa41ed6ea22f520aa3cba4b15",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-experimental-v21.49.127-SECONDARY-all": {
+      "hash": "798cde952be95afd984aa033399f69ab",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   }
 }
