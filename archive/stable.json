@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-10T08:55:43Z"
+    "publishedAt": "2026-12-10T14:50:56Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -6993,19 +6993,19 @@
       "subVariant": null,
       "packageName": "com.picsart.studio",
       "patchSources": [
-        "WaggBR/patches-1.0.1.mpp"
+        "WaggBR/patches-1.1.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.0.1"
+        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.1.0"
       ],
       "appliedPatches": [
-        "Bypass signature check",
+        "Enable dark mode",
         "Hide Try PRO button",
         "Remove Ads",
         "Unlock Premium"
       ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
+      "originBuild": "260272",
+      "publishedAt": "2026-12-10T14:50:40Z"
     },
     "plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk": {
       "name": "plutotv-ajstrick81-android-tv",
