@@ -1,6 +1,6 @@
 {
-  "version": "v9.35.54 (patches dev.9.mpp)",
-  "versionCode": 260271,
+  "version": "v9.35.54 (patches dev.10.mpp)",
+  "versionCode": 260278,
   "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/youtube-music-morphe-module-v9.35.54-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260271.md"
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260278.md"
 }
