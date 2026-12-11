@@ -609,14 +609,14 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a": {
-      "hash": "647a4955f5f777c08e0c5181ae14f885",
+      "hash": "7383692295be8ed77b9abf95e819c6a6",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a": {
-      "hash": "4dbbe94bed19d022a74c19e20455ad62",
+      "hash": "eb1c164e56c00be73c3ea217bc9865c4",
       "kinds": [
         "apk",
         "module"
@@ -637,7 +637,7 @@
       ]
     },
     "youtube-lavinhoque33-v21.39.525-all": {
-      "hash": "bfed8ac089cac995bc39f44a731884ec",
+      "hash": "bf8eec2d6f2fe1d24b9970d65f71a094",
       "kinds": [
         "apk",
         "module"
@@ -964,7 +964,7 @@
       ]
     },
     "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a": {
-      "hash": "b82730e50724a42e5878212e55c172d8",
+      "hash": "4fb7a53f977cb7edcde8f04b1f694d75",
       "kinds": [
         "apk"
       ]
@@ -1131,6 +1131,18 @@
       "kinds": [
         "apk",
         "module"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-clone-v6.24.15+v16.0.1.422-allAbis-arm-v7a": {
+      "hash": "fc1b52e43355a1d4138e5bb586803d2f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-andrewliang25-v577.0.0.50.72-arm64-v8a": {
+      "hash": "234f1333ac6435776726a7ba38d71caa",
+      "kinds": [
+        "apk"
       ]
     }
   },
