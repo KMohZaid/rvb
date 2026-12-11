@@ -609,14 +609,14 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a": {
-      "hash": "f5354bc2e1e230242858ae882667706f",
+      "hash": "647a4955f5f777c08e0c5181ae14f885",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a": {
-      "hash": "276941de6905fd8cc8cf90a232374fc2",
+      "hash": "4dbbe94bed19d022a74c19e20455ad62",
       "kinds": [
         "apk",
         "module"
@@ -637,7 +637,7 @@
       ]
     },
     "youtube-lavinhoque33-v21.39.525-all": {
-      "hash": "b4e35ce2f4fe277de1ee9b32329eed50",
+      "hash": "bfed8ac089cac995bc39f44a731884ec",
       "kinds": [
         "apk",
         "module"
@@ -1097,6 +1097,19 @@
     },
     "twitch-lurk-v32.4.0-arm-v7a": {
       "hash": "f29327064b11bd7c1bd6f6a6e0b029a2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
+      "hash": "ac55c63abffc8bae254e3497ec6c5e7a",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
+      "hash": "29c3ed01bf978a342d4e79a3e79c9954",
       "kinds": [
         "apk"
       ]
