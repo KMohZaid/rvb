@@ -177,6 +177,15 @@
     },
     "stable": {}
   },
+  "jordanwoodson/lurk-morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.kick.mobile": "cc68eeb65291030e251daf97f6a2d9d7",
+      "com.rumble.battles": "809a7f171d284288ac5bba06b344fe9b",
+      "shared": "c0efcc8c89813f0a3fcdec5a48bc2836",
+      "tv.twitch.android.app": "c2df8650f9e82cf3117919cfdf4e9aed"
+    }
+  },
   "kiraio-moe/lain-patches": {
     "beta": {},
     "stable": {
@@ -186,7 +195,11 @@
   },
   "kondratjev/morphe-patches": {
     "beta": {},
-    "stable": {}
+    "stable": {
+      "com.fatsecret.android": "17a1ec01188771da405effd248160df7",
+      "com.soundcloud.android": "18fa8ae3d83872c0c3eb02c7fedcb05a",
+      "shared": "eeeba4a4264fe2fcc53a5bbcaa76733b"
+    }
   },
   "kurageno8156-lgtm/tiktok-lite-patches": {
     "beta": {},
