@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-11T01:39:38Z"
+    "publishedAt": "2026-12-11T06:24:32Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -9513,10 +9513,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.0.0.mpp"
+        "jasonwu1994/patches-5.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -9566,8 +9566,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -9582,10 +9582,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.0.0.mpp"
+        "jasonwu1994/patches-5.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -9634,8 +9634,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -9650,10 +9650,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.0.0.mpp"
+        "jasonwu1994/patches-5.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -9702,8 +9702,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "google-phone-balu100-module-v248.0.1022333004-arm64-v8a.zip": {
       "name": "google-phone-balu100",
@@ -15956,10 +15956,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.63.0.mpp"
+        "lavinhoque33/patches-1.64.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.63.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.64.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -16074,8 +16074,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -16090,10 +16090,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.63.0.mpp"
+        "lavinhoque33/patches-1.64.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.63.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.64.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -16207,8 +16207,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "youtube-music-morphe-experimental-module-v9.47.52-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -16915,10 +16915,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.63.0.mpp"
+        "lavinhoque33/patches-1.64.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.63.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.64.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -16988,8 +16988,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -17004,10 +17004,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.63.0.mpp"
+        "lavinhoque33/patches-1.64.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.63.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.64.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17077,8 +17077,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -17093,10 +17093,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.63.0.mpp"
+        "lavinhoque33/patches-1.64.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.63.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.64.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17167,8 +17167,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -17183,10 +17183,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.63.0.mpp"
+        "lavinhoque33/patches-1.64.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.63.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.64.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17257,8 +17257,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260276",
+      "publishedAt": "2026-12-11T06:24:04Z"
     },
     "komoot-brosssh-v2026.26.7-arm-v7a.apk": {
       "name": "komoot-brosssh",
