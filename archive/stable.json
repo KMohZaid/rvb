@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-11T21:39:56Z"
+    "publishedAt": "2026-12-12T01:38:06Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -7167,16 +7167,16 @@
       "subVariant": null,
       "packageName": "tech.simha.androidtvremote",
       "patchSources": [
-        "XBadFellaX/patches-1.8.0.mpp"
+        "XBadFellaX/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/XBadFellaX/BadFella-Patches/releases/tag/v1.8.0"
+        "https://github.com/XBadFellaX/BadFella-Patches/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Remote ATV ad-free"
       ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
+      "originBuild": "260282",
+      "publishedAt": "2026-12-12T01:37:47Z"
     },
     "sofascore-heval99-v26.11.23-arm64-v8a.apk": {
       "name": "sofascore-heval99",
@@ -17862,10 +17862,10 @@
       "subVariant": null,
       "packageName": "com.kick.mobile",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Background audio",
@@ -17881,6 +17881,7 @@
         "Disable low latency",
         "Don't save searches",
         "Fill screen",
+        "Fix Back on Home",
         "Fix chat replay",
         "Guest chat",
         "Hide Clips",
@@ -17908,8 +17909,8 @@
         "Third-party badges",
         "Third-party emotes"
       ],
-      "originBuild": "260275",
-      "publishedAt": "2026-12-11T01:39:01Z"
+      "originBuild": "260282",
+      "publishedAt": "2026-12-12T01:37:47Z"
     },
     "kick-lurk-v40.35.9-arm64-v8a.apk": {
       "name": "kick-lurk",
@@ -17924,10 +17925,10 @@
       "subVariant": null,
       "packageName": "com.kick.mobile",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Background audio",
@@ -17943,6 +17944,7 @@
         "Disable low latency",
         "Don't save searches",
         "Fill screen",
+        "Fix Back on Home",
         "Fix chat replay",
         "Guest chat",
         "Hide Clips",
@@ -17970,8 +17972,8 @@
         "Third-party badges",
         "Third-party emotes"
       ],
-      "originBuild": "260275",
-      "publishedAt": "2026-12-11T01:39:01Z"
+      "originBuild": "260282",
+      "publishedAt": "2026-12-12T01:37:47Z"
     },
     "rumble-lurk-v3.25.0-arm-v7a.apk": {
       "name": "rumble-lurk",
@@ -17986,10 +17988,10 @@
       "subVariant": null,
       "packageName": "com.rumble.battles",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio interruptions",
@@ -18036,8 +18038,8 @@
         "Tabletop mode",
         "Video info while paused"
       ],
-      "originBuild": "260275",
-      "publishedAt": "2026-12-11T01:39:01Z"
+      "originBuild": "260282",
+      "publishedAt": "2026-12-12T01:37:47Z"
     },
     "rumble-lurk-v3.25.0-arm64-v8a.apk": {
       "name": "rumble-lurk",
@@ -18052,10 +18054,10 @@
       "subVariant": null,
       "packageName": "com.rumble.battles",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio interruptions",
@@ -18102,8 +18104,8 @@
         "Tabletop mode",
         "Video info while paused"
       ],
-      "originBuild": "260275",
-      "publishedAt": "2026-12-11T01:39:01Z"
+      "originBuild": "260282",
+      "publishedAt": "2026-12-12T01:37:47Z"
     },
     "soundcloud-kondratjev-v2026.12.04-release-arm64-v8a.apk": {
       "name": "soundcloud-kondratjev",
@@ -18172,10 +18174,10 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio button in picture-in-picture",
@@ -18234,8 +18236,8 @@
         "VOD chapters",
         "Watch without signing in"
       ],
-      "originBuild": "260275",
-      "publishedAt": "2026-12-11T01:39:01Z"
+      "originBuild": "260282",
+      "publishedAt": "2026-12-12T01:37:47Z"
     },
     "twitch-lurk-v32.4.0-arm64-v8a.apk": {
       "name": "twitch-lurk",
@@ -18250,10 +18252,10 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio button in picture-in-picture",
@@ -18312,8 +18314,8 @@
         "VOD chapters",
         "Watch without signing in"
       ],
-      "originBuild": "260275",
-      "publishedAt": "2026-12-11T01:39:01Z"
+      "originBuild": "260282",
+      "publishedAt": "2026-12-12T01:37:47Z"
     },
     "pixiv-piracola-v6.207.0-arm64-v8a.apk": {
       "name": "pixiv-piracola",
