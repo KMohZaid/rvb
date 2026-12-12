@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-12T10:34:54Z"
+    "publishedAt": "2026-12-12T15:03:29Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -10399,10 +10399,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -10417,8 +10417,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -10433,10 +10433,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -10451,8 +10451,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -10467,10 +10467,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -10489,8 +10489,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -10505,10 +10505,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -10527,8 +10527,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "quranify-hxreborn-v2.4.1-arm64-v8a.apk": {
       "name": "quranify-hxreborn",
@@ -10567,10 +10567,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -10601,8 +10601,8 @@
         "Speech pitch slider",
         "Speech rate slider"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "ridmik-keyboard-hxreborn-v20.0.0-all.apk": {
       "name": "ridmik-keyboard-hxreborn",
@@ -10927,10 +10927,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -10947,8 +10947,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
       "name": "terabox-hxreborn",
@@ -10963,10 +10963,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -10983,8 +10983,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "tiktok-icysymmetra-v47.4.3-arm64-v8a.apk": {
       "name": "tiktok-icysymmetra",
@@ -17447,10 +17447,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -17466,8 +17466,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "proton-mail-hxreborn-v7.12.13-arm-v7a.apk": {
       "name": "proton-mail-hxreborn",
@@ -17482,10 +17482,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -17501,8 +17501,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "mimo-hoodles-v9.30-arm-v7a.apk": {
       "name": "mimo-hoodles",
@@ -17617,10 +17617,10 @@
       "subVariant": null,
       "packageName": "com.athan",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "Dark theme",
@@ -17630,8 +17630,8 @@
         "Save images to gallery",
         "Unlock premium"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "ridmik-keyboard-hxreborn-v21.1.0-all.apk": {
       "name": "ridmik-keyboard-hxreborn",
@@ -17670,18 +17670,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "showly-hxreborn-v3.73.0-arm64-v8a.apk": {
       "name": "showly-hxreborn",
@@ -17696,18 +17696,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     },
     "calorie-counter-kondratjev-v11.11.0.1-arm64-v8a.apk": {
       "name": "calorie-counter-kondratjev",
@@ -18415,6 +18415,298 @@
       ],
       "originBuild": "260284",
       "publishedAt": "2026-12-12T06:30:36Z"
+    },
+    "aliexpress-hxreborn-v8.180.6-arm64-v8a.apk": {
+      "name": "aliexpress-hxreborn",
+      "version": "8.180.6",
+      "appKey": "aliexpress",
+      "appName": "AliExpress",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.alibaba.aliexpresshd",
+      "patchSources": [
+        "hxreborn/patches-1.103.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
+      ],
+      "appliedPatches": [
+        "Collect daily coins",
+        "Disable analytics",
+        "Disable update prompts",
+        "Enable image saving",
+        "Fix dark mode",
+        "GmsCore support",
+        "Hide navigation buttons",
+        "Remove bundle deals",
+        "Remove promotional popups",
+        "Remove sponsored items",
+        "Skip splash promotions",
+        "Spoof signature",
+        "Use daily spin"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "aliexpress-hxreborn-v8.180.6-arm-v7a.apk": {
+      "name": "aliexpress-hxreborn",
+      "version": "8.180.6",
+      "appKey": "aliexpress",
+      "appName": "AliExpress",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.alibaba.aliexpresshd",
+      "patchSources": [
+        "hxreborn/patches-1.103.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
+      ],
+      "appliedPatches": [
+        "Collect daily coins",
+        "Disable analytics",
+        "Disable update prompts",
+        "Enable image saving",
+        "Fix dark mode",
+        "GmsCore support",
+        "Hide navigation buttons",
+        "Remove bundle deals",
+        "Remove promotional popups",
+        "Remove sponsored items",
+        "Skip splash promotions",
+        "Spoof signature",
+        "Use daily spin"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "google-photos-akashsriram-unclone-v8.3.0.1032258758-arm-v7a.apk": {
+      "name": "google-photos-akashsriram-unclone",
+      "version": "8.3.0.1032258758",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": "Unclone",
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "DCIM & backup folder control",
+        "External storage & USB media scanner",
+        "Floating tab bar",
+        "Google Photos toolkit",
+        "Morphe settings",
+        "Phenotype flag manager",
+        "Remove telemetry & analytics",
+        "Restore Made for You & creation downloads",
+        "Share privacy & EXIF scrubber",
+        "Spoof features",
+        "Story fonts & Memory carousel",
+        "Timeline folder filter",
+        "GmsCore support"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "google-photos-akashsriram-unclone-v8.3.0.1032258758-arm64-v8a.apk": {
+      "name": "google-photos-akashsriram-unclone",
+      "version": "8.3.0.1032258758",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": "Unclone",
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "DCIM & backup folder control",
+        "External storage & USB media scanner",
+        "Floating tab bar",
+        "Google Photos toolkit",
+        "Morphe settings",
+        "Phenotype flag manager",
+        "Remove telemetry & analytics",
+        "Restore Made for You & creation downloads",
+        "Share privacy & EXIF scrubber",
+        "Spoof features",
+        "Story fonts & Memory carousel",
+        "Timeline folder filter",
+        "GmsCore support"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "google-photos-akashsriram-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-akashsriram",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "DCIM & backup folder control",
+        "External storage & USB media scanner",
+        "Floating tab bar",
+        "Google Photos toolkit",
+        "Morphe settings",
+        "Phenotype flag manager",
+        "Remove telemetry & analytics",
+        "Restore Made for You & creation downloads",
+        "Share privacy & EXIF scrubber",
+        "Spoof features",
+        "Story fonts & Memory carousel",
+        "Timeline folder filter",
+        "GmsCore support"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "google-photos-akashsriram-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-akashsriram",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "DCIM & backup folder control",
+        "External storage & USB media scanner",
+        "Floating tab bar",
+        "Google Photos toolkit",
+        "Morphe settings",
+        "Phenotype flag manager",
+        "Remove telemetry & analytics",
+        "Restore Made for You & creation downloads",
+        "Share privacy & EXIF scrubber",
+        "Spoof features",
+        "Story fonts & Memory carousel",
+        "Timeline folder filter",
+        "GmsCore support"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "google-photos-akashsriram-module-v8.4.0.1038368332-arm-v7a.zip": {
+      "name": "google-photos-akashsriram",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "DCIM & backup folder control",
+        "External storage & USB media scanner",
+        "Floating tab bar",
+        "Google Photos toolkit",
+        "Morphe settings",
+        "Phenotype flag manager",
+        "Remove telemetry & analytics",
+        "Restore Made for You & creation downloads",
+        "Share privacy & EXIF scrubber",
+        "Spoof features",
+        "Story fonts & Memory carousel",
+        "Timeline folder filter"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "google-photos-akashsriram-module-v8.4.0.1038368332-arm64-v8a.zip": {
+      "name": "google-photos-akashsriram",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "DCIM & backup folder control",
+        "External storage & USB media scanner",
+        "Floating tab bar",
+        "Google Photos toolkit",
+        "Morphe settings",
+        "Phenotype flag manager",
+        "Remove telemetry & analytics",
+        "Restore Made for You & creation downloads",
+        "Share privacy & EXIF scrubber",
+        "Spoof features",
+        "Story fonts & Memory carousel",
+        "Timeline folder filter"
+      ],
+      "originBuild": "260287",
+      "publishedAt": "2026-12-12T15:02:51Z"
     }
   }
 }
