@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-12T15:03:29Z"
+    "publishedAt": "2026-12-12T20:19:19Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -15956,10 +15956,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.65.0.mpp"
+        "lavinhoque33/patches-1.66.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.65.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.66.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -16076,8 +16076,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260280",
-      "publishedAt": "2026-12-11T21:39:22Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -16092,10 +16092,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.65.0.mpp"
+        "lavinhoque33/patches-1.66.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.65.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.66.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -16211,8 +16211,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260280",
-      "publishedAt": "2026-12-11T21:39:22Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "youtube-music-morphe-experimental-module-v9.47.52-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -16919,10 +16919,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.65.0.mpp"
+        "lavinhoque33/patches-1.66.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.65.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.66.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -16992,8 +16992,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260280",
-      "publishedAt": "2026-12-11T21:39:22Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -17008,10 +17008,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.65.0.mpp"
+        "lavinhoque33/patches-1.66.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.65.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.66.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17081,8 +17081,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260280",
-      "publishedAt": "2026-12-11T21:39:22Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -17097,10 +17097,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.65.0.mpp"
+        "lavinhoque33/patches-1.66.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.65.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.66.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17171,8 +17171,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260280",
-      "publishedAt": "2026-12-11T21:39:22Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -17187,10 +17187,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.65.0.mpp"
+        "lavinhoque33/patches-1.66.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.65.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.66.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17261,8 +17261,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260280",
-      "publishedAt": "2026-12-11T21:39:22Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "komoot-brosssh-v2026.26.7-arm-v7a.apk": {
       "name": "komoot-brosssh",
@@ -18330,10 +18330,10 @@
       "subVariant": null,
       "packageName": "jp.pxv.android",
       "patchSources": [
-        "Piracola/patches-1.9.1.mpp"
+        "Piracola/patches-1.9.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.1"
+        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.2"
       ],
       "appliedPatches": [
         "Pixiv AI Work Flagger",
@@ -18349,8 +18349,8 @@
         "Pixiv Search Ranking",
         "Pixiv-Patched Drawer Entry"
       ],
-      "originBuild": "260286",
-      "publishedAt": "2026-12-12T10:34:46Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "pixiv-piracola-v6.207.0-arm-v7a.apk": {
       "name": "pixiv-piracola",
@@ -18365,10 +18365,10 @@
       "subVariant": null,
       "packageName": "jp.pxv.android",
       "patchSources": [
-        "Piracola/patches-1.9.1.mpp"
+        "Piracola/patches-1.9.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.1"
+        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.2"
       ],
       "appliedPatches": [
         "Pixiv AI Work Flagger",
@@ -18384,8 +18384,8 @@
         "Pixiv Search Ranking",
         "Pixiv-Patched Drawer Entry"
       ],
-      "originBuild": "260286",
-      "publishedAt": "2026-12-12T10:34:46Z"
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     },
     "prime-video-ajstrick81-android-tv-clone-v6.24.15+v16.0.1.422-allAbis-arm-v7a.apk": {
       "name": "prime-video-ajstrick81-android-tv-clone",
@@ -18707,6 +18707,242 @@
       ],
       "originBuild": "260287",
       "publishedAt": "2026-12-12T15:02:51Z"
+    },
+    "chess-com-hyzor-v4.10.36-googleplay-arm64-v8a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.36-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
+    },
+    "chess-com-hyzor-v4.10.36-googleplay-arm-v7a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.36-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
+    },
+    "nova-launcher-hyzor-v90700-arm64-v8a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90700",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
+    },
+    "nova-launcher-hyzor-module-v90700-arm-v7a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90700",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
+    },
+    "nova-launcher-hyzor-v90700-arm-v7a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90700",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
+    },
+    "nova-launcher-hyzor-module-v90700-arm64-v8a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90700",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
+    },
+    "trakt-tv-hyzor-v3.32.0-arm-v7a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.32.0",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
+    },
+    "trakt-tv-hyzor-v3.32.0-arm64-v8a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.32.0",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.22.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260288",
+      "publishedAt": "2026-12-12T20:18:42Z"
     }
   }
 }
