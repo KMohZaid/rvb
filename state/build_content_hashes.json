@@ -609,14 +609,14 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a": {
-      "hash": "7383692295be8ed77b9abf95e819c6a6",
+      "hash": "483754fa4e1bbb28c13b4215b3617f51",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a": {
-      "hash": "eb1c164e56c00be73c3ea217bc9865c4",
+      "hash": "32fb17ee4eefbc57a873be01c0f8eb77",
       "kinds": [
         "apk",
         "module"
@@ -637,7 +637,7 @@
       ]
     },
     "youtube-lavinhoque33-v21.39.525-all": {
-      "hash": "bf8eec2d6f2fe1d24b9970d65f71a094",
+      "hash": "bea041453acb28e6e135e7d465e9a747",
       "kinds": [
         "apk",
         "module"
@@ -1115,13 +1115,13 @@
       ]
     },
     "pixiv-piracola-v6.207.0-arm-v7a": {
-      "hash": "dd19c0608a40b95b77b6559e21366997",
+      "hash": "35691acad8da5e29a7aad54d34ad9775",
       "kinds": [
         "apk"
       ]
     },
     "pixiv-piracola-v6.207.0-arm64-v8a": {
-      "hash": "be119043533f4bfda51c66132b39bdc8",
+      "hash": "3573d91df8f994ac734b8499f0531cc3",
       "kinds": [
         "apk"
       ]
@@ -1185,6 +1185,44 @@
     },
     "google-photos-akashsriram-unclone-v8.3.0.1032258758-arm-v7a": {
       "hash": "eb6f2c2b2472d871239b00ca7c5d47d9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "nova-launcher-hyzor-v90700-arm64-v8a": {
+      "hash": "a36be1df857f0b86e0d954b9317d4179",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "chess-com-hyzor-v4.10.36-googleplay-arm-v7a": {
+      "hash": "79f120431bc1f79d0d6fc6c2fa87ba62",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-hyzor-v4.10.36-googleplay-arm64-v8a": {
+      "hash": "4cf8dc0f8fed962bdb6be15920a6bdf8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "nova-launcher-hyzor-v90700-arm-v7a": {
+      "hash": "5248fccf6a0fc3b3cce8c99eb95bf7cb",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "trakt-tv-hyzor-v3.32.0-arm64-v8a": {
+      "hash": "0d8f8817c1ec25dfba5bfd52c9686f2d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-hyzor-v3.32.0-arm-v7a": {
+      "hash": "1ba51b594dea474a884ce9ff6185bc3e",
       "kinds": [
         "apk"
       ]
