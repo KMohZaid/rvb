@@ -1048,13 +1048,13 @@
       ]
     },
     "kick-lurk-v40.35.9-arm-v7a": {
-      "hash": "fd8f7949de9adf377f5e2b00aaa80feb",
+      "hash": "c1f3526d8e4e06c91c05a4341f7811aa",
       "kinds": [
         "apk"
       ]
     },
     "kick-lurk-v40.35.9-arm64-v8a": {
-      "hash": "adbb23a473ff3ff92e74fcd991194ec2",
+      "hash": "ae3d4eba8cc2fe436677e98ce3be3892",
       "kinds": [
         "apk"
       ]
@@ -1066,13 +1066,13 @@
       ]
     },
     "rumble-lurk-v3.25.0-arm64-v8a": {
-      "hash": "3de2c4ff495501c4fb42d204a23f0c03",
+      "hash": "e0eb5372c21e8ba2f1f9d9517ff99043",
       "kinds": [
         "apk"
       ]
     },
     "rumble-lurk-v3.25.0-arm-v7a": {
-      "hash": "60d7213e07aa13c54ade45beba6b0cdd",
+      "hash": "1b4c7a44bc37033a98ea837a8a67cfbf",
       "kinds": [
         "apk"
       ]
@@ -1090,13 +1090,13 @@
       ]
     },
     "twitch-lurk-v32.4.0-arm64-v8a": {
-      "hash": "97306482dc650a25203480e599201b13",
+      "hash": "cccdab95c2b70d8258c01b9ad779c9f1",
       "kinds": [
         "apk"
       ]
     },
     "twitch-lurk-v32.4.0-arm-v7a": {
-      "hash": "f29327064b11bd7c1bd6f6a6e0b029a2",
+      "hash": "119d517caf92b413a25868bf4bc35234",
       "kinds": [
         "apk"
       ]
@@ -1141,6 +1141,12 @@
     },
     "facebook-andrewliang25-v577.0.0.50.72-arm64-v8a": {
       "hash": "234f1333ac6435776726a7ba38d71caa",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "remote-for-android-tv-xbadfellax-v6.1.0-all": {
+      "hash": "95df1fe4139cd8dca9d1db1d09a292d1",
       "kinds": [
         "apk"
       ]
