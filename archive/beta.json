@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-12T08:34:51Z"
+    "publishedAt": "2026-12-13T00:05:43Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -3161,10 +3161,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.0-dev.1.mpp"
+        "jasonwu1994/patches-5.1.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.3"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -3214,8 +3214,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260283",
-      "publishedAt": "2026-12-12T06:24:22Z"
+      "originBuild": "260289",
+      "publishedAt": "2026-12-13T00:05:26Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -3230,10 +3230,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.0-dev.1.mpp"
+        "jasonwu1994/patches-5.1.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.3"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -3282,8 +3282,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260283",
-      "publishedAt": "2026-12-12T06:24:22Z"
+      "originBuild": "260289",
+      "publishedAt": "2026-12-13T00:05:26Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -3298,10 +3298,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.0-dev.1.mpp"
+        "jasonwu1994/patches-5.1.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.3"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -3350,8 +3350,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260283",
-      "publishedAt": "2026-12-12T06:24:22Z"
+      "originBuild": "260289",
+      "publishedAt": "2026-12-13T00:05:26Z"
     },
     "youtube-morphe-experimental-module-v21.49.127-SECONDARY-all.zip": {
       "name": "youtube-morphe-experimental",
@@ -4501,10 +4501,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4544,8 +4544,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260281",
-      "publishedAt": "2026-12-12T01:31:33Z"
+      "originBuild": "260289",
+      "publishedAt": "2026-12-13T00:05:26Z"
     },
     "truecaller-heval99-v26.48.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -4560,10 +4560,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4604,8 +4604,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260281",
-      "publishedAt": "2026-12-12T01:31:33Z"
+      "originBuild": "260289",
+      "publishedAt": "2026-12-13T00:05:26Z"
     },
     "truecaller-heval99-v26.48.7-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -4620,10 +4620,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4664,8 +4664,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260281",
-      "publishedAt": "2026-12-12T01:31:33Z"
+      "originBuild": "260289",
+      "publishedAt": "2026-12-13T00:05:26Z"
     },
     "truecaller-heval99-module-v26.48.7-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -4680,10 +4680,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4723,8 +4723,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260281",
-      "publishedAt": "2026-12-12T01:31:33Z"
+      "originBuild": "260289",
+      "publishedAt": "2026-12-13T00:05:26Z"
     },
     "instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
       "name": "instagram-piko-clone",
