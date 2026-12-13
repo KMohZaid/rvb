@@ -616,7 +616,7 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a": {
-      "hash": "189d551e67a666520db923460a1c48e8",
+      "hash": "33411b03fe3df3d6df22d612c4479b2c",
       "kinds": [
         "apk",
         "module"
@@ -656,7 +656,7 @@
       ]
     },
     "albo-save-organize-hxreborn-v1.28.2-arm64-v8a": {
-      "hash": "adbbd41905ab19fdeb4bfa51842106d3",
+      "hash": "a29cd28e9700b4f9eb9e36be6f4dd03d",
       "kinds": [
         "apk"
       ]
@@ -746,7 +746,7 @@
       ]
     },
     "terabox-hxreborn-v4.30.0-arm64-v8a": {
-      "hash": "e3b27b74554348478985d8c59e0dfe0e",
+      "hash": "bb702826467f2792a2b600709ca4b98f",
       "kinds": [
         "apk"
       ]
@@ -758,19 +758,19 @@
       ]
     },
     "terabox-hxreborn-v4.30.0-arm-v7a": {
-      "hash": "df7f73ed05f5dbc08966c18694d98180",
+      "hash": "63c2dda77abb4a1871a2abdc12479cf4",
       "kinds": [
         "apk"
       ]
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a": {
-      "hash": "76add80f7affe4e34a388fe11ff4bdde",
+      "hash": "47356a01af62d78f3f4ced70185c55c9",
       "kinds": [
         "apk"
       ]
     },
     "proton-pass-hxreborn-v1.43.0-arm-v7a": {
-      "hash": "a562a813b6f84709f2e7e76c9ed91414",
+      "hash": "68ef918877cd252b4209ff9d34278b42",
       "kinds": [
         "apk"
       ]
@@ -782,7 +782,7 @@
       ]
     },
     "internet-speed-meter-lite-hxreborn-v1.7.0-lite-all": {
-      "hash": "ea49e9112ab6aa54f78c25b175980f46",
+      "hash": "3c4dc9b0300a1c73fd3ff8c0862f9d71",
       "kinds": [
         "apk"
       ]
@@ -794,7 +794,7 @@
       ]
     },
     "musicolet-hxreborn-v6.14.1build540-all": {
-      "hash": "e04394e29c5fd8bdcdefe70c227026dc",
+      "hash": "1b4999f2935b6ab5a1293f1233147ce8",
       "kinds": [
         "apk"
       ]
@@ -807,7 +807,7 @@
       ]
     },
     "musicolet-cast-plugin-hxreborn-v1.9-all": {
-      "hash": "2fc53492a022ff705af1e05b8e287e66",
+      "hash": "b39f8d32423875f94cf631d5cff954a0",
       "kinds": [
         "apk"
       ]
@@ -826,37 +826,37 @@
       ]
     },
     "proton-lumo-hxreborn-v2.2.0-nogms-all": {
-      "hash": "bfbcd73c3618ac5fbe6b4e305fd838b7",
+      "hash": "ed5dddfe2ab8c8b87bc6fde21d459b99",
       "kinds": [
         "apk"
       ]
     },
     "proton-mail-hxreborn-v7.12.13-arm64-v8a": {
-      "hash": "7182f459323aca5ce2ad36a187c56803",
+      "hash": "d45625e53abcae9194124c3424b17e7e",
       "kinds": [
         "apk"
       ]
     },
     "proton-mail-hxreborn-v7.12.13-arm-v7a": {
-      "hash": "edb029fa29595fab6864e57dde00cfc0",
+      "hash": "057e647def0ab960929d24ae2dc0166a",
       "kinds": [
         "apk"
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "9f1665a7a3a1bb81fbe50a98ed0fdf19",
+      "hash": "2a75cc01b6a8fc4bafd7a4b6d22b717e",
       "kinds": [
         "apk"
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a": {
-      "hash": "cc59de8e7c843b698f3b86684fce036b",
+      "hash": "d378b72b7aa0d4757013ef27edcfd7ee",
       "kinds": [
         "apk"
       ]
     },
     "quranify-hxreborn-v2.4.1-arm64-v8a": {
-      "hash": "344926b1888150156cb1772d3c88ca48",
+      "hash": "7790f6a8305e8236e2e5fd9685795f56",
       "kinds": [
         "apk"
       ]
@@ -880,13 +880,13 @@
       ]
     },
     "samsung-browser-sbrowserx-v31.0.2.41-arm64-v8a": {
-      "hash": "086ccbe5eb10de317ca01f045ac32200",
+      "hash": "8649c827d5fa17e75ba49db09f646072",
       "kinds": [
         "apk"
       ]
     },
     "readera-hxreborn-v26.11.06+2360-all": {
-      "hash": "82db5037df3461e53f9104bf4abeb0ec",
+      "hash": "2b14c1cbb4d6b609c69f1c6597549d98",
       "kinds": [
         "apk"
       ]
@@ -904,13 +904,13 @@
       ]
     },
     "x-plore-file-manager-hxreborn-v4.54.00-all": {
-      "hash": "2e969ae02e19582a24db3932d5f4efb9",
+      "hash": "b0a2b7f5043ac5c6064d17e61ee9bffa",
       "kinds": [
         "apk"
       ]
     },
     "yuka-food-cosmetic-scanner-hxreborn-v5.9.1-all": {
-      "hash": "3f3ae3a2509ac788e86227f0762c9e48",
+      "hash": "48b9cb3b9a1fa62801ca272401f31a4a",
       "kinds": [
         "apk"
       ]
@@ -964,13 +964,13 @@
       ]
     },
     "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a": {
-      "hash": "70fea0648da835fe4720e449ecb1aed2",
+      "hash": "9c826d88c10995b0e9949643be642521",
       "kinds": [
         "apk"
       ]
     },
     "hbo-max-ajstrick81-android-tv-v7.9.0.61-all": {
-      "hash": "4705fcc559cb0ceafae499bb0b75d028",
+      "hash": "e6349c386d0116610786d935906147f3",
       "kinds": [
         "apk"
       ]
@@ -982,13 +982,13 @@
       ]
     },
     "peacock-ajstrick81-android-tv-v7.10.102-all": {
-      "hash": "fdaaf1826b7a177567838626df0338cd",
+      "hash": "bdcb601ad98069112d8f08ae75fd157c",
       "kinds": [
         "apk"
       ]
     },
     "vix-ajstrick81-android-tv-v4.52.0_tv-all": {
-      "hash": "db90f1bd7d147223bd74c9276f5f8fc6",
+      "hash": "a971c789254c10ed035ab694fcaa92ea",
       "kinds": [
         "apk"
       ]
@@ -1000,7 +1000,7 @@
       ]
     },
     "plutotv-ajstrick81-android-tv-v5.66.0-leanback-all": {
-      "hash": "103cc111f914bccce0863ff847a1cf04",
+      "hash": "83b6e5521481728bf54d97af9b8513ad",
       "kinds": [
         "apk"
       ]
@@ -1012,25 +1012,25 @@
       ]
     },
     "showly-hxreborn-v3.73.0-arm64-v8a": {
-      "hash": "392bd4eea573624758b0bbf4c9155da0",
+      "hash": "441dcfbbd183d66b2e6feebfd1d1d748",
       "kinds": [
         "apk"
       ]
     },
     "showly-hxreborn-v3.73.0-arm-v7a": {
-      "hash": "01a98f743db7bea68daecfd6cebda111",
+      "hash": "9bbcf7677a1a231ec0077defa202f668",
       "kinds": [
         "apk"
       ]
     },
     "athan-hxreborn-v11.0.9-all": {
-      "hash": "417e314262afaef706b0b22f8fcccaac",
+      "hash": "c602e7a7a35c75288861a7a7ba667179",
       "kinds": [
         "apk"
       ]
     },
     "twitch-ajstrick81-android-tv-v13.0.0.2-all": {
-      "hash": "2ca27ec7086a1a5c918656590e29a07a",
+      "hash": "b568de7340b57cf36a11003002cc3d32",
       "kinds": [
         "apk"
       ]
@@ -1134,7 +1134,7 @@
       ]
     },
     "prime-video-ajstrick81-android-tv-clone-v6.24.15+v16.0.1.422-allAbis-arm-v7a": {
-      "hash": "674507332200c3986ddea2c41acf9225",
+      "hash": "dfb37be478156f366c59a7e18288e08f",
       "kinds": [
         "apk"
       ]
@@ -1152,13 +1152,13 @@
       ]
     },
     "aliexpress-hxreborn-v8.180.6-arm-v7a": {
-      "hash": "f2c587e942e1834ec36ccf90a9dac0c3",
+      "hash": "efcff5a4fbd97713b5f8d2e6cfe86e35",
       "kinds": [
         "apk"
       ]
     },
     "aliexpress-hxreborn-v8.180.6-arm64-v8a": {
-      "hash": "491db8297a788ffbaede5a3c41eddb2f",
+      "hash": "bbd76ef4b288b361c73cf3f1e1a755b3",
       "kinds": [
         "apk"
       ]
@@ -1327,6 +1327,20 @@
       "hash": "a8c51b089846c69b71a60634913f5a89",
       "kinds": [
         "apk"
+      ]
+    },
+    "youtube-music-lavinhoque33-v9.50.51-arm64-v8a": {
+      "hash": "75fffae26d13cea71bd0a49e7dd285b4",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-lavinhoque33-v21.49.128-all": {
+      "hash": "364e98b6b7cd146c65f189e344a60b40",
+      "kinds": [
+        "apk",
+        "module"
       ]
     }
   },
