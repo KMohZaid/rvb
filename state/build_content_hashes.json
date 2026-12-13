@@ -1274,6 +1274,36 @@
       "kinds": [
         "apk"
       ]
+    },
+    "facebook-hushfacebook-v589.0.0.103.55-arm64-v8a": {
+      "hash": "a96a2929646f3398cc6b19c86db48642",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-v589.0.0.103.55-arm-v7a": {
+      "hash": "13515ef6149b2923e979d8d27a778bc5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-material-you-v589.0.0.103.55-arm64-v8a": {
+      "hash": "33aab859a7f3a9b824bbcfb195adbf35",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pinterest-hushpinterest-v14.47.0-arm64-v8a": {
+      "hash": "dddc92f52046cc04f6c9fb87c6a66622",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-material-you-v589.0.0.103.55-arm-v7a": {
+      "hash": "40bfc60cb9808d4491b6419b93fe0b7d",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
