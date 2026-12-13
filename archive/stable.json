@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-13T05:11:19Z"
+    "publishedAt": "2026-12-13T06:45:00Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -8816,14 +8816,15 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.27.0.mpp"
+        "SysAdminDoc/patches-0.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.27.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
       ],
       "appliedPatches": [
         "Allow screenshots",
         "Ask before a like",
+        "Audio delay",
         "Block Instant Games ads",
         "Block ad telemetry",
         "Block background ad prefetch",
@@ -8951,8 +8952,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260292",
+      "publishedAt": "2026-12-13T06:44:43Z"
     },
     "facebook-hushfacebook-material-you-v589.0.0.103.55-arm64-v8a.apk": {
       "name": "facebook-hushfacebook-material-you",
@@ -8967,14 +8968,15 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.27.0.mpp"
+        "SysAdminDoc/patches-0.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.27.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
       ],
       "appliedPatches": [
         "Allow screenshots",
         "Ask before a like",
+        "Audio delay",
         "Block Instant Games ads",
         "Block ad telemetry",
         "Block background ad prefetch",
@@ -9102,8 +9104,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260292",
+      "publishedAt": "2026-12-13T06:44:43Z"
     },
     "facebook-hushfacebook-v589.0.0.103.55-arm-v7a.apk": {
       "name": "facebook-hushfacebook",
@@ -9118,15 +9120,16 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.27.0.mpp"
+        "SysAdminDoc/patches-0.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.27.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
       ],
       "appliedPatches": [
         "AMOLED black theme",
         "Allow screenshots",
         "Ask before a like",
+        "Audio delay",
         "Block Instant Games ads",
         "Block ad telemetry",
         "Block background ad prefetch",
@@ -9253,8 +9256,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260292",
+      "publishedAt": "2026-12-13T06:44:43Z"
     },
     "facebook-hushfacebook-v589.0.0.103.55-arm64-v8a.apk": {
       "name": "facebook-hushfacebook",
@@ -9269,15 +9272,16 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.27.0.mpp"
+        "SysAdminDoc/patches-0.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.27.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
       ],
       "appliedPatches": [
         "AMOLED black theme",
         "Allow screenshots",
         "Ask before a like",
+        "Audio delay",
         "Block Instant Games ads",
         "Block ad telemetry",
         "Block background ad prefetch",
@@ -9404,8 +9408,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260292",
+      "publishedAt": "2026-12-13T06:44:43Z"
     },
     "facebook-andrewliang25-v577.0.0.50.72-arm64-v8a.apk": {
       "name": "facebook-andrewliang25",
@@ -19795,6 +19799,87 @@
       ],
       "originBuild": "260291",
       "publishedAt": "2026-12-13T05:10:41Z"
+    },
+    "pinterest-hushpinterest-v14.47.0-arm64-v8a.apk": {
+      "name": "pinterest-hushpinterest",
+      "version": "14.47.0",
+      "appKey": "pinterest",
+      "appName": "Pinterest",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushpinterest",
+      "brandName": "HushPinterest",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.pinterest",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.17.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushPinterest/releases/tag/v0.0.17"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Best video quality",
+        "Board order when saving",
+        "Custom font",
+        "Custom save sound",
+        "Custom splash logo",
+        "Customize board tabs",
+        "Disable analytics",
+        "Disable update nag",
+        "Download board",
+        "Download pins",
+        "Expand board list",
+        "Filter feed",
+        "Filter pin menu",
+        "Fix push notifications",
+        "Fold related pins",
+        "Full-size profile photos",
+        "GmsCore support",
+        "Hide AI-labeled pins",
+        "Hide Assistant",
+        "Hide Inbox updates",
+        "Hide ads",
+        "Hide advertising ID",
+        "Hide blue highlight ring",
+        "Hide closeup buttons",
+        "Hide comments",
+        "Hide creator name on pins",
+        "Hide header buttons",
+        "Hide navigation buttons",
+        "Hide pin author",
+        "Hide pin title and description",
+        "Hide pop-up banners",
+        "Hide related pins",
+        "Hide save toasts",
+        "Hide search history",
+        "Hide shopping and product pins",
+        "Hide suggested boards",
+        "Hide survey prompts",
+        "Hide topic suggestions",
+        "Hide visual search thumbnails",
+        "HushPinterest settings",
+        "Keep Home feed",
+        "Let the screen sleep",
+        "Like and comment history",
+        "Long-press download",
+        "No screenshot share menu",
+        "Open links in your browser",
+        "Original-quality images",
+        "Pin video playback",
+        "Pinch to zoom only",
+        "Quiet email reminders",
+        "Remove ad tracking permissions",
+        "Show image size",
+        "Show posted date",
+        "Spoof signature for Google sign-in",
+        "Strip link tracking",
+        "Swipe down to close pins",
+        "System share sheet"
+      ],
+      "originBuild": "260292",
+      "publishedAt": "2026-12-13T06:44:43Z"
     }
   }
 }
