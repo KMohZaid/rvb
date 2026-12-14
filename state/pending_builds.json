@@ -1,5 +1,16 @@
 {
-  "stable": {},
+  "stable": {
+    "YouTubeMusic-Morphe-Experimental": {
+      "reason": "retry",
+      "arches": [
+        "arm-v7a"
+      ],
+      "attempts": 1,
+      "parked": false,
+      "run": 49303205225,
+      "ts": "2026-12-14T14:25:12Z"
+    }
+  },
   "beta": {
     "YouTubeMusic-Morphe-Experimental": {
       "reason": "retry",
