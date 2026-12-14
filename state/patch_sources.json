@@ -63,13 +63,13 @@
     "stable_date": "2026-12-09T16:23:03Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.6.0-dev.15",
-    "beta_date": "2026-12-14T08:21:00Z",
+    "beta": "v2.6.1-dev.1",
+    "beta_date": "2026-12-14T10:27:18Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
-    "stable": "v2.5.0",
-    "stable_date": "2026-12-04T08:52:51Z"
+    "stable": "v2.6.0",
+    "stable_date": "2026-12-14T09:40:44Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.1-dev.1",
@@ -477,8 +477,8 @@
     "stable_date": "2026-09-27T18:29:23Z"
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.105.0-dev.5",
-    "beta_date": "2026-12-14T08:29:27Z",
+    "beta": "v1.105.0-dev.6",
+    "beta_date": "2026-12-14T12:50:57Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
@@ -626,8 +626,8 @@
     "blocked": false,
     "host": "github",
     "repo": "lavinhoque33/revanced-patches",
-    "stable": "v1.69.0",
-    "stable_date": "2026-12-14T03:15:56Z"
+    "stable": "v1.69.1",
+    "stable_date": "2026-12-14T10:23:19Z"
   },
   "liongalahad/nuviotv-morphe-patches": {
     "beta": "v1.0.0-beta.3",
@@ -792,8 +792,8 @@
     "stable_date": "2026-12-13T16:10:07Z"
   },
   "wchill/patcheddit": {
-    "beta": "v2.7.0-dev.1",
-    "beta_date": "2026-12-14T07:49:32Z",
+    "beta": "v2.7.0-dev.2",
+    "beta_date": "2026-12-14T10:17:11Z",
     "blocked": false,
     "host": "github",
     "repo": "wchill/patcheddit",
