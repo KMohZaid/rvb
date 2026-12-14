@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-14T00:00:55Z"
+    "publishedAt": "2026-12-14T04:14:26Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -5473,17 +5473,17 @@
       "subVariant": null,
       "packageName": "com.wbd.hbomax",
       "patchSources": [
-        "ajstrick81/patches-1.68.0.mpp"
+        "ajstrick81/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.68.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "HBO Max - Disable Ads",
         "HBO Max - Prefer Ad-Free Stream"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "hermit-mwbra130-v31.8.0-arm64-v8a.apk": {
       "name": "hermit-mwbra130",
@@ -6916,17 +6916,17 @@
       "subVariant": null,
       "packageName": "com.peacocktv.peacockandroid",
       "patchSources": [
-        "ajstrick81/patches-1.68.0.mpp"
+        "ajstrick81/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.68.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Skip ads"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "photomath-devanced-v8.48.0-arm-v7a.apk": {
       "name": "photomath-devanced",
@@ -7020,18 +7020,18 @@
       "subVariant": null,
       "packageName": "tv.pluto.android",
       "patchSources": [
-        "ajstrick81/patches-1.68.0.mpp"
+        "ajstrick81/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.68.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Mask live ad breaks (black screen + mute)",
         "Skip ads"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "prime-video-ajstrick81-android-tv-clone-v6.24.13+v16.0.1.93-allAbis-arm-v7a.apk": {
       "name": "prime-video-ajstrick81-android-tv-clone",
@@ -7075,10 +7075,10 @@
       "subVariant": null,
       "packageName": "com.amazon.amazonvideo.livingroom",
       "patchSources": [
-        "ajstrick81/patches-1.68.0.mpp"
+        "ajstrick81/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.68.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -7087,8 +7087,8 @@
         "Prime Video extension",
         "Skip ads"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "reddit-adobo-v2026.47.0-arm64-v8a.apk": {
       "name": "reddit-adobo",
@@ -7859,16 +7859,16 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "ajstrick81/patches-1.68.0.mpp"
+        "ajstrick81/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.68.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Block TV ads"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "unified-remote-mwbra130-v3.25.1-all.apk": {
       "name": "unified-remote-mwbra130",
@@ -7907,17 +7907,17 @@
       "subVariant": null,
       "packageName": "com.univision.prendetv",
       "patchSources": [
-        "ajstrick81/patches-1.68.0.mpp"
+        "ajstrick81/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.68.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Override certificate pinning",
         "Skip ads"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "viber-devanced-v26.1.2.0-arm64-v8a.apk": {
       "name": "viber-devanced",
@@ -16923,10 +16923,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.68.0.mpp"
+        "lavinhoque33/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.68.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -16996,8 +16996,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -17101,10 +17101,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.68.0.mpp"
+        "lavinhoque33/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.68.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17175,8 +17175,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -18406,10 +18406,10 @@
       "subVariant": "Clone",
       "packageName": "com.amazon.amazonvideo.livingroom.mod",
       "patchSources": [
-        "ajstrick81/patches-1.68.0.mpp"
+        "ajstrick81/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.68.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -18419,8 +18419,8 @@
         "Skip ads",
         "Clone Prime Video"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "aliexpress-hxreborn-v8.180.6-arm64-v8a.apk": {
       "name": "aliexpress-hxreborn",
@@ -20460,10 +20460,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.68.0.mpp"
+        "lavinhoque33/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.68.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -20580,8 +20580,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "youtube-lavinhoque33-module-v21.49.128-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -20596,10 +20596,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.68.0.mpp"
+        "lavinhoque33/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.68.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -20715,8 +20715,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -20731,10 +20731,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.68.0.mpp"
+        "lavinhoque33/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.68.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -20804,8 +20804,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -20820,10 +20820,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.68.0.mpp"
+        "lavinhoque33/patches-1.69.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.68.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -20894,8 +20894,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260301",
+      "publishedAt": "2026-12-14T04:13:40Z"
     }
   }
 }
