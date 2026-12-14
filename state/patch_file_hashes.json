@@ -361,6 +361,13 @@
       "shared": "011aedbdc4346e64a11d898ab17e772e"
     }
   },
+  "sysadmindoc/hushgram": {
+    "beta": {},
+    "stable": {
+      "com.instagram.android": "ce643d904ebdad46b6bf6afdb9da2a03",
+      "shared": "0c71992c7f382b53d9596000fb3c9b44"
+    }
+  },
   "sysadmindoc/hushmessenger": {
     "beta": {},
     "stable": {
@@ -420,8 +427,8 @@
   },
   "wchill/patcheddit": {
     "beta": {
-      "com.rubenmayayo.reddit": "aef24c230ad5b1f84a7288e6c02669c8",
-      "shared": "234adf15bfa57b708485a97588c06cf3"
+      "com.rubenmayayo.reddit": "ab60d9347fb7723b7c5d715144294846",
+      "shared": "e86843ae0777a257db2009c9030b0a82"
     },
     "stable": {
       "com.rubenmayayo.reddit": "ac1d16eab1d76c44bb33566e7bcd5ad1",
