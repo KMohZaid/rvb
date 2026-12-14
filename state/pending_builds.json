@@ -6,10 +6,10 @@
       "arches": [
         "arm-v7a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 49249148214,
-      "ts": "2026-12-14T09:09:59Z",
+      "run": 49303205225,
+      "ts": "2026-12-14T14:11:02Z",
       "cfg": "eef02ba8ff5abee16ac2a493944373c3f40a88a9"
     }
   }
