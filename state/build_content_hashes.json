@@ -1370,6 +1370,18 @@
         "apk",
         "module"
       ]
+    },
+    "instagram-hushgram-v458.0.0.58.163-arm64-v8a": {
+      "hash": "b836a9007cec88ec66a756e9740c8a0a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-clone-v458.0.0.58.163-arm64-v8a": {
+      "hash": "375f14a4f11927922d4600f01d37c7c6",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
