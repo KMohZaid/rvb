@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-14T14:12:44Z"
+    "publishedAt": "2026-12-14T21:44:38Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -6264,10 +6264,10 @@
       "subVariant": null,
       "packageName": "com.rubenmayayo.reddit",
       "patchSources": [
-        "wchill/patches-2.7.0-dev.2.mpp"
+        "wchill/patches-2.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/wchill/patcheddit/releases/tag/v2.7.0-dev.2"
+        "https://github.com/wchill/patcheddit/releases/tag/v2.7.0-dev.1"
       ],
       "appliedPatches": [
         "Add Boost Search bottom navigation",
@@ -6289,7 +6289,6 @@
         "Fix escaped URLs",
         "Fix image search",
         "Fix random subreddit",
-        "Flag users",
         "Full Boost backup",
         "Import and export OAuth tokens",
         "Load all inline media",
@@ -6316,8 +6315,8 @@
         "Use Reddit for image uploads",
         "Fix broken markdown links"
       ],
-      "originBuild": "260303",
-      "publishedAt": "2026-12-14T14:11:13Z"
+      "originBuild": "260305",
+      "publishedAt": "2026-12-14T21:44:31Z"
     }
   }
 }
