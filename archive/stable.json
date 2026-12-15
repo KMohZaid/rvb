@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-15T15:02:52Z"
+    "publishedAt": "2026-12-15T19:47:23Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -18890,10 +18890,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.9.0.mpp"
+        "lokesh-sparrow/patches-3.10.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.9.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.10.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -18917,8 +18917,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260291",
-      "publishedAt": "2026-12-13T05:10:41Z"
+      "originBuild": "260312",
+      "publishedAt": "2026-12-15T19:47:10Z"
     },
     "linkedin-lokesh-v4.1.1283-arm-v7a.apk": {
       "name": "linkedin-lokesh",
@@ -18933,10 +18933,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.9.0.mpp"
+        "lokesh-sparrow/patches-3.10.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.9.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.10.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -18960,8 +18960,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260291",
-      "publishedAt": "2026-12-13T05:10:41Z"
+      "originBuild": "260312",
+      "publishedAt": "2026-12-15T19:47:10Z"
     },
     "tiktok-hushfeed-v48.2.1-arm-v7a.apk": {
       "name": "tiktok-hushfeed",
