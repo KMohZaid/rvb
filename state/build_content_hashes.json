@@ -616,7 +616,7 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a": {
-      "hash": "295b1fa833129afa93624e837432eeb9",
+      "hash": "4490badc02e8048c90867191874601b4",
       "kinds": [
         "apk",
         "module"
@@ -1330,14 +1330,14 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a": {
-      "hash": "37e9a74b33580e2af76cabc84926ac4a",
+      "hash": "fcc84bb0774d59aba2abaa525a18c450",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-lavinhoque33-v21.49.128-all": {
-      "hash": "c5e2e1e608e261300f361cce8f7293a6",
+      "hash": "ae6618154a17616d06a6ea3ebf01f940",
       "kinds": [
         "apk",
         "module"
@@ -1471,6 +1471,30 @@
     },
     "unified-remote-mwbra130-v3.25.1-all": {
       "hash": "7fa423b6184844f819dbfea91e14d096",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-clone-v459.0.0.47.68-arm64-v8a": {
+      "hash": "b808e1b8ad9befc45a3cee4a153ab605",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-v459.0.0.47.68-arm-v7a": {
+      "hash": "0649e762ee607743cb4628cb4a17b523",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-v459.0.0.47.68-arm64-v8a": {
+      "hash": "7ff507879f49021dc183270a0b7610eb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-clone-v459.0.0.47.68-arm-v7a": {
+      "hash": "93b14bb8cacb01a99a95ab0ff1c97b2f",
       "kinds": [
         "apk"
       ]
