@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T01:04:25Z"
+    "publishedAt": "2026-12-16T01:11:59Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -5080,50 +5080,6 @@
       "originBuild": "260264",
       "publishedAt": "2026-12-09T14:28:45Z"
     },
-    "discord-revenge-v357.13-Stable-arm-v7a.apk": {
-      "name": "discord-revenge",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
-    "discord-revenge-v357.13-Stable-arm64-v8a.apk": {
-      "name": "discord-revenge",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
     "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all.apk": {
       "name": "disney-ajstrick81-android-tv",
       "version": "26.16.0+rc2-2026.09.08",
@@ -8231,50 +8187,6 @@
       ],
       "originBuild": "260284",
       "publishedAt": "2026-12-12T06:30:36Z"
-    },
-    "discord-rain-v357.13-Stable-arm64-v8a.apk": {
-      "name": "discord-rain",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
-    },
-    "discord-rain-v357.13-Stable-arm-v7a.apk": {
-      "name": "discord-rain",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
     },
     "duolingo-hyzor-v6.107.4-arm64-v8a.apk": {
       "name": "duolingo-hyzor",
@@ -23544,6 +23456,30 @@
       "appliedPatches": [],
       "originBuild": "260314",
       "publishedAt": "2026-12-16T01:03:42Z"
+    },
+    "coddy-hxreborn-v2.3.11-arm64-v8a.apk": {
+      "name": "coddy-hxreborn",
+      "version": "2.3.11",
+      "appKey": "coddy",
+      "appName": "Coddy",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tech.coddy.coddyapp",
+      "patchSources": [
+        "hxreborn/patches-1.105.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
+      ],
+      "appliedPatches": [
+        "Unlock premium"
+      ],
+      "originBuild": "260315",
+      "publishedAt": "2026-12-16T01:11:48Z"
     }
   }
 }

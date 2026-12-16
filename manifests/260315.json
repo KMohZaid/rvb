@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260315",
+    "channel": "stable",
+    "publishedAt": "2026-12-16T01:11:48Z"
+  },
+  "files": {
+    "coddy-hxreborn-v2.3.11-arm64-v8a.apk": {
+      "name": "coddy-hxreborn",
+      "version": "2.3.11",
+      "appKey": "coddy",
+      "appName": "Coddy",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tech.coddy.coddyapp",
+      "patchSources": [
+        "hxreborn/patches-1.105.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
+      ],
+      "appliedPatches": [
+        "Unlock premium"
+      ],
+      "originBuild": "260315",
+      "publishedAt": "2026-12-16T01:11:48Z"
+    }
+  }
+}
