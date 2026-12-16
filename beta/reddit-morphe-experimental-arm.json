@@ -1,6 +1,6 @@
 {
-  "version": "v2026.50.0 (patches dev.3.mpp)",
-  "versionCode": 260313,
+  "version": "v2026.50.0 (patches dev.4.mpp)",
+  "versionCode": 260319,
   "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/reddit-morphe-experimental-module-v2026.50.0-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260313.md"
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260319.md"
 }
