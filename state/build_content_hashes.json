@@ -1528,6 +1528,248 @@
       "kinds": [
         "apk"
       ]
+    },
+    "adguard-rushiranpise-nightly-v4.14.68-arm-v7a": {
+      "hash": "2517c65f314745b8e7c44f1a16837a0f",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "adguard-rushiranpise-nightly-v4.14.68-arm64-v8a": {
+      "hash": "c75436ab853a90bdba95117898fe68ef",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a": {
+      "hash": "1d2ce8f35af6c68f66b8853c89431965",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "macrodroid-rushiranpise-v5.66.9-arm64-v8a": {
+      "hash": "5f3aa1efb2a5a5d00c19a0993ae75d21",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a": {
+      "hash": "a1c925e6f60fdd1a36122abace63b521",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm64-v8a": {
+      "hash": "3e60e65efc4b75a43a1456217005d29b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm-v7a": {
+      "hash": "9b4588c676cb365d91f4adc082b9afa6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "microsoft-word-rushiranpise-v16.0.20228.20090-arm64-v8a": {
+      "hash": "253c476dcf34db281d96abd9da293c31",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "picsart-rushiranpise-v30.7.8-all": {
+      "hash": "adeec87a70ba46a3b418c53c05295a2e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "cloudflare-warp-rushiranpise-v6.38.11-arm64-v8a": {
+      "hash": "86b9d46dd5576fa742cddb8f5fe4d0e8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "cloudflare-warp-rushiranpise-v6.38.11-arm-v7a": {
+      "hash": "4adedf9156cc6b0d11a6b02a58987d1d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "ninja-vpn-rushiranpise-v1.4.7-arm64-v8a": {
+      "hash": "996ca43900b0b14454a36c2b7bdb4618",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "windscribe-vpn-rushiranpise-v4.3.2360-all": {
+      "hash": "65f328a3486917b6dbd474ab1aeb10d1",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "accuweather-rushiranpise-v21.1.15-3-rc-arm64-v8a": {
+      "hash": "2b01cdd2d41b1c3af9c83b2f909e1236",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "accuweather-rushiranpise-v21.1.15-3-rc-arm-v7a": {
+      "hash": "84e737d73f2c93b416d4c03a01131710",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "the-weather-channel-rushiranpise-v16.26.0-arm64-v8a": {
+      "hash": "0ef6388877b322a48f909c7ab6cfa686",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "beta-maniac-rushiranpise-v0.11.0-arm64-v8a": {
+      "hash": "b6ddcf7b2aef8234e64b1cca2598a739",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "the-weather-channel-rushiranpise-v16.26.0-arm-v7a": {
+      "hash": "0db585c8d6a4c93f299eb24306f4b4b4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "beta-maniac-rushiranpise-v0.11.0-arm-v7a": {
+      "hash": "b6ddcf7b2aef8234e64b1cca2598a739",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-casts-rushiranpise-v8.16-arm-v7a": {
+      "hash": "850b25d25a32221d7d96223aa53b8c03",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-casts-rushiranpise-v8.16-arm64-v8a": {
+      "hash": "5cc370601c65e4973855382f36e95c22",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "rar-rushiranpise-v7.23.build134-arm64-v8a": {
+      "hash": "00e4e8bcf32cb029f00aef7865a16b6b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-india-rushiranpise-v32.19.0.300-arm64-v8a": {
+      "hash": "6635de508fa43ce7d20b856910c0c4c0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-india-rushiranpise-v32.19.0.300-arm-v7a": {
+      "hash": "edc25d1bf1a6941fd28d453f2523eaaa",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "calm-rushiranpise-v6.102-arm64-v8a": {
+      "hash": "1514e45ff7b530f6b56b7bd6adc6cf5a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm64-v8a": {
+      "hash": "bfce978aa5f3515358063b4fd881684b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm-v7a": {
+      "hash": "914352874fe33422109cd9f682156d43",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "calm-rushiranpise-v6.102-arm-v7a": {
+      "hash": "e1bdd12251210dd761c41d63b9f7dd87",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "send-files-to-tv-rushiranpise-v1.4.22-arm64-v8a": {
+      "hash": "47647e9be6a833529e32c1c40acd1c02",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "send-files-to-tv-rushiranpise-v1.4.22-arm-v7a": {
+      "hash": "164facb607380091a84c1e0a75eb3745",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "rar-rushiranpise-v7.23.build134-arm-v7a": {
+      "hash": "aea03a3bff8e420d87e9cc7e59de2e72",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "citymapper-rushiranpise-v11.60-arm64-v8a": {
+      "hash": "99881d0577fa14dbd137c2ce2d36271f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "citymapper-rushiranpise-v11.60-arm-v7a": {
+      "hash": "500f9ab71cae5267fa51596227038cf9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "adobe-scan-rushiranpise-v26.08.01-arm64-v8a": {
+      "hash": "959671c12dc881e860cc7e7d1c89ed4b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "termius-rushiranpise-v7.11.2-arm64-v8a": {
+      "hash": "7e4764c3ae03403ccf71b9794850c262",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a": {
+      "hash": "b8c7462a7ad5ac13eb3272a9971901f6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a": {
+      "hash": "14bfa4081a304f6f939ea2baf6f2a249",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "termius-rushiranpise-v7.11.2-arm-v7a": {
+      "hash": "36dfd06d348caea6fa71f293d74c6f99",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm64-v8a": {
+      "hash": "eb73df9c024689d9fa503db6a1154d4c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm-v7a": {
+      "hash": "d54d0a3b766ef044b6659e0ad3504682",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
