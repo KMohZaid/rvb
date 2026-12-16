@@ -1,6 +1,6 @@
 {
-  "version": "v9.49.53 (patches dev.11.mpp)",
-  "versionCode": 260285,
-  "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/youtube-music-morphe-experimental-module-v9.49.53-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260285.md"
+  "version": "v9.50.51 (patches dev.3.mpp)",
+  "versionCode": 260313,
+  "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/youtube-music-morphe-experimental-module-v9.50.51-arm-v7a.zip",
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260313.md"
 }
