@@ -62,7 +62,7 @@
   "AppSales-Entree3k": {
     "patches-source": "Entree3k/Morning-Entree-Patches",
     "brand": "Entree3k",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "net.tsapps.appsales",
     "app-name": "AppSales",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/ts-apps/appsales-best-apps-on-sale",
@@ -73,7 +73,7 @@
   "NiagaraLauncher-Entree3k": {
     "patches-source": "Entree3k/Morning-Entree-Patches",
     "brand": "Entree3k",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "bitpit.launcher",
     "app-name": "Niagara Launcher",
     "patch-folder": "niagara",
@@ -496,6 +496,15 @@
     "apkpure-dlurl": "https://apkpure.com/mimo-learn-coding-programming/com.getmimo",
     "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
   },
+  "Coddy-hxreborn": {
+    "enabled": true,
+    "pkg-name": "tech.coddy.coddyapp",
+    "app-name": "Coddy",
+    "brand": "hxreborn",
+    "patches-source": "hxreborn/morphe-patches",
+    "apkpure-dlurl": "https://apkpure.com/coddy-learn-coding-daily/tech.coddy.coddyapp",
+    "apkcombo-dlurl": "https://apkcombo.com/coddy/tech.coddy.coddyapp"
+  },
   "Meesho-debakarr": {
     "enabled": false,
     "pkg-name": "com.meesho.supply",
@@ -564,7 +573,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/it/strava/com.strava"
   },
   "Discord-revenge": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.discord",
     "app-name": "Discord",
     "brand": "revenge",
@@ -575,7 +584,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
   },
   "Discord-rain": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.discord",
     "app-name": "Discord",
     "brand": "rain",
