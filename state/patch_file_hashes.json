@@ -107,6 +107,10 @@
     },
     "stable": {}
   },
+  "dh6k/morphe-patches": {
+    "beta": {},
+    "stable": {}
+  },
   "dhrubonai/morphe-patches": {
     "beta": {},
     "stable": {
@@ -212,6 +216,13 @@
   "imxeren/mix-patches": {
     "beta": {},
     "stable": {}
+  },
+  "ineednotitle/proteus-patches": {
+    "beta": {},
+    "stable": {
+      "shared": "8b6f043483b04dbe6d01104408939e11",
+      "tv.trakt.trakt": "e0278030a6515b07ae450e11d5587ae0"
+    }
   },
   "instafel/pc-rel": {
     "beta": {},
