@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T03:51:44Z"
+    "publishedAt": "2026-12-16T06:15:04Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -23480,6 +23480,32 @@
       ],
       "originBuild": "260315",
       "publishedAt": "2026-12-16T01:11:48Z"
+    },
+    "web-video-cast-mwbra130-v6.1.0-all.apk": {
+      "name": "web-video-cast-mwbra130",
+      "version": "6.1.0",
+      "appKey": "webvideocast",
+      "appName": "Web Video Cast",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mwbra130",
+      "brandName": "mwbra130",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.instantbits.cast.webvideo",
+      "patchSources": [
+        "mwbra130/patches-0.0.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.4"
+      ],
+      "appliedPatches": [
+        "Disable PairIP license check",
+        "Hide subscription error banner",
+        "Unlock premium"
+      ],
+      "originBuild": "260318",
+      "publishedAt": "2026-12-16T06:14:52Z"
     }
   }
 }
