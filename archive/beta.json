@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-16T00:59:02Z"
+    "publishedAt": "2026-12-16T03:45:48Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -4049,10 +4049,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.1.mpp"
+        "heval99/patches-3.5.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.1"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4065,12 +4065,14 @@
         "Disable update prompts",
         "Enable Premium",
         "Fix T9 contact search",
+        "Floating navigation bar",
         "Hide Assistant tab",
         "Hide Blocking tab",
         "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide You tab",
         "Hide after-call screen for contacts",
         "Hide business media",
         "Hide call log filters",
@@ -4078,12 +4080,15 @@
         "Hide frequently called contacts",
         "Hide important senders",
         "Hide inbox cards",
+        "Hide inbox categories",
         "Hide poor network warning",
         "Hide profile menu items",
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
         "Show caller number in call log",
         "Spoof signature",
         "Swap call answer and decline buttons",
@@ -4092,8 +4097,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260313",
-      "publishedAt": "2026-12-16T00:58:19Z"
+      "originBuild": "260316",
+      "publishedAt": "2026-12-16T03:45:29Z"
     },
     "truecaller-heval99-v26.48.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -4108,10 +4113,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.1.mpp"
+        "heval99/patches-3.5.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.1"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4124,6 +4129,7 @@
         "Disable update prompts",
         "Enable Premium",
         "Fix T9 contact search",
+        "Floating navigation bar",
         "GmsCore support",
         "Hide Assistant tab",
         "Hide Blocking tab",
@@ -4131,6 +4137,7 @@
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide You tab",
         "Hide after-call screen for contacts",
         "Hide business media",
         "Hide call log filters",
@@ -4138,12 +4145,15 @@
         "Hide frequently called contacts",
         "Hide important senders",
         "Hide inbox cards",
+        "Hide inbox categories",
         "Hide poor network warning",
         "Hide profile menu items",
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
         "Show caller number in call log",
         "Spoof signature",
         "Swap call answer and decline buttons",
@@ -4152,8 +4162,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260313",
-      "publishedAt": "2026-12-16T00:58:19Z"
+      "originBuild": "260316",
+      "publishedAt": "2026-12-16T03:45:29Z"
     },
     "truecaller-heval99-v26.48.7-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -4168,10 +4178,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.1.mpp"
+        "heval99/patches-3.5.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.1"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4184,6 +4194,7 @@
         "Disable update prompts",
         "Enable Premium",
         "Fix T9 contact search",
+        "Floating navigation bar",
         "GmsCore support",
         "Hide Assistant tab",
         "Hide Blocking tab",
@@ -4191,6 +4202,7 @@
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide You tab",
         "Hide after-call screen for contacts",
         "Hide business media",
         "Hide call log filters",
@@ -4198,12 +4210,15 @@
         "Hide frequently called contacts",
         "Hide important senders",
         "Hide inbox cards",
+        "Hide inbox categories",
         "Hide poor network warning",
         "Hide profile menu items",
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
         "Show caller number in call log",
         "Spoof signature",
         "Swap call answer and decline buttons",
@@ -4212,8 +4227,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260313",
-      "publishedAt": "2026-12-16T00:58:19Z"
+      "originBuild": "260316",
+      "publishedAt": "2026-12-16T03:45:29Z"
     },
     "truecaller-heval99-module-v26.48.7-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -4228,10 +4243,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.1.mpp"
+        "heval99/patches-3.5.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.1"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -4244,12 +4259,14 @@
         "Disable update prompts",
         "Enable Premium",
         "Fix T9 contact search",
+        "Floating navigation bar",
         "Hide Assistant tab",
         "Hide Blocking tab",
         "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide You tab",
         "Hide after-call screen for contacts",
         "Hide business media",
         "Hide call log filters",
@@ -4257,12 +4274,15 @@
         "Hide frequently called contacts",
         "Hide important senders",
         "Hide inbox cards",
+        "Hide inbox categories",
         "Hide poor network warning",
         "Hide profile menu items",
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
         "Show caller number in call log",
         "Spoof signature",
         "Swap call answer and decline buttons",
@@ -4271,8 +4291,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260313",
-      "publishedAt": "2026-12-16T00:58:19Z"
+      "originBuild": "260316",
+      "publishedAt": "2026-12-16T03:45:29Z"
     },
     "instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
       "name": "instagram-piko-clone",
