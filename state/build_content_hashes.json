@@ -1498,6 +1498,12 @@
       "kinds": [
         "apk"
       ]
+    },
+    "coddy-hxreborn-v2.3.11-arm64-v8a": {
+      "hash": "bd69f2b3278d1b1a2fccc765deb34871",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
