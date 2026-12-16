@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T09:39:21Z"
+    "publishedAt": "2026-12-16T15:44:08Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -10680,16 +10680,16 @@
       "subVariant": null,
       "packageName": "tv.trakt.trakt",
       "patchSources": [
-        "ineednotitle/patches-2.3.0.mpp"
+        "ineednotitle/patches-2.5.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ineednotitle/Proteus-Patches/releases/tag/v2.3.0"
+        "https://github.com/ineednotitle/Proteus-Patches/releases/tag/v2.5.0"
       ],
       "appliedPatches": [
         "Unlock VIP"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260321",
+      "publishedAt": "2026-12-16T15:43:59Z"
     },
     "trakt-tv-proteus-v3.26.1-arm-v7a.apk": {
       "name": "trakt-tv-proteus",
@@ -10704,16 +10704,16 @@
       "subVariant": null,
       "packageName": "tv.trakt.trakt",
       "patchSources": [
-        "ineednotitle/patches-2.3.0.mpp"
+        "ineednotitle/patches-2.5.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ineednotitle/Proteus-Patches/releases/tag/v2.3.0"
+        "https://github.com/ineednotitle/Proteus-Patches/releases/tag/v2.5.0"
       ],
       "appliedPatches": [
         "Unlock VIP"
       ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
+      "originBuild": "260321",
+      "publishedAt": "2026-12-16T15:43:59Z"
     },
     "trakt-tv-hyzor-v3.31.0-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
