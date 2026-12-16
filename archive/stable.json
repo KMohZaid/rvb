@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T15:44:08Z"
+    "publishedAt": "2026-12-16T19:07:40Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -70,16 +70,16 @@
       "subVariant": null,
       "packageName": "com.accuweather.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium+"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "accuweather-rushiranpise-v21.1.15-3-rc-arm64-v8a.apk": {
       "name": "accuweather-rushiranpise",
@@ -94,16 +94,16 @@
       "subVariant": null,
       "packageName": "com.accuweather.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium+"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "adguard-rushiranpise-nightly-v4.14.68-arm-v7a.apk": {
       "name": "adguard-rushiranpise-nightly",
@@ -118,16 +118,16 @@
       "subVariant": null,
       "packageName": "com.adguard.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Lifetime Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "adguard-rushiranpise-nightly-v4.14.68-arm64-v8a.apk": {
       "name": "adguard-rushiranpise-nightly",
@@ -142,16 +142,16 @@
       "subVariant": null,
       "packageName": "com.adguard.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Lifetime Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "adguard-rushiranpise-nightly-module-v4.14.68-arm64-v8a.zip": {
       "name": "adguard-rushiranpise-nightly",
@@ -166,16 +166,16 @@
       "subVariant": null,
       "packageName": "com.adguard.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Lifetime Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "adguard-rushiranpise-nightly-module-v4.14.68-arm-v7a.zip": {
       "name": "adguard-rushiranpise-nightly",
@@ -190,16 +190,16 @@
       "subVariant": null,
       "packageName": "com.adguard.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Lifetime Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "adobe-scan-rushiranpise-v26.08.01-arm64-v8a.apk": {
       "name": "adobe-scan-rushiranpise",
@@ -214,16 +214,16 @@
       "subVariant": null,
       "packageName": "com.adobe.scan.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "aliexpress-quantro100-v8.162.8-arm-v7a.apk": {
       "name": "aliexpress-quantro100",
@@ -304,10 +304,10 @@
       "subVariant": null,
       "packageName": "in.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -319,8 +319,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "amazon-india-rushiranpise-v32.19.0.300-arm64-v8a.apk": {
       "name": "amazon-india-rushiranpise",
@@ -335,10 +335,10 @@
       "subVariant": null,
       "packageName": "in.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -350,8 +350,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a.apk": {
       "name": "amazon-shopping-rushiranpise",
@@ -366,10 +366,10 @@
       "subVariant": null,
       "packageName": "com.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -381,8 +381,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
       "name": "amazon-shopping-rushiranpise",
@@ -397,10 +397,10 @@
       "subVariant": null,
       "packageName": "com.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -412,8 +412,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "beta-maniac-rushiranpise-v0.11.0-arm64-v8a.apk": {
       "name": "beta-maniac-rushiranpise",
@@ -428,16 +428,16 @@
       "subVariant": null,
       "packageName": "it.mirko.beta",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "beta-maniac-rushiranpise-v0.11.0-arm-v7a.apk": {
       "name": "beta-maniac-rushiranpise",
@@ -452,16 +452,16 @@
       "subVariant": null,
       "packageName": "it.mirko.beta",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm-v7a.apk": {
       "name": "bluetooth-keyboard-mouse-rushiranpise",
@@ -476,16 +476,16 @@
       "subVariant": null,
       "packageName": "io.appground.blek",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm64-v8a.apk": {
       "name": "bluetooth-keyboard-mouse-rushiranpise",
@@ -500,16 +500,16 @@
       "subVariant": null,
       "packageName": "io.appground.blek",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "byair-franticg33k-v2.42.0-arm64-v8a.apk": {
       "name": "byair-franticg33k",
@@ -574,16 +574,16 @@
       "subVariant": null,
       "packageName": "com.calm.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "calm-rushiranpise-v6.102-arm-v7a.apk": {
       "name": "calm-rushiranpise",
@@ -598,16 +598,16 @@
       "subVariant": null,
       "packageName": "com.calm.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "calorie-counter-kondratjev-v11.10.0.3-arm-v7a.apk": {
       "name": "calorie-counter-kondratjev",
@@ -674,16 +674,16 @@
       "subVariant": null,
       "packageName": "com.citymapper.app.release",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Club"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "citymapper-rushiranpise-v11.60-arm-v7a.apk": {
       "name": "citymapper-rushiranpise",
@@ -698,16 +698,16 @@
       "subVariant": null,
       "packageName": "com.citymapper.app.release",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Club"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "cloudflare-warp-rushiranpise-v6.38.11-arm-v7a.apk": {
       "name": "cloudflare-warp-rushiranpise",
@@ -722,17 +722,17 @@
       "subVariant": null,
       "packageName": "com.cloudflare.onedotonedotonedotone",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Disable Analytics / Telemetry",
         "Spoof WARP+ Unlimited UI"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "cloudflare-warp-rushiranpise-v6.38.11-arm64-v8a.apk": {
       "name": "cloudflare-warp-rushiranpise",
@@ -747,17 +747,17 @@
       "subVariant": null,
       "packageName": "com.cloudflare.onedotonedotonedotone",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Disable Analytics / Telemetry",
         "Spoof WARP+ Unlimited UI"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "f-droid-patchweaver-v1.23.2-arm-v7a.apk": {
       "name": "f-droid-patchweaver",
@@ -1956,16 +1956,16 @@
       "subVariant": null,
       "packageName": "com.arlosoft.macrodroid",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Pro"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
       "name": "messenger-rushiranpise",
@@ -1980,10 +1980,10 @@
       "subVariant": null,
       "packageName": "app.morphe.messenger.orca",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Allow screen capture",
@@ -1995,8 +1995,8 @@
         "Hide inbox ads",
         "Open links externally"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
       "name": "messenger-rushiranpise",
@@ -2011,10 +2011,10 @@
       "subVariant": null,
       "packageName": "app.morphe.messenger.orca",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Allow screen capture",
@@ -2026,8 +2026,8 @@
         "Hide inbox ads",
         "Open links externally"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "microsoft-edge-quantavil-v157.0.4341.53-arm-v7a.apk": {
       "name": "microsoft-edge-quantavil",
@@ -2094,16 +2094,16 @@
       "subVariant": null,
       "packageName": "com.microsoft.office.word",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Word"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "moon-reader-binarymend-v10.5-arm-v7a.apk": {
       "name": "moon-reader-binarymend",
@@ -2168,16 +2168,16 @@
       "subVariant": null,
       "packageName": "app.ninjavpn.android",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "picsart-rushiranpise-v30.7.8-all.apk": {
       "name": "picsart-rushiranpise",
@@ -2192,18 +2192,18 @@
       "subVariant": null,
       "packageName": "com.picsart.studio",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Remove Ads",
         "Remove Watermark",
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "pinterest-binarymend-v14.11.0-arm64-v8a.apk": {
       "name": "pinterest-binarymend",
@@ -2270,16 +2270,16 @@
       "subVariant": null,
       "packageName": "au.com.shiftyjelly.pocketcasts",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Patron"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "pocket-casts-rushiranpise-v8.16-arm-v7a.apk": {
       "name": "pocket-casts-rushiranpise",
@@ -2294,16 +2294,16 @@
       "subVariant": null,
       "packageName": "au.com.shiftyjelly.pocketcasts",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Patron"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "rar-rushiranpise-v7.23.build134-arm-v7a.apk": {
       "name": "rar-rushiranpise",
@@ -2318,16 +2318,16 @@
       "subVariant": null,
       "packageName": "com.rarlab.rar",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Pro"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "rar-rushiranpise-v7.23.build134-arm64-v8a.apk": {
       "name": "rar-rushiranpise",
@@ -2342,16 +2342,16 @@
       "subVariant": null,
       "packageName": "com.rarlab.rar",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Pro"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "rikardo-nemlopot-smart123s-v2.077-all.apk": {
       "name": "rikardo-nemlopot-smart123s",
@@ -2526,16 +2526,16 @@
       "subVariant": null,
       "packageName": "com.yablio.sendfilestotv",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Remove Ads"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "send-files-to-tv-rushiranpise-v1.4.22-arm-v7a.apk": {
       "name": "send-files-to-tv-rushiranpise",
@@ -2550,16 +2550,16 @@
       "subVariant": null,
       "packageName": "com.yablio.sendfilestotv",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Remove Ads"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "sony-music-bearinmindcat-v9.4.16.A.1.17-all.apk": {
       "name": "sony-music-bearinmindcat",
@@ -3098,10 +3098,10 @@
       "subVariant": null,
       "packageName": "org.telegram.messenger",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Anti-delete messages",
@@ -3119,8 +3119,8 @@
         "Use normal paste",
         "Voice to music"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
       "name": "telegram-rushiranpise-google-play",
@@ -3135,10 +3135,10 @@
       "subVariant": null,
       "packageName": "org.telegram.messenger",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Anti-delete messages",
@@ -3156,8 +3156,8 @@
         "Use normal paste",
         "Voice to music"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "termius-rushiranpise-v7.11.2-arm64-v8a.apk": {
       "name": "termius-rushiranpise",
@@ -3172,16 +3172,16 @@
       "subVariant": null,
       "packageName": "com.server.auditor.ssh.client",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Server Auditor Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "termius-rushiranpise-v7.11.2-arm-v7a.apk": {
       "name": "termius-rushiranpise",
@@ -3196,16 +3196,16 @@
       "subVariant": null,
       "packageName": "com.server.auditor.ssh.client",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Server Auditor Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "the-weather-channel-rushiranpise-v16.26.0-arm-v7a.apk": {
       "name": "the-weather-channel-rushiranpise",
@@ -3220,16 +3220,16 @@
       "subVariant": null,
       "packageName": "com.weather.Weather",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "the-weather-channel-rushiranpise-v16.26.0-arm64-v8a.apk": {
       "name": "the-weather-channel-rushiranpise",
@@ -3244,16 +3244,16 @@
       "subVariant": null,
       "packageName": "com.weather.Weather",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "tiktok-hushfeed-v48.1.3-arm-v7a.apk": {
       "name": "tiktok-hushfeed",
@@ -4765,16 +4765,16 @@
       "subVariant": null,
       "packageName": "com.windscribe.vpn",
       "patchSources": [
-        "rushiranpise/patches-1.23.1.mpp"
+        "rushiranpise/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.1"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Unlock Premium"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     },
     "xiaomi-recorder-bearinmindcat-v7.7.9-all.apk": {
       "name": "xiaomi-recorder-bearinmindcat",
@@ -23548,6 +23548,64 @@
       ],
       "originBuild": "260320",
       "publishedAt": "2026-12-16T09:38:57Z"
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
+      "name": "google-photos-rushiranpise",
+      "version": "7.98.0.1007591100",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "rushiranpise/patches-1.24.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Change package name",
+        "Enable DCIM folders backup control",
+        "Fix DCIM folder classification",
+        "GmsCore support",
+        "Spoof features"
+      ],
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk": {
+      "name": "google-photos-rushiranpise",
+      "version": "7.98.0.1007591100",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "rushiranpise/patches-1.24.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Change package name",
+        "Enable DCIM folders backup control",
+        "Fix DCIM folder classification",
+        "GmsCore support",
+        "Spoof features"
+      ],
+      "originBuild": "260322",
+      "publishedAt": "2026-12-16T19:06:44Z"
     }
   }
 }
