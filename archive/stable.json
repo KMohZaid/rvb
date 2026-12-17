@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T21:39:35Z"
+    "publishedAt": "2026-12-17T05:54:44Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -14522,10 +14522,10 @@
       "subVariant": null,
       "packageName": "com.tumblr",
       "patchSources": [
-        "arandomhooman/patches-1.53.0.mpp"
+        "arandomhooman/patches-1.54.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.53.0"
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
       ],
       "appliedPatches": [
         "Disable Tumblr TV",
@@ -14537,8 +14537,8 @@
         "Enable premium UI",
         "Remove ads"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260326",
+      "publishedAt": "2026-12-17T05:54:31Z"
     },
     "tumblr-hooman-v45.8.0.110-arm-v7a.apk": {
       "name": "tumblr-hooman",
@@ -14553,10 +14553,10 @@
       "subVariant": null,
       "packageName": "com.tumblr",
       "patchSources": [
-        "arandomhooman/patches-1.53.0.mpp"
+        "arandomhooman/patches-1.54.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.53.0"
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
       ],
       "appliedPatches": [
         "Disable Tumblr TV",
@@ -14568,8 +14568,8 @@
         "Enable premium UI",
         "Remove ads"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260326",
+      "publishedAt": "2026-12-17T05:54:31Z"
     },
     "twitch-hooman-v30.7.2-arm-v7a.apk": {
       "name": "twitch-hooman",
@@ -14584,10 +14584,10 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "arandomhooman/patches-1.53.0.mpp"
+        "arandomhooman/patches-1.54.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.53.0"
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
       ],
       "appliedPatches": [
         "7TV and BTTV emotes",
@@ -14598,8 +14598,8 @@
         "Hide display ads",
         "Show deleted messages"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260326",
+      "publishedAt": "2026-12-17T05:54:31Z"
     },
     "twitch-hooman-v30.7.2-arm64-v8a.apk": {
       "name": "twitch-hooman",
@@ -14614,10 +14614,10 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "arandomhooman/patches-1.53.0.mpp"
+        "arandomhooman/patches-1.54.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.53.0"
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
       ],
       "appliedPatches": [
         "7TV and BTTV emotes",
@@ -14628,8 +14628,8 @@
         "Hide display ads",
         "Show deleted messages"
       ],
-      "originBuild": "260266",
-      "publishedAt": "2026-12-09T16:28:47Z"
+      "originBuild": "260326",
+      "publishedAt": "2026-12-17T05:54:31Z"
     },
     "vpnify-bholeykabhakt-v2.2.9-arm64-v8a.apk": {
       "name": "vpnify-bholeykabhakt",
