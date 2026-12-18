@@ -1,16 +1,4 @@
 {
-  "stable": {
-    "Coddy-hxreborn": {
-      "reason": "retry",
-      "arches": [
-        "arm-v7a"
-      ],
-      "attempts": 3,
-      "parked": true,
-      "run": 50153088018,
-      "ts": "2026-12-17T20:48:36Z",
-      "cfg": "a22e41ebd2c349db82481542044ad329f1fdf057"
-    }
-  },
+  "stable": {},
   "beta": {}
 }
