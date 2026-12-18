@@ -1789,6 +1789,18 @@
       "kinds": [
         "apk"
       ]
+    },
+    "byair-franticg33k-v2.42.0-arm64-v8a": {
+      "hash": "1009ee4e00da268fe529bf2dbd9e60d9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "byair-franticg33k-v2.42.0-arm-v7a": {
+      "hash": "dddedcf021649be1e241844ea4bcef90",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
