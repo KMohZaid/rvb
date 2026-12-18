@@ -497,7 +497,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
   },
   "Coddy-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "tech.coddy.coddyapp",
     "app-name": "Coddy",
     "brand": "hxreborn",
@@ -1738,7 +1738,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/picsart/com.picsart.studio"
   },
   "PicsArt-WaggBR": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.picsart.studio",
     "app-name": "PicsArt",
     "arch": "all",
