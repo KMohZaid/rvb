@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-18T15:08:07Z"
+    "publishedAt": "2026-12-18T18:09:30Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -820,10 +820,10 @@
       "subVariant": null,
       "packageName": "com.google.android.gm",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "Block remote images",
@@ -835,8 +835,8 @@
         "Strip link trackers",
         "Turn off Smart Compose"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -851,10 +851,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -891,8 +891,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -907,10 +907,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -947,8 +947,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -963,10 +963,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1002,8 +1002,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -1018,10 +1018,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1057,8 +1057,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -1073,10 +1073,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1111,8 +1111,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -1127,10 +1127,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1164,8 +1164,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -1180,10 +1180,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1217,8 +1217,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -1233,10 +1233,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1271,8 +1271,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "google-news-docbt-v5.163.0.947799485-arm-v7a.apk": {
       "name": "google-news-docbt",
@@ -2574,16 +2574,16 @@
       "subVariant": null,
       "packageName": "com.sonyericsson.music",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "Enable non-Xperia ROM support"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "soundcloud-kondratjev-v2026.09.09-release-arm64-v8a.apk": {
       "name": "soundcloud-kondratjev",
@@ -4714,10 +4714,10 @@
       "subVariant": null,
       "packageName": "com.waze",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "Alert distances",
@@ -4749,8 +4749,8 @@
         "Speed limit sign",
         "Stay awake in the background"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
       "name": "windscribe-vpn-rushiranpise",
@@ -4789,16 +4789,16 @@
       "subVariant": null,
       "packageName": "com.android.soundrecorder",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "Enable non-HyperOS ROM support"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "xiaomi-screen-recorder-bearinmindcat-v4.16.2.9.1-arm64-v8a.apk": {
       "name": "xiaomi-screen-recorder-bearinmindcat",
@@ -4813,16 +4813,16 @@
       "subVariant": null,
       "packageName": "com.miui.screenrecorder",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "Enable non-HyperOS ROM support"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260336",
+      "publishedAt": "2026-12-18T18:09:01Z"
     },
     "acalendar-binarymend-v2.9.6-arm64-v8a.apk": {
       "name": "acalendar-binarymend",
