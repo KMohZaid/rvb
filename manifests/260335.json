@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260335",
+    "channel": "stable",
+    "publishedAt": "2026-12-18T15:07:55Z"
+  },
+  "files": {
+    "byair-franticg33k-v2.42.0-arm64-v8a.apk": {
+      "name": "byair-franticg33k",
+      "version": "2.42.0",
+      "appKey": "byair",
+      "appName": "ByAir",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "franticg33k",
+      "brandName": "franticg33k",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.byairapp.android",
+      "patchSources": [
+        "franticg33k/patches-1.8.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.2"
+      ],
+      "appliedPatches": [
+        "Enable Pro",
+        "Remove Update Prompt"
+      ],
+      "originBuild": "260335",
+      "publishedAt": "2026-12-18T15:07:55Z"
+    },
+    "byair-franticg33k-v2.42.0-arm-v7a.apk": {
+      "name": "byair-franticg33k",
+      "version": "2.42.0",
+      "appKey": "byair",
+      "appName": "ByAir",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "franticg33k",
+      "brandName": "franticg33k",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.byairapp.android",
+      "patchSources": [
+        "franticg33k/patches-1.8.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.2"
+      ],
+      "appliedPatches": [
+        "Enable Pro",
+        "Remove Update Prompt"
+      ],
+      "originBuild": "260335",
+      "publishedAt": "2026-12-18T15:07:55Z"
+    }
+  }
+}

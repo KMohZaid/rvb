@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-18T05:28:59Z"
+    "publishedAt": "2026-12-18T15:08:07Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -524,17 +524,17 @@
       "subVariant": null,
       "packageName": "com.byairapp.android",
       "patchSources": [
-        "franticg33k/patches-1.8.1.mpp"
+        "franticg33k/patches-1.8.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.1"
+        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.2"
       ],
       "appliedPatches": [
         "Enable Pro",
         "Remove Update Prompt"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260335",
+      "publishedAt": "2026-12-18T15:07:55Z"
     },
     "byair-franticg33k-v2.42.0-arm-v7a.apk": {
       "name": "byair-franticg33k",
@@ -549,17 +549,17 @@
       "subVariant": null,
       "packageName": "com.byairapp.android",
       "patchSources": [
-        "franticg33k/patches-1.8.1.mpp"
+        "franticg33k/patches-1.8.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.1"
+        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.2"
       ],
       "appliedPatches": [
         "Enable Pro",
         "Remove Update Prompt"
       ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
+      "originBuild": "260335",
+      "publishedAt": "2026-12-18T15:07:55Z"
     },
     "calm-rushiranpise-v6.102-arm64-v8a.apk": {
       "name": "calm-rushiranpise",
