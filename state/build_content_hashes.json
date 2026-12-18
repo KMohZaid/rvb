@@ -1801,6 +1801,74 @@
       "kinds": [
         "apk"
       ]
+    },
+    "gmail-bearinmindcat-v2026.11.02.1012472355.Release-all": {
+      "hash": "0086d4670dfb7ac6a83205a9236411ef",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a": {
+      "hash": "624a8f15397db72a3f67212a369f8ce7",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a": {
+      "hash": "8f150621e558b171f23c9de29667bc1f",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a": {
+      "hash": "8d0c82180d126d111022733c843551bf",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a": {
+      "hash": "5d7beca136f7daa7e42ef7354f21647f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "sony-music-bearinmindcat-v9.4.16.A.1.17-all": {
+      "hash": "8ebc90ff59987eeaf514d87768b55122",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a": {
+      "hash": "0d1cdf118103c81bdf12631c9765fe23",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a": {
+      "hash": "c64b46ac916df9f247a83b46abce4b38",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "xiaomi-recorder-bearinmindcat-v7.7.9-all": {
+      "hash": "6b58d154e4774e0e50eac2d40a2edafc",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "waze-bearinmindcat-v5.27.5.0-all": {
+      "hash": "ac2551836282173a021603de47b17d78",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "xiaomi-screen-recorder-bearinmindcat-v4.16.2.9.1-arm64-v8a": {
+      "hash": "c6d7f5f2c122c1f8a0324fedc0188445",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
