@@ -652,7 +652,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "Facebook-andrewliang25": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.facebook.katana",
     "app-name": "Facebook",
     "patches-source": "andrewliang25/morphe-patches",
@@ -734,7 +734,7 @@
   "ByAir-franticg33k": {
     "patches-source": "franticg33k/morphe-patches",
     "brand": "franticg33k",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.byairapp.android",
     "app-name": "ByAir",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/byairapp-s-l/byair-flight-tracker-status",
@@ -1738,7 +1738,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/picsart/com.picsart.studio"
   },
   "PicsArt-WaggBR": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.picsart.studio",
     "app-name": "PicsArt",
     "arch": "all",
