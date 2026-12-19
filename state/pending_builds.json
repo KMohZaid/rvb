@@ -6,10 +6,10 @@
         "arm-v7a",
         "arm64-v8a"
       ],
-      "attempts": 2,
-      "parked": false,
-      "run": 50410600933,
-      "ts": "2026-12-19T01:36:48Z",
+      "attempts": 3,
+      "parked": true,
+      "run": 50446978096,
+      "ts": "2026-12-19T06:43:08Z",
       "cfg": "8f34ba00046271139b4248f3faef52b6bfcba2c6"
     },
     "MyFitnessPal-heval99": {
@@ -18,10 +18,10 @@
         "arm-v7a",
         "arm64-v8a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 50410600933,
-      "ts": "2026-12-19T01:36:48Z",
+      "run": 50446978096,
+      "ts": "2026-12-19T06:43:08Z",
       "cfg": "3a34f655ce2c697ebc3d46e1b84c27ce0bd0c358"
     }
   },
