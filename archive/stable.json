@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-19T01:38:41Z"
+    "publishedAt": "2026-12-19T11:17:13Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -4932,60 +4932,6 @@
       "originBuild": "260263",
       "publishedAt": "2026-12-09T13:47:04Z"
     },
-    "brave-browser-heval99-v1.100.59-arm-v7a.apk": {
-      "name": "brave-browser-heval99",
-      "version": "1.100.59",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin",
-        "Disable ads",
-        "Disable telemetry",
-        "Hide promotional prompts"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
-    "brave-browser-heval99-v1.100.59-arm64-v8a.apk": {
-      "name": "brave-browser-heval99",
-      "version": "1.100.59",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin",
-        "Disable ads",
-        "Disable telemetry",
-        "Hide promotional prompts"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
     "chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk": {
       "name": "chess-com-prathxm",
       "version": "4.10.29-googleplay",
@@ -6657,80 +6603,6 @@
       "originBuild": "260282",
       "publishedAt": "2026-12-12T01:37:47Z"
     },
-    "sofascore-heval99-v26.11.23-arm64-v8a.apk": {
-      "name": "sofascore-heval99",
-      "version": "26.11.23",
-      "appKey": "sofascore",
-      "appName": "Sofascore",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.sofascore.results",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Block marketing notifications",
-        "Clean shared links",
-        "Disable Facebook SDK",
-        "Disable ads",
-        "Disable rating prompts",
-        "Disable screenshot prompt",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Hide promo pop-ups",
-        "Skip tips",
-        "Spoiler-free mode",
-        "Spoof signature",
-        "Patch settings"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
-    "sofascore-heval99-v26.11.23-arm-v7a.apk": {
-      "name": "sofascore-heval99",
-      "version": "26.11.23",
-      "appKey": "sofascore",
-      "appName": "Sofascore",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.sofascore.results",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Block marketing notifications",
-        "Clean shared links",
-        "Disable Facebook SDK",
-        "Disable ads",
-        "Disable rating prompts",
-        "Disable screenshot prompt",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Hide promo pop-ups",
-        "Skip tips",
-        "Spoiler-free mode",
-        "Spoof signature",
-        "Patch settings"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
     "strava-devanced-v477.14-arm-v7a.apk": {
       "name": "strava-devanced",
       "version": "477.14",
@@ -7059,244 +6931,6 @@
       ],
       "appliedPatches": [
         "Unlock pro"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
-    "truecaller-heval99-module-v26.46.7-arm-v7a.zip": {
-      "name": "truecaller-heval99",
-      "version": "26.46.7",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Disable Who viewed me",
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable call button haptics",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Messages tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide after-call screen for contacts",
-        "Hide business media",
-        "Hide call log filters",
-        "Hide family button",
-        "Hide frequently called contacts",
-        "Hide important senders",
-        "Hide inbox cards",
-        "Hide poor network warning",
-        "Hide profile menu items",
-        "Hide promotions",
-        "Hide subscription offers",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Swap call answer and decline buttons",
-        "Tap call history to call",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
-    "truecaller-heval99-module-v26.46.7-arm64-v8a.zip": {
-      "name": "truecaller-heval99",
-      "version": "26.46.7",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Disable Who viewed me",
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable call button haptics",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Messages tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide after-call screen for contacts",
-        "Hide business media",
-        "Hide call log filters",
-        "Hide family button",
-        "Hide frequently called contacts",
-        "Hide important senders",
-        "Hide inbox cards",
-        "Hide poor network warning",
-        "Hide profile menu items",
-        "Hide promotions",
-        "Hide subscription offers",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Swap call answer and decline buttons",
-        "Tap call history to call",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
-    "truecaller-heval99-v26.46.7-arm-v7a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.46.7",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Disable Who viewed me",
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable call button haptics",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "GmsCore support",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Messages tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide after-call screen for contacts",
-        "Hide business media",
-        "Hide call log filters",
-        "Hide family button",
-        "Hide frequently called contacts",
-        "Hide important senders",
-        "Hide inbox cards",
-        "Hide poor network warning",
-        "Hide profile menu items",
-        "Hide promotions",
-        "Hide subscription offers",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Swap call answer and decline buttons",
-        "Tap call history to call",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260264",
-      "publishedAt": "2026-12-09T14:28:45Z"
-    },
-    "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.46.7",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.3.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
-      ],
-      "appliedPatches": [
-        "Disable Who viewed me",
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable call button haptics",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "GmsCore support",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Messages tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide after-call screen for contacts",
-        "Hide business media",
-        "Hide call log filters",
-        "Hide family button",
-        "Hide frequently called contacts",
-        "Hide important senders",
-        "Hide inbox cards",
-        "Hide poor network warning",
-        "Hide profile menu items",
-        "Hide promotions",
-        "Hide subscription offers",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Swap call answer and decline buttons",
-        "Tap call history to call",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
       ],
       "originBuild": "260264",
       "publishedAt": "2026-12-09T14:28:45Z"
@@ -16939,18 +16573,18 @@
       "subVariant": null,
       "packageName": "com.hyperdotstudios.swampattack2",
       "patchSources": [
-        "byehi98/patches-1.55.0.mpp"
+        "byehi98/patches-1.57.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0"
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0"
       ],
       "appliedPatches": [
         "Swamp Attack 2: Instant Rewarded Ads",
         "Swamp Attack 2: Remove Ads",
         "Swamp Attack 2: Unlimited Currency"
       ],
-      "originBuild": "260270",
-      "publishedAt": "2026-12-10T08:55:20Z"
+      "originBuild": "260341",
+      "publishedAt": "2026-12-19T11:16:48Z"
     },
     "athan-hxreborn-v11.0.9-all.apk": {
       "name": "athan-hxreborn",
