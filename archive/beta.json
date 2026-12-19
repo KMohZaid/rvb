@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-18T21:10:11Z"
+    "publishedAt": "2026-12-19T05:30:40Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -6065,10 +6065,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.10.mpp"
+        "heval99/patches-3.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -6117,8 +6117,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260337",
-      "publishedAt": "2026-12-18T21:09:47Z"
+      "originBuild": "260340",
+      "publishedAt": "2026-12-19T05:30:19Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -6133,10 +6133,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.10.mpp"
+        "heval99/patches-3.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -6185,8 +6185,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260337",
-      "publishedAt": "2026-12-18T21:09:47Z"
+      "originBuild": "260340",
+      "publishedAt": "2026-12-19T05:30:19Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -6201,10 +6201,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.10.mpp"
+        "heval99/patches-3.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -6252,8 +6252,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260337",
-      "publishedAt": "2026-12-18T21:09:47Z"
+      "originBuild": "260340",
+      "publishedAt": "2026-12-19T05:30:19Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -6268,10 +6268,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.10.mpp"
+        "heval99/patches-3.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.2"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -6319,8 +6319,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260337",
-      "publishedAt": "2026-12-18T21:09:47Z"
+      "originBuild": "260340",
+      "publishedAt": "2026-12-19T05:30:19Z"
     },
     "youtube-morphe-experimental-v21.50.523-all.apk": {
       "name": "youtube-morphe-experimental",
