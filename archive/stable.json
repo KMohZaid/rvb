@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-19T23:51:14Z"
+    "publishedAt": "2026-12-20T05:46:46Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -1815,130 +1815,6 @@
         "View stories anonymously",
         "View story mentions",
         "Disable Play Store updates"
-      ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
-    },
-    "kick-lurk-v40.35.8-arm-v7a.apk": {
-      "name": "kick-lurk",
-      "version": "40.35.8",
-      "appKey": "kick",
-      "appName": "Kick",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "lurk",
-      "brandName": "Lurk",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.kick.mobile",
-      "patchSources": [
-        "jordanwoodson/patches-1.24.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.24.0"
-      ],
-      "appliedPatches": [
-        "Background audio",
-        "Black theme",
-        "Block update prompts",
-        "Chat filters",
-        "Chat search",
-        "Chat text size",
-        "Chat timestamps",
-        "Clean share links",
-        "Disable analytics",
-        "Disable autoplay",
-        "Disable low latency",
-        "Don't save searches",
-        "Fill screen",
-        "Fix chat replay",
-        "Guest chat",
-        "Hide Clips",
-        "Hide Home sections",
-        "Hide KICKs tipping",
-        "Hide chat highlights",
-        "Hide mature content warning",
-        "Hide rating prompt",
-        "Hide subscription upsells",
-        "Lurk icon",
-        "Lurk in account menu",
-        "Mute live ads",
-        "Player gestures",
-        "Refresh stream",
-        "Remove tracking permissions",
-        "Show deleted messages",
-        "Show exact counts",
-        "Show video stats",
-        "Skip interval",
-        "Sleep timer",
-        "Startup tab",
-        "Stop host redirects",
-        "System navigation bar",
-        "Tabletop mode",
-        "Third-party badges",
-        "Third-party emotes"
-      ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
-    },
-    "kick-lurk-v40.35.8-arm64-v8a.apk": {
-      "name": "kick-lurk",
-      "version": "40.35.8",
-      "appKey": "kick",
-      "appName": "Kick",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "lurk",
-      "brandName": "Lurk",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.kick.mobile",
-      "patchSources": [
-        "jordanwoodson/patches-1.24.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.24.0"
-      ],
-      "appliedPatches": [
-        "Background audio",
-        "Black theme",
-        "Block update prompts",
-        "Chat filters",
-        "Chat search",
-        "Chat text size",
-        "Chat timestamps",
-        "Clean share links",
-        "Disable analytics",
-        "Disable autoplay",
-        "Disable low latency",
-        "Don't save searches",
-        "Fill screen",
-        "Fix chat replay",
-        "Guest chat",
-        "Hide Clips",
-        "Hide Home sections",
-        "Hide KICKs tipping",
-        "Hide chat highlights",
-        "Hide mature content warning",
-        "Hide rating prompt",
-        "Hide subscription upsells",
-        "Lurk icon",
-        "Lurk in account menu",
-        "Mute live ads",
-        "Player gestures",
-        "Refresh stream",
-        "Remove tracking permissions",
-        "Show deleted messages",
-        "Show exact counts",
-        "Show video stats",
-        "Skip interval",
-        "Sleep timer",
-        "Startup tab",
-        "Stop host redirects",
-        "System navigation bar",
-        "Tabletop mode",
-        "Third-party badges",
-        "Third-party emotes"
       ],
       "originBuild": "260263",
       "publishedAt": "2026-12-09T13:47:04Z"
@@ -24276,6 +24152,33 @@
       ],
       "originBuild": "260346",
       "publishedAt": "2026-12-19T23:50:45Z"
+    },
+    "netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk": {
+      "name": "netflix-ajstrick81-android-tv",
+      "version": "13.2.2",
+      "appKey": "netflix",
+      "appName": "Netflix",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.netflix.ninja.clone",
+      "patchSources": [
+        "ajstrick81/patches-1.72.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.2"
+      ],
+      "appliedPatches": [
+        "Disable Netflix CertCheck",
+        "Remove Netflix ads (bundle engine)",
+        "Remove Netflix ads (loader)",
+        "Clone Netflix"
+      ],
+      "originBuild": "260348",
+      "publishedAt": "2026-12-20T05:46:34Z"
     }
   }
 }
