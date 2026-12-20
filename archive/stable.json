@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-20T15:36:31Z"
+    "publishedAt": "2026-12-20T18:36:45Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -17667,17 +17667,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.3.mpp"
+        "hyzor/patches-1.22.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.5"
       ],
       "appliedPatches": [
         "Disable telemetry",
-        "Enable Prime"
+        "Enable Prime",
+        "Remove internet & tracking permissions"
       ],
-      "originBuild": "260288",
-      "publishedAt": "2026-12-12T20:18:42Z"
+      "originBuild": "260353",
+      "publishedAt": "2026-12-20T18:36:34Z"
     },
     "nova-launcher-hyzor-module-v90700-arm-v7a.zip": {
       "name": "nova-launcher-hyzor",
@@ -17692,17 +17693,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.3.mpp"
+        "hyzor/patches-1.22.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.5"
       ],
       "appliedPatches": [
         "Disable telemetry",
-        "Enable Prime"
+        "Enable Prime",
+        "Remove internet & tracking permissions"
       ],
-      "originBuild": "260288",
-      "publishedAt": "2026-12-12T20:18:42Z"
+      "originBuild": "260353",
+      "publishedAt": "2026-12-20T18:36:34Z"
     },
     "nova-launcher-hyzor-v90700-arm-v7a.apk": {
       "name": "nova-launcher-hyzor",
@@ -17717,17 +17719,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.3.mpp"
+        "hyzor/patches-1.22.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.5"
       ],
       "appliedPatches": [
         "Disable telemetry",
-        "Enable Prime"
+        "Enable Prime",
+        "Remove internet & tracking permissions"
       ],
-      "originBuild": "260288",
-      "publishedAt": "2026-12-12T20:18:42Z"
+      "originBuild": "260353",
+      "publishedAt": "2026-12-20T18:36:34Z"
     },
     "nova-launcher-hyzor-module-v90700-arm64-v8a.zip": {
       "name": "nova-launcher-hyzor",
@@ -17742,17 +17745,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.3.mpp"
+        "hyzor/patches-1.22.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.5"
       ],
       "appliedPatches": [
         "Disable telemetry",
-        "Enable Prime"
+        "Enable Prime",
+        "Remove internet & tracking permissions"
       ],
-      "originBuild": "260288",
-      "publishedAt": "2026-12-12T20:18:42Z"
+      "originBuild": "260353",
+      "publishedAt": "2026-12-20T18:36:34Z"
     },
     "trakt-tv-hyzor-v3.32.0-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
@@ -21301,60 +21305,6 @@
       ],
       "originBuild": "260306",
       "publishedAt": "2026-12-14T21:58:52Z"
-    },
-    "brave-browser-heval99-v1.101.63-arm-v7a.apk": {
-      "name": "brave-browser-heval99",
-      "version": "1.101.63",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "heval99/patches-3.4.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin",
-        "Disable ads",
-        "Disable telemetry",
-        "Hide promotional prompts"
-      ],
-      "originBuild": "260307",
-      "publishedAt": "2026-12-15T05:22:17Z"
-    },
-    "brave-browser-heval99-v1.101.63-arm64-v8a.apk": {
-      "name": "brave-browser-heval99",
-      "version": "1.101.63",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "heval99/patches-3.4.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin",
-        "Disable ads",
-        "Disable telemetry",
-        "Hide promotional prompts"
-      ],
-      "originBuild": "260307",
-      "publishedAt": "2026-12-15T05:22:17Z"
     },
     "fairemail-heval99-v1.2344-arm-v7a.apk": {
       "name": "fairemail-heval99",
