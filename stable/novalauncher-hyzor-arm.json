@@ -1,6 +1,6 @@
 {
-  "version": "v90700 (patches 1.22.5.mpp)",
-  "versionCode": 260353,
-  "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/stable/nova-launcher-hyzor-module-v90700-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260353.md"
+  "version": "v90800 (patches 1.22.6.mpp)",
+  "versionCode": 260355,
+  "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/stable/nova-launcher-hyzor-module-v90800-arm-v7a.zip",
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260355.md"
 }
