@@ -6,10 +6,10 @@
         "arm-v7a",
         "arm64-v8a"
       ],
-      "attempts": 2,
-      "parked": false,
-      "run": 50657043155,
-      "ts": "2026-12-20T18:35:43Z",
+      "attempts": 3,
+      "parked": true,
+      "run": 50674573619,
+      "ts": "2026-12-20T21:45:56Z",
       "cfg": "3a34f655ce2c697ebc3d46e1b84c27ce0bd0c358"
     }
   },
