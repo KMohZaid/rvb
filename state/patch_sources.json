@@ -63,8 +63,8 @@
     "stable_date": "2026-12-09T16:23:03Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.7.0-dev.11",
-    "beta_date": "2026-12-21T14:23:13Z",
+    "beta": "v2.7.0-dev.12",
+    "beta_date": "2026-12-21T19:06:14Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -486,13 +486,13 @@
     "stable_date": "2026-12-21T00:11:55Z"
   },
   "hyzor/hyzor-morphe-patches": {
-    "beta": "v1.22.7-dev.1",
-    "beta_date": "2026-12-21T16:58:06Z",
+    "beta": "v1.23.0-dev.1",
+    "beta_date": "2026-12-21T19:07:02Z",
     "blocked": false,
     "host": "github",
     "repo": "hyzor/hyzor-morphe-patches",
-    "stable": "v1.22.6",
-    "stable_date": "2026-12-20T19:18:35Z"
+    "stable": "v1.23.0",
+    "stable_date": "2026-12-21T19:56:57Z"
   },
   "hyzor/hyzor-morphe-patchess": {
     "beta": "",

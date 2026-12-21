@@ -497,7 +497,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
   },
   "Coddy-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "tech.coddy.coddyapp",
     "app-name": "Coddy",
     "brand": "hxreborn",
@@ -1636,7 +1636,7 @@
     "apkpure-dlurl": "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
   },
   "NovaLauncher-hyzor": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.teslacoilsw.launcher",
     "app-name": "Nova Launcher",
     "patch-folder": "nova",
