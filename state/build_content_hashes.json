@@ -2034,7 +2034,7 @@
       ]
     },
     "reddit-morphe-v2026.40.0-arm64-v8a": {
-      "hash": "ba358fd0e9bac4df88ae82a655db2e4b",
+      "hash": "879db1040bb3a3e41772bdaa6b030840",
       "kinds": [
         "apk",
         "module"
@@ -2047,7 +2047,7 @@
       ]
     },
     "reddit-morphe-v2026.40.0-arm-v7a": {
-      "hash": "530e0eed96b4a16c80f2ad6cf7d17eca",
+      "hash": "d515fa7aadd0ae69f99bc327d44a8846",
       "kinds": [
         "apk",
         "module"
@@ -2068,14 +2068,14 @@
       ]
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a": {
-      "hash": "07a63cf9d0100ba66963307ef2909c00",
+      "hash": "3ec0bef57dc952e8b2aadf58385bf4e6",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-morphe-v9.35.54-arm-v7a": {
-      "hash": "a043866c4e6471d68259031263e0b598",
+      "hash": "02135c8f873e4d6ec4d09fb52e408562",
       "kinds": [
         "apk",
         "module"
@@ -2089,7 +2089,7 @@
       ]
     },
     "youtube-morphe-v21.35.448-all": {
-      "hash": "477c79886d2f1ba5314329bad045f81e",
+      "hash": "76e9fc3732894b6e88fc60442c1bbc8a",
       "kinds": [
         "apk",
         "module"
@@ -2238,14 +2238,14 @@
       ]
     },
     "truecaller-heval99-v26.49.9-arm64-v8a": {
-      "hash": "f4367a7a4f42c6b1a43fa447e6f1c7d1",
+      "hash": "248dd6c9f63e252d87362f4208ce4d08",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "truecaller-heval99-v26.49.9-arm-v7a": {
-      "hash": "bdbfc1f0c2f67d78b9d154d44e6fb745",
+      "hash": "3175d7f2a2718474ab4af1106e3a2511",
       "kinds": [
         "apk",
         "module"
@@ -2271,35 +2271,35 @@
       ]
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a": {
-      "hash": "8089f5a8ce8a444baf1d357ef76d926c",
+      "hash": "d83aa516208414c9263da8217558e964",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-morphe-experimental-v9.51.51-arm-v7a": {
-      "hash": "a7ebacc8f7fffa81fdaf6abd6210cabb",
+      "hash": "cdca232c97e4fa0674b2351f4ef4401e",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-morphe-experimental-v21.50.524-all": {
-      "hash": "ecf43f8df0f71e721300bf78151e1646",
+      "hash": "907b715f3033896c4051ba723e5d2d23",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "reddit-morphe-experimental-v2026.51.0-arm64-v8a": {
-      "hash": "8687447ae848bfb2a7d53fe93490c3b4",
+      "hash": "39c10c4b4eda38498a8379de5942190a",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "reddit-morphe-experimental-v2026.51.0-arm-v7a": {
-      "hash": "7de6a17417de280bc191d23f2d1c68e2",
+      "hash": "130751978215b2e6130a05e35c2b6802",
       "kinds": [
         "apk",
         "module"
