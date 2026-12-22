@@ -587,13 +587,6 @@
         "module"
       ]
     },
-    "youtube-music-morphe-experimental-v9.47.52-arm64-v8a": {
-      "hash": "3a2410a61c404b4e9b06dcf3a4138d10",
-      "kinds": [
-        "apk",
-        "module"
-      ]
-    },
     "youtube-music-morphe-v9.35.54-arm-v7a": {
       "hash": "6be2a39b6815bd1c68d989b9d37e8d5d",
       "kinds": [
@@ -624,13 +617,6 @@
     },
     "youtube-morphe-v21.35.448-all": {
       "hash": "59e7052c98dbe2398f467c5843e5fb14",
-      "kinds": [
-        "apk",
-        "module"
-      ]
-    },
-    "youtube-morphe-experimental-v21.47.483-all": {
-      "hash": "b7025e0c574a7c8bbf76ee57763b4aea",
       "kinds": [
         "apk",
         "module"
