@@ -2034,7 +2034,7 @@
       ]
     },
     "reddit-morphe-v2026.40.0-arm64-v8a": {
-      "hash": "879db1040bb3a3e41772bdaa6b030840",
+      "hash": "e30f5ca1997d93caccf5f111ac33b4ca",
       "kinds": [
         "apk",
         "module"
@@ -2047,7 +2047,7 @@
       ]
     },
     "reddit-morphe-v2026.40.0-arm-v7a": {
-      "hash": "d515fa7aadd0ae69f99bc327d44a8846",
+      "hash": "e81b699238b8293a85ad890121bd1a1e",
       "kinds": [
         "apk",
         "module"
@@ -2068,14 +2068,14 @@
       ]
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a": {
-      "hash": "67f1fd6ce86951827bab38c80838fc76",
+      "hash": "47e6fe25878a7ab032733dd194f12bd0",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-morphe-v9.35.54-arm-v7a": {
-      "hash": "d560c2665f4ee0e869f9b93852bb454e",
+      "hash": "ded15abfe5bbe4ce1b38dfc0fd44c215",
       "kinds": [
         "apk",
         "module"
@@ -2089,7 +2089,7 @@
       ]
     },
     "youtube-morphe-v21.35.448-all": {
-      "hash": "9fafc36a66256e1787d31b81248dacf4",
+      "hash": "b46718711a2df908d708213e3996b2a0",
       "kinds": [
         "apk",
         "module"
@@ -2271,35 +2271,35 @@
       ]
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a": {
-      "hash": "35eb2845f2b043a08be81b8b72e84ad5",
+      "hash": "a801e3ea7350ebbf5c68f03812f517d8",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-morphe-experimental-v9.51.51-arm-v7a": {
-      "hash": "0f45764d85fcdccc1603b548dfca424a",
+      "hash": "ae38c67e41a5f304347fa4c5ced7c9b2",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-morphe-experimental-v21.50.524-all": {
-      "hash": "0739c435a09a0f0acdb2ade4675c8c7e",
+      "hash": "b102ae49a40599154764d67550644e8f",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "reddit-morphe-experimental-v2026.51.0-arm64-v8a": {
-      "hash": "39c10c4b4eda38498a8379de5942190a",
+      "hash": "3ae1e6846ff5c2afca47ff2a963f3ec9",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "reddit-morphe-experimental-v2026.51.0-arm-v7a": {
-      "hash": "130751978215b2e6130a05e35c2b6802",
+      "hash": "ccfaea1faf95739e1f30aaa8ce352e6c",
       "kinds": [
         "apk",
         "module"
