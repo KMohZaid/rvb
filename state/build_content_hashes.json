@@ -2018,6 +2018,105 @@
         "apk",
         "module"
       ]
+    },
+    "microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a": {
+      "hash": "4ca2388bb616493c915ed094afdc8c8c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "photomath-devanced-v8.48.0-arm64-v8a": {
+      "hash": "aed6a32ea9050a4579c934654ae0523e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-recorder-devanced-v4.2.20261122.1036639304-arm64-v8a": {
+      "hash": "b4902a5b0c5de13268c88432e0f44393",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "photomath-devanced-v8.48.0-arm-v7a": {
+      "hash": "8fa1a16ec757688739e369dad14d8727",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "viber-devanced-v26.1.2.0-arm64-v8a": {
+      "hash": "121aa82e924e13d4dfb790c06b7b1691",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "viber-devanced-v26.1.2.0-arm-v7a": {
+      "hash": "af496bd6e965e1597c39350027878fbd",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "strava-devanced-v477.14-arm64-v8a": {
+      "hash": "5fd9546a2337ca95c27ab04e2d849961",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "strava-devanced-v477.14-arm-v7a": {
+      "hash": "e63d66a123b0b94e4be40c9f3463a90d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm64-v8a": {
+      "hash": "10e2557b22cac11aded0efd75baf59d1",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm-v7a": {
+      "hash": "3627079e70fc51a36ad5b7b33b0a78e2",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "facebook-devanced-v580.0.0.51.74-arm64-v8a": {
+      "hash": "8d9127b672674cc51464580bf4d4bd20",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-devanced-v586.0.0.55.92-arm64-v8a": {
+      "hash": "ea3f7180ee05b89d25656afac2c1298e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-devanced-v586.0.0.55.92-arm-v7a": {
+      "hash": "b62aae894485190079419e7356c26c03",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-devanced-v6.202.1-arm64-v8a": {
+      "hash": "5fa034518ed2088850b62a7ced1b9736",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-devanced-v6.202.1-arm-v7a": {
+      "hash": "56f40b1a6b04f6cb358b09e5d93e4410",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "samsung-browser-sbrowserx-v31.0.2.62-arm64-v8a": {
+      "hash": "0274598017c0d159b29c1e7f219b1996",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
