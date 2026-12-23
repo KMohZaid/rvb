@@ -406,20 +406,6 @@
         "module"
       ]
     },
-    "reddit-morphe-experimental-v2026.49.0-arm64-v8a": {
-      "hash": "cdc39a39bb6b90f953b1cf3d23e13d80",
-      "kinds": [
-        "apk",
-        "module"
-      ]
-    },
-    "reddit-morphe-experimental-v2026.49.0-arm-v7a": {
-      "hash": "006aab5d5914c15963f59ed8b4639726",
-      "kinds": [
-        "apk",
-        "module"
-      ]
-    },
     "rumble-hooman-v3.14.5-arm64-v8a": {
       "hash": "8b3129064c6d97bf5c16f899e40db4c1",
       "kinds": [
@@ -2178,20 +2164,6 @@
     },
     "reddit-morphe-v2026.40.0-arm-v7a": {
       "hash": "eced719c841c579f1e7f5cbdaa4c8113",
-      "kinds": [
-        "apk",
-        "module"
-      ]
-    },
-    "reddit-morphe-experimental-v2026.49.0-arm64-v8a": {
-      "hash": "5895c4820e45f776d2eedf9782764a50",
-      "kinds": [
-        "apk",
-        "module"
-      ]
-    },
-    "reddit-morphe-experimental-v2026.49.0-arm-v7a": {
-      "hash": "ebeff83fdbc0ebbb1b42a31e00582ce8",
       "kinds": [
         "apk",
         "module"
