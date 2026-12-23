@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-23T16:21:57Z"
+    "publishedAt": "2026-12-23T19:47:09Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -4420,10 +4420,10 @@
       "subVariant": "Clone",
       "packageName": "com.instagram.android.piko",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.13.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5"
       ],
       "appliedPatches": [
         "Add settings",
@@ -4500,8 +4500,8 @@
         "Disable Play Store updates",
         "Clone"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-23T19:45:50Z"
     },
     "instagram-piko-v458.0.0.58.163-arm64-v8a.apk": {
       "name": "instagram-piko",
@@ -4516,10 +4516,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.13.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5"
       ],
       "appliedPatches": [
         "Add settings",
@@ -4595,8 +4595,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-23T19:45:50Z"
     },
     "instagram-piko-module-v458.0.0.58.163-arm64-v8a.zip": {
       "name": "instagram-piko",
@@ -4611,10 +4611,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.13.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5"
       ],
       "appliedPatches": [
         "Add settings",
@@ -4690,8 +4690,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-23T19:45:50Z"
     },
     "boost-for-reddit-wchill-v1.14.5-all.apk": {
       "name": "boost-for-reddit-wchill",
@@ -4966,10 +4966,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.3.mpp"
+        "heval99/patches-4.0.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.3"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.4"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -5021,8 +5021,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-23T12:14:50Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-23T19:45:50Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -5037,10 +5037,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.3.mpp"
+        "heval99/patches-4.0.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.3"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.4"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -5092,8 +5092,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-23T12:14:50Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-23T19:45:50Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -5108,10 +5108,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.3.mpp"
+        "heval99/patches-4.0.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.3"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.4"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -5162,8 +5162,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-23T12:14:50Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-23T19:45:50Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -5178,10 +5178,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.3.mpp"
+        "heval99/patches-4.0.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.3"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.4"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -5232,8 +5232,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-23T12:14:50Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-23T19:45:50Z"
     },
     "youtube-morphe-experimental-v21.50.523-all.apk": {
       "name": "youtube-morphe-experimental",
