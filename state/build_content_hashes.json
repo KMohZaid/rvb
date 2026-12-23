@@ -1921,13 +1921,13 @@
       ]
     },
     "kick-lurk-v40.35.11-arm64-v8a": {
-      "hash": "4a9cce819cec5ac65fae210a0c9e6887",
+      "hash": "ed31fafb466125c712a9d0b623c5b234",
       "kinds": [
         "apk"
       ]
     },
     "kick-lurk-v40.35.11-arm-v7a": {
-      "hash": "541339250c63e5929517887c1dc42bc5",
+      "hash": "57c37498ba493139a3450ebee04b7af3",
       "kinds": [
         "apk"
       ]
@@ -2012,7 +2012,7 @@
       ]
     },
     "photomath-devanced-v8.48.0-arm64-v8a": {
-      "hash": "aed6a32ea9050a4579c934654ae0523e",
+      "hash": "d93c20b5a0aeb8efd9017bf98e16e719",
       "kinds": [
         "apk"
       ]
@@ -2025,7 +2025,7 @@
       ]
     },
     "photomath-devanced-v8.48.0-arm-v7a": {
-      "hash": "8fa1a16ec757688739e369dad14d8727",
+      "hash": "59a8ad412bea69b7757937660543c0c2",
       "kinds": [
         "apk"
       ]
@@ -2043,13 +2043,13 @@
       ]
     },
     "strava-devanced-v477.14-arm64-v8a": {
-      "hash": "5fd9546a2337ca95c27ab04e2d849961",
+      "hash": "5a444d375ee52b4e8be3e02bed84a437",
       "kinds": [
         "apk"
       ]
     },
     "strava-devanced-v477.14-arm-v7a": {
-      "hash": "e63d66a123b0b94e4be40c9f3463a90d",
+      "hash": "fd9add2dbf054bca3652c49cd712e228",
       "kinds": [
         "apk"
       ]
@@ -2075,13 +2075,13 @@
       ]
     },
     "messenger-devanced-v586.0.0.55.92-arm64-v8a": {
-      "hash": "ea3f7180ee05b89d25656afac2c1298e",
+      "hash": "28fb2ea2d7bdca4a2abd70240e82465c",
       "kinds": [
         "apk"
       ]
     },
     "messenger-devanced-v586.0.0.55.92-arm-v7a": {
-      "hash": "b62aae894485190079419e7356c26c03",
+      "hash": "d223162ba01a8c1b9c2ab2c24310a800",
       "kinds": [
         "apk"
       ]
@@ -2105,27 +2105,47 @@
       ]
     },
     "rumble-lurk-v3.26.0-arm64-v8a": {
-      "hash": "859cc2a2055f5e92f8921cd77e4028bf",
+      "hash": "0035aca4214264173b8010ce4ded2e27",
       "kinds": [
         "apk"
       ]
     },
     "rumble-lurk-v3.26.0-arm-v7a": {
-      "hash": "08967f29509119e2ec3d0b954c2c55c2",
+      "hash": "b966da14fa5450733027446ff67a2162",
       "kinds": [
         "apk"
       ]
     },
     "twitch-lurk-v32.5.0-arm64-v8a": {
-      "hash": "b68aaf97b2053bf99bec443741ea2341",
+      "hash": "f07343283f0ba3f89d8b34eea785b561",
       "kinds": [
         "apk"
       ]
     },
     "twitch-lurk-v32.5.0-arm-v7a": {
-      "hash": "db0ea03c6970d62eb0b00398a51a17bc",
+      "hash": "0e1d6fa9944295755cdd0d82dc1b2cb8",
       "kinds": [
         "apk"
+      ]
+    },
+    "offline-games-ggyasin-v3.17.1-arm64-v8a": {
+      "hash": "a1a483a9841b7261567e542f1b003908",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-devanced-v8.2.1.1030128190-arm64-v8a": {
+      "hash": "e9cf91f6290586ef242535c6a7267273",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-devanced-v8.2.1.1030128190-arm-v7a": {
+      "hash": "d594229bc49d2792e282db2bb352b550",
+      "kinds": [
+        "apk",
+        "module"
       ]
     }
   },
