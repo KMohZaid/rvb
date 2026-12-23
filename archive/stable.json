@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-23T12:27:33Z"
+    "publishedAt": "2026-12-23T19:55:25Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -24903,6 +24903,194 @@
       ],
       "originBuild": "260371",
       "publishedAt": "2026-12-23T12:26:50Z"
+    },
+    "chess-com-hyzor-v4.10.38-googleplay-arm64-v8a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.38-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.24.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "Unlock all themes",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260374",
+      "publishedAt": "2026-12-23T19:54:17Z"
+    },
+    "chess-com-hyzor-v4.10.38-googleplay-arm-v7a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.38-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.24.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "Unlock all themes",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260374",
+      "publishedAt": "2026-12-23T19:54:17Z"
+    },
+    "duolingo-hyzor-v6.110.2-arm-v7a.apk": {
+      "name": "duolingo-hyzor",
+      "version": "6.110.2",
+      "appKey": "duolingo",
+      "appName": "Duolingo",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.duolingo",
+      "patchSources": [
+        "hyzor/patches-1.24.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Enable Premium"
+      ],
+      "originBuild": "260374",
+      "publishedAt": "2026-12-23T19:54:17Z"
+    },
+    "duolingo-hyzor-v6.110.2-arm64-v8a.apk": {
+      "name": "duolingo-hyzor",
+      "version": "6.110.2",
+      "appKey": "duolingo",
+      "appName": "Duolingo",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.duolingo",
+      "patchSources": [
+        "hyzor/patches-1.24.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Enable Premium"
+      ],
+      "originBuild": "260374",
+      "publishedAt": "2026-12-23T19:54:17Z"
+    },
+    "trakt-tv-hyzor-v3.34.1-arm64-v8a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.1",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.24.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260374",
+      "publishedAt": "2026-12-23T19:54:17Z"
+    },
+    "trakt-tv-hyzor-v3.34.1-arm-v7a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.1",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.24.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260374",
+      "publishedAt": "2026-12-23T19:54:17Z"
     }
   }
 }
