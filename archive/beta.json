@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-23T21:46:47Z"
+    "publishedAt": "2026-12-24T00:14:17Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -2065,10 +2065,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.1-dev.1.mpp"
+        "jasonwu1994/patches-5.2.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2106,6 +2106,7 @@
         "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
+        "Show All Emoji",
         "Simple Calculator",
         "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
@@ -2118,8 +2119,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260357",
-      "publishedAt": "2026-12-21T05:58:16Z"
+      "originBuild": "260377",
+      "publishedAt": "2026-12-24T00:13:59Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -2134,10 +2135,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.1-dev.1.mpp"
+        "jasonwu1994/patches-5.2.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2175,6 +2176,7 @@
         "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
+        "Show All Emoji",
         "Simple Calculator",
         "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
@@ -2186,8 +2188,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260357",
-      "publishedAt": "2026-12-21T05:58:16Z"
+      "originBuild": "260377",
+      "publishedAt": "2026-12-24T00:13:59Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -2202,10 +2204,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.1-dev.1.mpp"
+        "jasonwu1994/patches-5.2.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2243,6 +2245,7 @@
         "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
+        "Show All Emoji",
         "Simple Calculator",
         "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
@@ -2254,8 +2257,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260357",
-      "publishedAt": "2026-12-21T05:58:16Z"
+      "originBuild": "260377",
+      "publishedAt": "2026-12-24T00:13:59Z"
     },
     "reddit-morphe-experimental-v2026.50.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
