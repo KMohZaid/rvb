@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-24T00:19:23Z"
+    "publishedAt": "2026-12-24T06:15:39Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -24961,6 +24961,132 @@
       ],
       "originBuild": "260376",
       "publishedAt": "2026-12-23T22:06:12Z"
+    },
+    "letterboxd-mvaishak-material-you-v3.6.15-arm-v7a.apk": {
+      "name": "letterboxd-mvaishak-material-you",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": "Material You",
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Material You theme",
+        "Where to Watch"
+      ],
+      "originBuild": "260379",
+      "publishedAt": "2026-12-24T06:14:51Z"
+    },
+    "letterboxd-mvaishak-material-you-v3.6.15-arm64-v8a.apk": {
+      "name": "letterboxd-mvaishak-material-you",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": "Material You",
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Material You theme",
+        "Where to Watch"
+      ],
+      "originBuild": "260379",
+      "publishedAt": "2026-12-24T06:14:51Z"
+    },
+    "letterboxd-mvaishak-v3.6.15-arm-v7a.apk": {
+      "name": "letterboxd-mvaishak",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Where to Watch"
+      ],
+      "originBuild": "260379",
+      "publishedAt": "2026-12-24T06:14:51Z"
+    },
+    "letterboxd-mvaishak-v3.6.15-arm64-v8a.apk": {
+      "name": "letterboxd-mvaishak",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Where to Watch"
+      ],
+      "originBuild": "260379",
+      "publishedAt": "2026-12-24T06:14:51Z"
     }
   }
 }
