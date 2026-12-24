@@ -2260,6 +2260,18 @@
       "kinds": [
         "apk"
       ]
+    },
+    "linkedin-lokesh-v4.1.1288-arm-v7a": {
+      "hash": "7bb4252f5c22fd553f4061ee7c6e9453",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-lokesh-v4.1.1288-arm64-v8a": {
+      "hash": "cf52e7c3ff66661937d676eb6ffe7ca6",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
