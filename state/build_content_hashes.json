@@ -2177,6 +2177,30 @@
       "kinds": [
         "apk"
       ]
+    },
+    "letterboxd-mvaishak-v3.6.15-arm64-v8a": {
+      "hash": "b6b2eb6984ddf65de36109727145b231",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "letterboxd-mvaishak-v3.6.15-arm-v7a": {
+      "hash": "6a0023da93d775ff3128fb437094d3ed",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "letterboxd-mvaishak-material-you-v3.6.15-arm64-v8a": {
+      "hash": "df1552ef24ae2fb03a73c0a7de90a455",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "letterboxd-mvaishak-material-you-v3.6.15-arm-v7a": {
+      "hash": "35ab75fc51b3da685b45a8f22318c7bf",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
