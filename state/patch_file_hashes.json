@@ -316,8 +316,8 @@
   "lokesh-sparrow/loki-patches": {
     "beta": {},
     "stable": {
-      "com.linkedin.android": "bcc3d5f3017ac045230e1bc9b1ad6225",
-      "shared": "6c8e73600498fd1875373970ef40ec01"
+      "com.linkedin.android": "93d03218a314e61879ffa92c36ca2888",
+      "shared": "1681b5bce363afa4833fb318679a1b23"
     }
   },
   "mich111discord/mightymichs-patches": {
