@@ -651,18 +651,6 @@
         "apk"
       ]
     },
-    "chess-com-hyzor-v4.10.33-googleplay-arm64-v8a": {
-      "hash": "c6dbc9fc6e399895e04860f41133fc38",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "chess-com-hyzor-v4.10.33-googleplay-arm-v7a": {
-      "hash": "9580287a7afdd22182e3aaf0271191d4",
-      "kinds": [
-        "apk"
-      ]
-    },
     "duolingo-hyzor-v6.107.4-arm64-v8a": {
       "hash": "033a1e179ba3627a37e246a7554334fc",
       "kinds": [
