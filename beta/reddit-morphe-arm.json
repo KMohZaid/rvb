@@ -1,6 +1,6 @@
 {
-  "version": "v2026.40.0 (patches dev.3.mpp)",
-  "versionCode": 260375,
+  "version": "v2026.40.0 (patches dev.5.mpp)",
+  "versionCode": 260383,
   "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/reddit-morphe-module-v2026.40.0-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260375.md"
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260383.md"
 }
