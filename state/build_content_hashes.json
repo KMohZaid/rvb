@@ -2105,7 +2105,7 @@
       ]
     },
     "offline-games-ggyasin-v3.17.1-arm64-v8a": {
-      "hash": "a1a483a9841b7261567e542f1b003908",
+      "hash": "86311beec8321af84ac0931345420d55",
       "kinds": [
         "apk"
       ]
@@ -2251,6 +2251,12 @@
     },
     "whatsapp-mightymich-v2.26.48.72-arm64-v8a": {
       "hash": "00c383fb118658a60b529cac127b0285",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "swamp-attack-2-byehi98-v1.5.4-all": {
+      "hash": "65582e56bbc6acea51d3d1d5c85b46d5",
       "kinds": [
         "apk"
       ]
