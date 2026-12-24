@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-24T19:39:32Z"
+    "publishedAt": "2026-12-24T21:32:38Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -9064,32 +9064,6 @@
         "Free Store",
         "Instant Rewards",
         "Remove Ads"
-      ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
-    },
-    "swamp-attack-2-byehi98-v1.5.2-all.apk": {
-      "name": "swamp-attack-2-byehi98",
-      "version": "1.5.2",
-      "appKey": "swampattack2",
-      "appName": "Swamp Attack 2",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "byehi98",
-      "brandName": "byehi98",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.hyperdotstudios.swampattack2",
-      "patchSources": [
-        "byehi98/patches-1.54.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0"
-      ],
-      "appliedPatches": [
-        "Swamp Attack 2: Instant Rewarded Ads",
-        "Swamp Attack 2: Remove Ads",
-        "Swamp Attack 2: Unlimited Currency"
       ],
       "originBuild": "260265",
       "publishedAt": "2026-12-09T15:26:10Z"
@@ -25632,6 +25606,92 @@
       ],
       "originBuild": "260384",
       "publishedAt": "2026-12-24T19:39:07Z"
+    },
+    "linkedin-lokesh-v4.1.1288-arm-v7a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1288",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.11.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260385",
+      "publishedAt": "2026-12-24T21:32:09Z"
+    },
+    "linkedin-lokesh-v4.1.1288-arm64-v8a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1288",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.11.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260385",
+      "publishedAt": "2026-12-24T21:32:09Z"
     }
   }
 }
