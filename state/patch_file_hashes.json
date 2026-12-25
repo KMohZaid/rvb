@@ -244,8 +244,8 @@
   "imnoammm/noams-morphe-patches": {
     "beta": {},
     "stable": {
-      "com.block.juggle": "b38969cde8fd308599ddf4d9f9ee8a11",
-      "shared": "7b70a7b28c6865e35204c69530c650f6"
+      "com.block.juggle": "911548615c44cf357acad53bb155b0ec",
+      "shared": "351397397c1e0169ecb996b64cbf1de5"
     }
   },
   "imxeren/mix-patches": {
