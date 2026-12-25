@@ -477,8 +477,8 @@
     "stable_date": "2026-09-27T18:29:23Z"
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.112.0-dev.5",
-    "beta_date": "2026-12-25T17:57:38Z",
+    "beta": "v1.112.0-dev.8",
+    "beta_date": "2026-12-25T23:24:27Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
@@ -626,8 +626,8 @@
     "blocked": false,
     "host": "github",
     "repo": "lavinhoque33/revanced-patches",
-    "stable": "v1.75.0",
-    "stable_date": "2026-12-25T03:44:10Z"
+    "stable": "v1.76.0",
+    "stable_date": "2026-12-25T23:04:03Z"
   },
   "liongalahad/nuviotv-morphe-patches": {
     "beta": "v1.0.0-beta.3",
