@@ -1,6 +1,6 @@
 {
-  "version": "v8.2.1.1030128190 (patches 1.7.0.mpp)",
-  "versionCode": 260371,
+  "version": "v8.2.1.1030128190 (patches 1.8.0.mpp)",
+  "versionCode": 260390,
   "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/stable/google-photos-devanced-module-v8.2.1.1030128190-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260371.md"
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260390.md"
 }
