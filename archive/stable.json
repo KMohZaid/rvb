@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-24T21:32:38Z"
+    "publishedAt": "2026-12-25T00:20:36Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -820,13 +820,14 @@
       "subVariant": null,
       "packageName": "com.google.android.gm",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "Block remote images",
+        "Extra compact list",
         "Hide AI",
         "Hide ads",
         "Hide upsells",
@@ -835,8 +836,8 @@
         "Strip link trackers",
         "Turn off Smart Compose"
       ],
-      "originBuild": "260336",
-      "publishedAt": "2026-12-18T18:09:01Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -851,10 +852,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -872,6 +873,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -888,12 +890,13 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -908,10 +911,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -929,6 +932,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -945,12 +949,13 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -965,10 +970,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -986,6 +991,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -1002,11 +1008,12 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -1021,10 +1028,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1042,6 +1049,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -1058,11 +1066,12 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -1077,10 +1086,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1096,6 +1105,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -1112,12 +1122,13 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -1132,10 +1143,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1151,6 +1162,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -1167,11 +1179,12 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -1186,10 +1199,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1205,6 +1218,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -1221,11 +1235,12 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -1240,10 +1255,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1259,6 +1274,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -1275,12 +1291,13 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260365",
-      "publishedAt": "2026-12-22T16:33:58Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "google-news-docbt-v5.163.0.947799485-arm-v7a.apk": {
       "name": "google-news-docbt",
@@ -4130,10 +4147,10 @@
       "subVariant": null,
       "packageName": "com.waze",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "Alert distances",
@@ -4165,8 +4182,8 @@
         "Speed limit sign",
         "Stay awake in the background"
       ],
-      "originBuild": "260336",
-      "publishedAt": "2026-12-18T18:09:01Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
       "name": "windscribe-vpn-rushiranpise",
@@ -4229,16 +4246,16 @@
       "subVariant": null,
       "packageName": "com.miui.screenrecorder",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "Enable non-HyperOS ROM support"
       ],
-      "originBuild": "260336",
-      "publishedAt": "2026-12-18T18:09:01Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "acalendar-binarymend-v2.9.6-arm64-v8a.apk": {
       "name": "acalendar-binarymend",
@@ -8207,92 +8224,6 @@
       ],
       "originBuild": "260358",
       "publishedAt": "2026-12-21T07:42:40Z"
-    },
-    "linkedin-lokesh-v4.1.1280-arm-v7a.apk": {
-      "name": "linkedin-lokesh",
-      "version": "4.1.1280",
-      "appKey": "linkedin",
-      "appName": "LinkedIn",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "lokesh",
-      "brandName": "lokesh",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.linkedin.android",
-      "patchSources": [
-        "lokesh-sparrow/patches-3.8.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.8.1"
-      ],
-      "appliedPatches": [
-        "Anonymous profile viewing",
-        "Block tracking",
-        "Copy text",
-        "Disable double-tap like",
-        "Disable screenshot share sheet",
-        "Download media",
-        "Expand posts",
-        "Feed filters",
-        "Hide Premium upsells",
-        "Hide ads",
-        "Hide bottom tabs",
-        "Hide promoted jobs",
-        "Hide suggested posts",
-        "Keep feed on reopen",
-        "Messaging",
-        "Open links directly",
-        "Post menu items",
-        "Sanitize share links",
-        "Swipe between feeds",
-        "Tap to hide in viewers"
-      ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
-    },
-    "linkedin-lokesh-v4.1.1280-arm64-v8a.apk": {
-      "name": "linkedin-lokesh",
-      "version": "4.1.1280",
-      "appKey": "linkedin",
-      "appName": "LinkedIn",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "lokesh",
-      "brandName": "lokesh",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.linkedin.android",
-      "patchSources": [
-        "lokesh-sparrow/patches-3.8.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.8.1"
-      ],
-      "appliedPatches": [
-        "Anonymous profile viewing",
-        "Block tracking",
-        "Copy text",
-        "Disable double-tap like",
-        "Disable screenshot share sheet",
-        "Download media",
-        "Expand posts",
-        "Feed filters",
-        "Hide Premium upsells",
-        "Hide ads",
-        "Hide bottom tabs",
-        "Hide promoted jobs",
-        "Hide suggested posts",
-        "Keep feed on reopen",
-        "Messaging",
-        "Open links directly",
-        "Post menu items",
-        "Sanitize share links",
-        "Swipe between feeds",
-        "Tap to hide in viewers"
-      ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
     },
     "moon-reader-hxreborn-v10.8-all.apk": {
       "name": "moon-reader-hxreborn",
@@ -22546,18 +22477,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.6.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable telemetry",
         "Enable Prime",
         "Remove internet & tracking permissions"
       ],
-      "originBuild": "260355",
-      "publishedAt": "2026-12-20T21:46:49Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "nova-launcher-hyzor-module-v90800-arm64-v8a.zip": {
       "name": "nova-launcher-hyzor",
@@ -22572,18 +22503,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.6.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable telemetry",
         "Enable Prime",
         "Remove internet & tracking permissions"
       ],
-      "originBuild": "260355",
-      "publishedAt": "2026-12-20T21:46:49Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "nova-launcher-hyzor-module-v90800-arm-v7a.zip": {
       "name": "nova-launcher-hyzor",
@@ -22598,18 +22529,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.6.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable telemetry",
         "Enable Prime",
         "Remove internet & tracking permissions"
       ],
-      "originBuild": "260355",
-      "publishedAt": "2026-12-20T21:46:49Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "nova-launcher-hyzor-v90800-arm-v7a.apk": {
       "name": "nova-launcher-hyzor",
@@ -22624,18 +22555,18 @@
       "subVariant": null,
       "packageName": "com.teslacoilsw.launcher",
       "patchSources": [
-        "hyzor/patches-1.22.6.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable telemetry",
         "Enable Prime",
         "Remove internet & tracking permissions"
       ],
-      "originBuild": "260355",
-      "publishedAt": "2026-12-20T21:46:49Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "readera-hxreborn-v26.05.20+2300-all.apk": {
       "name": "readera-hxreborn",
@@ -24404,10 +24335,10 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "hyzor/patches-1.24.1.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "AMOLED black",
@@ -24431,8 +24362,8 @@
         "Unlock all themes",
         "hyzor's Patches settings"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-23T19:54:17Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "chess-com-hyzor-v4.10.38-googleplay-arm-v7a.apk": {
       "name": "chess-com-hyzor",
@@ -24447,10 +24378,10 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "hyzor/patches-1.24.1.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "AMOLED black",
@@ -24474,8 +24405,8 @@
         "Unlock all themes",
         "hyzor's Patches settings"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-23T19:54:17Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "duolingo-hyzor-v6.110.2-arm-v7a.apk": {
       "name": "duolingo-hyzor",
@@ -24490,17 +24421,17 @@
       "subVariant": null,
       "packageName": "com.duolingo",
       "patchSources": [
-        "hyzor/patches-1.24.1.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Enable Premium"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-23T19:54:17Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "duolingo-hyzor-v6.110.2-arm64-v8a.apk": {
       "name": "duolingo-hyzor",
@@ -24515,17 +24446,17 @@
       "subVariant": null,
       "packageName": "com.duolingo",
       "patchSources": [
-        "hyzor/patches-1.24.1.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Enable Premium"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-23T19:54:17Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "trakt-tv-hyzor-v3.34.1-arm64-v8a.apk": {
       "name": "trakt-tv-hyzor",
@@ -24540,18 +24471,18 @@
       "subVariant": null,
       "packageName": "tv.trakt.trakt",
       "patchSources": [
-        "hyzor/patches-1.24.1.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Fix sign-in",
         "Unlock VIP"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-23T19:54:17Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "trakt-tv-hyzor-v3.34.1-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
@@ -24566,18 +24497,18 @@
       "subVariant": null,
       "packageName": "tv.trakt.trakt",
       "patchSources": [
-        "hyzor/patches-1.24.1.mpp"
+        "hyzor/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Fix sign-in",
         "Unlock VIP"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-23T19:54:17Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-25T00:19:10Z"
     },
     "discord-rain-v359.24-Stable-arm-v7a.apk": {
       "name": "discord-rain",
