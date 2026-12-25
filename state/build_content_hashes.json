@@ -628,7 +628,7 @@
       ]
     },
     "albo-save-organize-hxreborn-v1.28.2-arm64-v8a": {
-      "hash": "4f759b3f52d1f489677cf355b3f79eed",
+      "hash": "f1dd94421b5957a3c6614af3f740f742",
       "kinds": [
         "apk"
       ]
@@ -688,19 +688,19 @@
       ]
     },
     "pocket-whip-hxreborn-v2.3-arm64-v8a": {
-      "hash": "131e37d8312c6f5b4bbee2f1233c579f",
+      "hash": "085cc387a4511944d9f7bd23d1ed9289",
       "kinds": [
         "apk"
       ]
     },
     "pocket-whip-hxreborn-v2.3-arm-v7a": {
-      "hash": "6bfe598ddb91d893e565303c6ff57707",
+      "hash": "a55440d41ff4660b0bdf3d48070e7ceb",
       "kinds": [
         "apk"
       ]
     },
     "atvtools-hxreborn-v1.3.2-arm64-v8a": {
-      "hash": "72335d2dcd355b6c8939c4a0b922f1b5",
+      "hash": "32af72961032536cba192f92b10ae120",
       "kinds": [
         "apk"
       ]
@@ -712,7 +712,7 @@
       ]
     },
     "atvtools-hxreborn-v1.3.2-arm-v7a": {
-      "hash": "1e23de5be37a6576176e004520693ec2",
+      "hash": "b24707087e862738086ff5779023138a",
       "kinds": [
         "apk"
       ]
@@ -724,25 +724,25 @@
       ]
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a": {
-      "hash": "9319a7d300bcd9391c3cb21759553638",
+      "hash": "a3634d5c1d44482f9b19e1a61c0341c8",
       "kinds": [
         "apk"
       ]
     },
     "proton-pass-hxreborn-v1.43.0-arm-v7a": {
-      "hash": "0edc53c12e51b662d6f9d8bdfb48e344",
+      "hash": "04c9ad1176361916fbe034b9365c6e55",
       "kinds": [
         "apk"
       ]
     },
     "ilovepdf-hxreborn-v4.3.0-all": {
-      "hash": "826e0e436a3ea3e01f5effab1af1cc84",
+      "hash": "ef956336432fc35de77b81fd680f9133",
       "kinds": [
         "apk"
       ]
     },
     "internet-speed-meter-lite-hxreborn-v1.7.0-lite-all": {
-      "hash": "65e1c88e2b826d22fb594ff28143f49e",
+      "hash": "9bc2f8af6a459f90658dcc2a373b3092",
       "kinds": [
         "apk"
       ]
@@ -802,7 +802,7 @@
       ]
     },
     "quranify-hxreborn-v2.4.1-arm64-v8a": {
-      "hash": "1743d7b5b268133723f82bec46f92ad6",
+      "hash": "9cf6d2633eebfe115b3ce109d1809a52",
       "kinds": [
         "apk"
       ]
@@ -832,7 +832,7 @@
       ]
     },
     "readera-hxreborn-v26.11.06+2360-all": {
-      "hash": "9bc052510f4391cd99c58045e0cac2c8",
+      "hash": "0332a043a2213e367e675962487f1034",
       "kinds": [
         "apk"
       ]
@@ -946,13 +946,13 @@
       ]
     },
     "showly-hxreborn-v3.73.0-arm64-v8a": {
-      "hash": "12d0a22815738857e59fac0da3aed36e",
+      "hash": "cd4b21cacdc22c523403324b2afdc9cb",
       "kinds": [
         "apk"
       ]
     },
     "showly-hxreborn-v3.73.0-arm-v7a": {
-      "hash": "0b2b7aa0c7675cf1b3373a81996617c1",
+      "hash": "6a642601fd7394f364559f85124dbee7",
       "kinds": [
         "apk"
       ]
@@ -970,7 +970,7 @@
       ]
     },
     "ridmik-keyboard-hxreborn-v21.1.0-all": {
-      "hash": "cb7ba627216bde1f972c4ad923cc90eb",
+      "hash": "512628e27ad75fa6abef68956859d253",
       "kinds": [
         "apk"
       ]
@@ -1086,13 +1086,13 @@
       ]
     },
     "aliexpress-hxreborn-v8.180.6-arm-v7a": {
-      "hash": "72c18a25e253723c1f04e88db1b47d52",
+      "hash": "733b50a52d0ced02d0375f5764bed9ab",
       "kinds": [
         "apk"
       ]
     },
     "aliexpress-hxreborn-v8.180.6-arm64-v8a": {
-      "hash": "d74b95615d8a6ecdb0e4e0eeb749aa8b",
+      "hash": "ae11312c891c8b6ff0fb9e5fb84bd246",
       "kinds": [
         "apk"
       ]
@@ -1264,14 +1264,14 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a": {
-      "hash": "aea44964d92c2d6b674dafb7b70818e1",
+      "hash": "c4532b6f4e68b5a50a601265ed28397e",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-lavinhoque33-v21.49.128-all": {
-      "hash": "2952e10059c8f4985bc06b58c8bf0419",
+      "hash": "42825dcca708e9564700cf0da54127ae",
       "kinds": [
         "apk",
         "module"
@@ -1378,13 +1378,13 @@
       ]
     },
     "proton-mail-hxreborn-v7.12.14-arm64-v8a": {
-      "hash": "ca56f48e10aa754ff5828aaa406c79e8",
+      "hash": "686c64a43d326ea6084571a8e0c80f90",
       "kinds": [
         "apk"
       ]
     },
     "proton-mail-hxreborn-v7.12.14-arm-v7a": {
-      "hash": "b00d5db71446f7a3e0b999f3ff54c584",
+      "hash": "0dd98011b247fbfc6a31ac779cf00309",
       "kinds": [
         "apk"
       ]
@@ -1706,7 +1706,7 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.50.51-arm-v7a": {
-      "hash": "51aceb32d3f1876da5a2360986014d21",
+      "hash": "478f12be9344be4d382150e6b22d44a4",
       "kinds": [
         "apk",
         "module"
@@ -2269,6 +2269,30 @@
     },
     "linkedin-lokesh-v4.1.1288-arm64-v8a": {
       "hash": "cf52e7c3ff66661937d676eb6ffe7ca6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "terabox-hxreborn-v4.31.0-arm64-v8a": {
+      "hash": "a2308939b7ea3d78294127354c320577",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-lumo-hxreborn-v2.2.1-nogms-all": {
+      "hash": "022d97e481b4151894e0d71ddd190fab",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a": {
+      "hash": "20cb2bf2568782ec4b79968bbedaf8a9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.38.0-arm-v7a": {
+      "hash": "2ed98908db2c92865705b3411f2bc647",
       "kinds": [
         "apk"
       ]
