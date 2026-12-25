@@ -393,14 +393,14 @@
       ]
     },
     "reddit-morphe-v2026.40.0-arm64-v8a": {
-      "hash": "6572e5c9150a1b4a3633e8576cfc0ce0",
+      "hash": "6489c7838db2296466be8f86cf0c1e6c",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "reddit-morphe-v2026.40.0-arm-v7a": {
-      "hash": "c0c9b9ec99ee063c87ce432d6c43b1f5",
+      "hash": "c4118ea9448020b22a4cf2e587beb29c",
       "kinds": [
         "apk",
         "module"
@@ -567,14 +567,14 @@
       ]
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a": {
-      "hash": "e20900ad7830b8f2b66d0441481e3425",
+      "hash": "e2b9b278e4f1d3203bf5c84744f2a284",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-morphe-v9.35.54-arm-v7a": {
-      "hash": "6be2a39b6815bd1c68d989b9d37e8d5d",
+      "hash": "24b1d357a4eadd545e1a8439d06c83eb",
       "kinds": [
         "apk",
         "module"
@@ -602,7 +602,7 @@
       ]
     },
     "youtube-morphe-v21.35.448-all": {
-      "hash": "59e7052c98dbe2398f467c5843e5fb14",
+      "hash": "f6bd95abb3b7b337136e50486d37c49f",
       "kinds": [
         "apk",
         "module"
@@ -1947,35 +1947,35 @@
       ]
     },
     "reddit-morphe-experimental-v2026.51.0-arm64-v8a": {
-      "hash": "7c374958adc0c330c1d2b1de846da519",
+      "hash": "631dcc74151bcfd3191e53a468b3180e",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "reddit-morphe-experimental-v2026.51.0-arm-v7a": {
-      "hash": "87a1e95083b231350d4cde9c6af03edf",
+      "hash": "e2222e362ea2cc58194a80181c580e49",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a": {
-      "hash": "5d1793dc3e0c3125a0747da512e0e632",
+      "hash": "3ca5dc8dee4a309c5049158ca49d9dec",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-morphe-experimental-v9.51.51-arm-v7a": {
-      "hash": "461c469632662cb7ae1652611a33aaab",
+      "hash": "8f97adae45fa0774d72decb0ff10e956",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-morphe-experimental-v21.50.524-all": {
-      "hash": "a0643f6112c733ea26be1ff70b24c923",
+      "hash": "9360bfe84427971477acc58f13dc964c",
       "kinds": [
         "apk",
         "module"
@@ -1988,7 +1988,7 @@
       ]
     },
     "photomath-devanced-v8.48.0-arm64-v8a": {
-      "hash": "d93c20b5a0aeb8efd9017bf98e16e719",
+      "hash": "b170c0d99c0bf0eb787097a07a4f0724",
       "kinds": [
         "apk"
       ]
@@ -2001,7 +2001,7 @@
       ]
     },
     "photomath-devanced-v8.48.0-arm-v7a": {
-      "hash": "59a8ad412bea69b7757937660543c0c2",
+      "hash": "f463378eed463d835a8bd12eaee7e1ef",
       "kinds": [
         "apk"
       ]
@@ -2019,13 +2019,13 @@
       ]
     },
     "strava-devanced-v477.14-arm64-v8a": {
-      "hash": "5a444d375ee52b4e8be3e02bed84a437",
+      "hash": "8cd3de3471a41c85bb6499392e34ff6a",
       "kinds": [
         "apk"
       ]
     },
     "strava-devanced-v477.14-arm-v7a": {
-      "hash": "fd9add2dbf054bca3652c49cd712e228",
+      "hash": "606bfbfa433f8bb5dd9976ceb76a4392",
       "kinds": [
         "apk"
       ]
@@ -2045,19 +2045,19 @@
       ]
     },
     "facebook-devanced-v580.0.0.51.74-arm64-v8a": {
-      "hash": "8d9127b672674cc51464580bf4d4bd20",
+      "hash": "e79d955fb6f635c7496c4f9d48c86010",
       "kinds": [
         "apk"
       ]
     },
     "messenger-devanced-v586.0.0.55.92-arm64-v8a": {
-      "hash": "28fb2ea2d7bdca4a2abd70240e82465c",
+      "hash": "385f2fe061ec84a2323213175ccf6b0f",
       "kinds": [
         "apk"
       ]
     },
     "messenger-devanced-v586.0.0.55.92-arm-v7a": {
-      "hash": "d223162ba01a8c1b9c2ab2c24310a800",
+      "hash": "ed483ad215298c6711566673e59fa12a",
       "kinds": [
         "apk"
       ]
@@ -2111,14 +2111,14 @@
       ]
     },
     "google-photos-devanced-v8.2.1.1030128190-arm64-v8a": {
-      "hash": "e9cf91f6290586ef242535c6a7267273",
+      "hash": "fb2d281da1da97122c3d666aac23f6a0",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "google-photos-devanced-v8.2.1.1030128190-arm-v7a": {
-      "hash": "d594229bc49d2792e282db2bb352b550",
+      "hash": "fd05ff05debd3d945ad809be5a19deaa",
       "kinds": [
         "apk",
         "module"
