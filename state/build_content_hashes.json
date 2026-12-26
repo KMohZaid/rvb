@@ -1030,14 +1030,14 @@
       ]
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
-      "hash": "f880cd007f1fa7d029e4b83dee52059d",
+      "hash": "0c9faafb112d12b0a31d0e7eb3954c78",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
-      "hash": "fc4e55ec0cfee32c771574060f1f744c",
+      "hash": "b6422b5b851e864b3d657bd7f78b60c9",
       "kinds": [
         "apk"
       ]
@@ -1976,13 +1976,13 @@
       ]
     },
     "microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a": {
-      "hash": "4ca2388bb616493c915ed094afdc8c8c",
+      "hash": "5e62ec0649b212fd7c63bb30e6271ba3",
       "kinds": [
         "apk"
       ]
     },
     "photomath-devanced-v8.48.0-arm64-v8a": {
-      "hash": "b170c0d99c0bf0eb787097a07a4f0724",
+      "hash": "dc5775b3f1ebf55d654f93980fffc5cf",
       "kinds": [
         "apk"
       ]
@@ -1995,7 +1995,7 @@
       ]
     },
     "photomath-devanced-v8.48.0-arm-v7a": {
-      "hash": "f463378eed463d835a8bd12eaee7e1ef",
+      "hash": "81a38a73ca756bb0c5e171c1efdcdae4",
       "kinds": [
         "apk"
       ]
@@ -2013,13 +2013,13 @@
       ]
     },
     "strava-devanced-v477.14-arm64-v8a": {
-      "hash": "8cd3de3471a41c85bb6499392e34ff6a",
+      "hash": "82a62ec6ce198ec00f2477052609e6ba",
       "kinds": [
         "apk"
       ]
     },
     "strava-devanced-v477.14-arm-v7a": {
-      "hash": "606bfbfa433f8bb5dd9976ceb76a4392",
+      "hash": "fdb0ef24fcf74d88b7cb7e20eda7e73e",
       "kinds": [
         "apk"
       ]
@@ -2039,19 +2039,19 @@
       ]
     },
     "facebook-devanced-v580.0.0.51.74-arm64-v8a": {
-      "hash": "e79d955fb6f635c7496c4f9d48c86010",
+      "hash": "0725829b353d3355afef1dc355e47deb",
       "kinds": [
         "apk"
       ]
     },
     "messenger-devanced-v586.0.0.55.92-arm64-v8a": {
-      "hash": "385f2fe061ec84a2323213175ccf6b0f",
+      "hash": "5e62fcf4618ad9ecff1aea7a95404cfb",
       "kinds": [
         "apk"
       ]
     },
     "messenger-devanced-v586.0.0.55.92-arm-v7a": {
-      "hash": "ed483ad215298c6711566673e59fa12a",
+      "hash": "16c31141d45f03b1092515a3b0bca526",
       "kinds": [
         "apk"
       ]
@@ -2105,14 +2105,14 @@
       ]
     },
     "google-photos-devanced-v8.2.1.1030128190-arm64-v8a": {
-      "hash": "fb2d281da1da97122c3d666aac23f6a0",
+      "hash": "a0d14486678ec36b47b1498ec15efd94",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "google-photos-devanced-v8.2.1.1030128190-arm-v7a": {
-      "hash": "fd05ff05debd3d945ad809be5a19deaa",
+      "hash": "288443f58c62c9272637ba01c4c1f8c2",
       "kinds": [
         "apk",
         "module"
