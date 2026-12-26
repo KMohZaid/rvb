@@ -59,8 +59,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ImNoammm/Noams-Morphe-Patches",
-    "stable": "v1.7.0",
-    "stable_date": "2026-12-25T19:26:37Z"
+    "stable": "v1.8.1",
+    "stable_date": "2026-12-26T01:59:59Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v2.8.0-dev.7",
@@ -113,8 +113,8 @@
     "blocked": false,
     "host": "github",
     "repo": "RashKash103/sync-up",
-    "stable": "v1.20.0",
-    "stable_date": "2026-12-23T02:29:01Z"
+    "stable": "v1.21.0",
+    "stable_date": "2026-12-26T01:23:10Z"
   },
   "RookieEnough/De-Vanced": {
     "beta": "v1.8.0-dev.1",
@@ -167,8 +167,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushGram",
-    "stable": "v0.0.26",
-    "stable_date": "2026-12-15T11:57:34Z"
+    "stable": "v0.0.27",
+    "stable_date": "2026-12-26T05:43:08Z"
   },
   "SysAdminDoc/HushMessenger": {
     "beta": "",
@@ -243,8 +243,8 @@
     "stable_date": "2026-12-24T07:59:39Z"
   },
   "XBadFellaX/BadFella-Patches": {
-    "beta": "v3.0.0-dev.9",
-    "beta_date": "2026-12-25T18:17:20Z",
+    "beta": "v3.1.0-dev.2",
+    "beta_date": "2026-12-26T05:44:53Z",
     "blocked": false,
     "host": "github",
     "repo": "XBadFellaX/BadFella-Patches",
@@ -333,8 +333,8 @@
     "stable_date": "2026-10-25T06:39:44Z"
   },
   "byehi98/okish-morphe-patches": {
-    "beta": "v1.58.1-dev.1",
-    "beta_date": "2026-12-25T04:38:00Z",
+    "beta": "v1.59.0-dev.1",
+    "beta_date": "2026-12-26T04:57:52Z",
     "blocked": false,
     "host": "github",
     "repo": "byehi98/okish-morphe-patches",
@@ -482,8 +482,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.111.0",
-    "stable_date": "2026-12-25T00:07:54Z"
+    "stable": "v1.112.0",
+    "stable_date": "2026-12-26T00:08:11Z"
   },
   "hyzor/hyzor-morphe-patches": {
     "beta": "v1.26.0-dev.2",
@@ -491,8 +491,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hyzor/hyzor-morphe-patches",
-    "stable": "v1.25.1",
-    "stable_date": "2026-12-24T23:45:55Z"
+    "stable": "v1.26.0",
+    "stable_date": "2026-12-26T00:19:59Z"
   },
   "hyzor/hyzor-morphe-patchess": {
     "beta": "",
