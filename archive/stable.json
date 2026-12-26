@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-26T15:09:40Z"
+    "publishedAt": "2026-12-26T17:57:28Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -24555,10 +24555,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.11.0.mpp"
+        "lokesh-sparrow/patches-3.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24582,8 +24582,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260385",
-      "publishedAt": "2026-12-24T21:32:09Z"
+      "originBuild": "260398",
+      "publishedAt": "2026-12-26T17:57:13Z"
     },
     "linkedin-lokesh-v4.1.1288-arm64-v8a.apk": {
       "name": "linkedin-lokesh",
@@ -24598,10 +24598,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.11.0.mpp"
+        "lokesh-sparrow/patches-3.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24625,8 +24625,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260385",
-      "publishedAt": "2026-12-24T21:32:09Z"
+      "originBuild": "260398",
+      "publishedAt": "2026-12-26T17:57:13Z"
     },
     "proton-lumo-hxreborn-v2.2.1-nogms-all.apk": {
       "name": "proton-lumo-hxreborn",
