@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-26T23:38:27Z"
+    "publishedAt": "2026-12-27T05:49:46Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -2083,10 +2083,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.2.0-dev.1.mpp"
+        "jasonwu1994/patches-5.2.1-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.1-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2137,8 +2137,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260377",
-      "publishedAt": "2026-12-24T00:13:59Z"
+      "originBuild": "260400",
+      "publishedAt": "2026-12-27T05:49:03Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -2153,10 +2153,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.2.0-dev.1.mpp"
+        "jasonwu1994/patches-5.2.1-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.1-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2206,8 +2206,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260377",
-      "publishedAt": "2026-12-24T00:13:59Z"
+      "originBuild": "260400",
+      "publishedAt": "2026-12-27T05:49:03Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -2222,10 +2222,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.2.0-dev.1.mpp"
+        "jasonwu1994/patches-5.2.1-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.1-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2275,8 +2275,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260377",
-      "publishedAt": "2026-12-24T00:13:59Z"
+      "originBuild": "260400",
+      "publishedAt": "2026-12-27T05:49:03Z"
     },
     "reddit-morphe-experimental-v2026.50.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
@@ -4987,10 +4987,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.9.mpp"
+        "heval99/patches-4.0.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.9"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.10"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -5006,6 +5006,7 @@
         "Fix T9 contact search",
         "Floating navigation bar",
         "GmsCore support",
+        "Group calls",
         "Hide Assistant tab",
         "Hide Blocking tab",
         "Hide Messages tab",
@@ -5022,6 +5023,7 @@
         "Hide family button",
         "Hide frequently called contacts",
         "Hide important senders",
+        "Hide in recent apps",
         "Hide inbox cards",
         "Hide inbox categories",
         "Hide poor network warning",
@@ -5044,8 +5046,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260399",
-      "publishedAt": "2026-12-26T23:37:40Z"
+      "originBuild": "260400",
+      "publishedAt": "2026-12-27T05:49:03Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -5060,10 +5062,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.9.mpp"
+        "heval99/patches-4.0.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.9"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.10"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -5079,6 +5081,7 @@
         "Fix T9 contact search",
         "Floating navigation bar",
         "GmsCore support",
+        "Group calls",
         "Hide Assistant tab",
         "Hide Blocking tab",
         "Hide Messages tab",
@@ -5095,6 +5098,7 @@
         "Hide family button",
         "Hide frequently called contacts",
         "Hide important senders",
+        "Hide in recent apps",
         "Hide inbox cards",
         "Hide inbox categories",
         "Hide poor network warning",
@@ -5117,8 +5121,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260399",
-      "publishedAt": "2026-12-26T23:37:40Z"
+      "originBuild": "260400",
+      "publishedAt": "2026-12-27T05:49:03Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -5133,10 +5137,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.9.mpp"
+        "heval99/patches-4.0.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.9"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.10"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -5151,6 +5155,7 @@
         "Enable Premium",
         "Fix T9 contact search",
         "Floating navigation bar",
+        "Group calls",
         "Hide Assistant tab",
         "Hide Blocking tab",
         "Hide Messages tab",
@@ -5167,6 +5172,7 @@
         "Hide family button",
         "Hide frequently called contacts",
         "Hide important senders",
+        "Hide in recent apps",
         "Hide inbox cards",
         "Hide inbox categories",
         "Hide poor network warning",
@@ -5189,8 +5195,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260399",
-      "publishedAt": "2026-12-26T23:37:40Z"
+      "originBuild": "260400",
+      "publishedAt": "2026-12-27T05:49:03Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -5205,10 +5211,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.9.mpp"
+        "heval99/patches-4.0.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.9"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.10"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -5223,6 +5229,7 @@
         "Enable Premium",
         "Fix T9 contact search",
         "Floating navigation bar",
+        "Group calls",
         "Hide Assistant tab",
         "Hide Blocking tab",
         "Hide Messages tab",
@@ -5239,6 +5246,7 @@
         "Hide family button",
         "Hide frequently called contacts",
         "Hide important senders",
+        "Hide in recent apps",
         "Hide inbox cards",
         "Hide inbox categories",
         "Hide poor network warning",
@@ -5261,8 +5269,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260399",
-      "publishedAt": "2026-12-26T23:37:40Z"
+      "originBuild": "260400",
+      "publishedAt": "2026-12-27T05:49:03Z"
     },
     "youtube-morphe-experimental-v21.50.523-all.apk": {
       "name": "youtube-morphe-experimental",
