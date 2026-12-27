@@ -699,12 +699,6 @@
         "apk"
       ]
     },
-    "terabox-hxreborn-v4.30.0-arm64-v8a": {
-      "hash": "644f3b0f575a7bf1a05b004a59b1aff2",
-      "kinds": [
-        "apk"
-      ]
-    },
     "atvtools-hxreborn-v1.3.2-arm-v7a": {
       "hash": "b24707087e862738086ff5779023138a",
       "kinds": [
@@ -1275,18 +1269,6 @@
         "module"
       ]
     },
-    "instagram-hushgram-v458.0.0.58.163-arm64-v8a": {
-      "hash": "b836a9007cec88ec66a756e9740c8a0a",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "instagram-hushgram-clone-v458.0.0.58.163-arm64-v8a": {
-      "hash": "375f14a4f11927922d4600f01d37c7c6",
-      "kinds": [
-        "apk"
-      ]
-    },
     "hermit-mwbra130-v31.8.0-arm64-v8a": {
       "hash": "9ebb1ce6e6977a46ada7448971313787",
       "kinds": [
@@ -1295,18 +1277,6 @@
     },
     "hermit-mwbra130-v31.8.0-arm-v7a": {
       "hash": "997a34f9f945d232be1a4c0dd5764643",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "brave-browser-heval99-v1.101.63-arm64-v8a": {
-      "hash": "5fcd6a2326c12a3a147f332968eeacaf",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "brave-browser-heval99-v1.101.63-arm-v7a": {
-      "hash": "373f4591a168aed5ba46a2640a085c18",
       "kinds": [
         "apk"
       ]
