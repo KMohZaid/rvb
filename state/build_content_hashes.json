@@ -2342,7 +2342,7 @@
       ]
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
-      "hash": "c5a47bb8c24fce567c49c38d18e2c0eb",
+      "hash": "a27f9497af5d0e1ac8ae2a65e57361e8",
       "kinds": [
         "apk",
         "module"
@@ -2356,7 +2356,7 @@
       ]
     },
     "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
-      "hash": "7663d3b81931100a2b6ff4ff581d4e03",
+      "hash": "6a0afe67c19035c8fab06b834112445e",
       "kinds": [
         "apk"
       ]
@@ -2518,14 +2518,14 @@
       ]
     },
     "truecaller-heval99-v26.49.9-arm64-v8a": {
-      "hash": "a1e77b3b5817ec68a4fff7e4950acead",
+      "hash": "72d128ddedb4a76e079c78f527f599f0",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "truecaller-heval99-v26.49.9-arm-v7a": {
-      "hash": "38c09bb9ad2dffe1c716553ec296fba4",
+      "hash": "bc31b2e7058eab0e78d011d87e24ab7b",
       "kinds": [
         "apk",
         "module"
