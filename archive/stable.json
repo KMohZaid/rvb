@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-27T21:02:05Z"
+    "publishedAt": "2026-12-27T23:44:44Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -608,58 +608,6 @@
       ],
       "originBuild": "260322",
       "publishedAt": "2026-12-16T19:06:44Z"
-    },
-    "calorie-counter-kondratjev-v11.10.0.3-arm-v7a.apk": {
-      "name": "calorie-counter-kondratjev",
-      "version": "11.10.0.3",
-      "appKey": "caloriecounter",
-      "appName": "Calorie Counter",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "kondratjev",
-      "brandName": "kondratjev",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.fatsecret.android",
-      "patchSources": [
-        "kondratjev/patches-1.29.3.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/kondratjev/morphe-patches/releases/tag/v1.29.3"
-      ],
-      "appliedPatches": [
-        "Disable community tab",
-        "Disable force update dialog",
-        "Unlock Premium"
-      ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
-    },
-    "calorie-counter-kondratjev-v11.10.0.3-arm64-v8a.apk": {
-      "name": "calorie-counter-kondratjev",
-      "version": "11.10.0.3",
-      "appKey": "caloriecounter",
-      "appName": "Calorie Counter",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "kondratjev",
-      "brandName": "kondratjev",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.fatsecret.android",
-      "patchSources": [
-        "kondratjev/patches-1.29.3.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/kondratjev/morphe-patches/releases/tag/v1.29.3"
-      ],
-      "appliedPatches": [
-        "Disable community tab",
-        "Disable force update dialog",
-        "Unlock Premium"
-      ],
-      "originBuild": "260263",
-      "publishedAt": "2026-12-09T13:47:04Z"
     },
     "citymapper-rushiranpise-v11.60-arm64-v8a.apk": {
       "name": "citymapper-rushiranpise",
@@ -21152,10 +21100,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.73.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.1"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -21163,8 +21111,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260391",
-      "publishedAt": "2026-12-25T19:12:07Z"
+      "originBuild": "260407",
+      "publishedAt": "2026-12-27T23:44:20Z"
     },
     "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
       "name": "brave-browser-heval99",
