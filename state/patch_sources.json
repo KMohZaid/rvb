@@ -108,8 +108,8 @@
     "stable_date": "2026-06-02T20:22:14Z"
   },
   "RashKash103/sync-up": {
-    "beta": "v1.22.0-dev.2",
-    "beta_date": "2026-12-27T18:23:48Z",
+    "beta": "v1.22.0-dev.3",
+    "beta_date": "2026-12-27T21:32:24Z",
     "blocked": false,
     "host": "github",
     "repo": "RashKash103/sync-up",
@@ -257,8 +257,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.73.0",
-    "stable_date": "2026-12-25T16:50:46Z"
+    "stable": "v1.73.1",
+    "stable_date": "2026-12-27T22:31:49Z"
   },
   "andrewliang25/morphe-patches": {
     "beta": "v5.1.0-dev.2",
