@@ -1124,35 +1124,11 @@
         "module"
       ]
     },
-    "chess-com-hyzor-v4.10.36-googleplay-arm-v7a": {
-      "hash": "79f120431bc1f79d0d6fc6c2fa87ba62",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "chess-com-hyzor-v4.10.36-googleplay-arm64-v8a": {
-      "hash": "4cf8dc0f8fed962bdb6be15920a6bdf8",
-      "kinds": [
-        "apk"
-      ]
-    },
     "nova-launcher-hyzor-v90700-arm-v7a": {
       "hash": "10b3cb4cae250e4b3386e8ce58300534",
       "kinds": [
         "apk",
         "module"
-      ]
-    },
-    "trakt-tv-hyzor-v3.32.0-arm64-v8a": {
-      "hash": "0d8f8817c1ec25dfba5bfd52c9686f2d",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "trakt-tv-hyzor-v3.32.0-arm-v7a": {
-      "hash": "1ba51b594dea474a884ce9ff6185bc3e",
-      "kinds": [
-        "apk"
       ]
     },
     "telegram-hushtelegram-foss-v13.4.6-arm64-v8a": {
