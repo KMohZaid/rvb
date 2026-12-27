@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-27T05:49:46Z"
+    "publishedAt": "2026-12-27T11:43:03Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -568,10 +568,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -677,8 +677,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "reddit-morphe-module-v2026.40.0-arm64-v8a.zip": {
       "name": "reddit-morphe",
@@ -693,10 +693,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -802,8 +802,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "reddit-morphe-v2026.40.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -818,10 +818,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -927,8 +927,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "reddit-morphe-v2026.40.0-arm64-v8a.apk": {
       "name": "reddit-morphe",
@@ -943,10 +943,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -1052,8 +1052,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "tiktok-icysymmetra-v47.4.3-arm64-v8a.apk": {
       "name": "tiktok-icysymmetra",
@@ -1350,10 +1350,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1433,6 +1433,7 @@
         "Hold gesture",
         "Keyboard shortcuts",
         "Liquid glass",
+        "Live stream calendar",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -1488,6 +1489,7 @@
         "Translate comments",
         "Translate live chat",
         "Translate posts",
+        "Uncensor thumbnails",
         "Ungroup notifications",
         "Video bookmarks",
         "Video delay",
@@ -1501,8 +1503,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-morphe-v21.35.448-all.apk": {
       "name": "youtube-morphe",
@@ -1517,10 +1519,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1600,6 +1602,7 @@
         "Hold gesture",
         "Keyboard shortcuts",
         "Liquid glass",
+        "Live stream calendar",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -1656,6 +1659,7 @@
         "Translate comments",
         "Translate live chat",
         "Translate posts",
+        "Uncensor thumbnails",
         "Ungroup notifications",
         "Video bookmarks",
         "Video delay",
@@ -1669,8 +1673,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -1685,10 +1689,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -1769,8 +1773,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -1785,10 +1789,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -1868,8 +1872,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -1884,10 +1888,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -1968,8 +1972,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -1984,10 +1988,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -2067,8 +2071,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994-clone",
@@ -6266,10 +6270,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -6349,6 +6353,7 @@
         "Hold gesture",
         "Keyboard shortcuts",
         "Liquid glass",
+        "Live stream calendar",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -6404,6 +6409,7 @@
         "Translate comments",
         "Translate live chat",
         "Translate posts",
+        "Uncensor thumbnails",
         "Ungroup notifications",
         "Video bookmarks",
         "Video delay",
@@ -6417,8 +6423,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-morphe-experimental-v21.50.524-all.apk": {
       "name": "youtube-morphe-experimental",
@@ -6433,10 +6439,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -6516,6 +6522,7 @@
         "Hold gesture",
         "Keyboard shortcuts",
         "Liquid glass",
+        "Live stream calendar",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -6572,6 +6579,7 @@
         "Translate comments",
         "Translate live chat",
         "Translate posts",
+        "Uncensor thumbnails",
         "Ungroup notifications",
         "Video bookmarks",
         "Video delay",
@@ -6585,8 +6593,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -6601,10 +6609,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6684,8 +6692,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -6700,10 +6708,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6784,8 +6792,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -6800,10 +6808,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6884,8 +6892,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -6900,10 +6908,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.1.mpp"
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6983,8 +6991,508 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260395",
-      "publishedAt": "2026-12-26T11:33:41Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
+    },
+    "reddit-morphe-experimental-v2026.52.0-arm-v7a.apk": {
+      "name": "reddit-morphe-experimental",
+      "version": "2026.52.0",
+      "appKey": "reddit",
+      "appName": "Reddit",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "morphe",
+      "brandName": "Morphe",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "com.reddit.frontpage",
+      "patchSources": [
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
+      ],
+      "appliedPatches": [
+        "Always show Hide",
+        "App icon",
+        "Auto captions",
+        "AutoModerator comments",
+        "Change start page",
+        "Chat bubbles",
+        "Collapse all comments",
+        "Collapsed page headers",
+        "Colorize comment indent lines",
+        "Comment emoji reply",
+        "Content-type filter",
+        "Copy text",
+        "Custom Feeds sidebar row",
+        "Custom font",
+        "Customize navigation bar",
+        "Customize post layout",
+        "Default video quality",
+        "Disable bottom bar auto-hide",
+        "Disable home feed auto-refresh",
+        "Disable modern home",
+        "Disable post detail swipe",
+        "Disable refresh on back to exit",
+        "Disable screenshot popup",
+        "Disable swipe to delete notifications",
+        "Disable trackers",
+        "Double-tap to upvote",
+        "Downloads",
+        "Enable debugging",
+        "Feed auto-scroll",
+        "Feed media max height",
+        "Finer text size",
+        "Fix NSFW warnings and unintended reveals",
+        "Flair filters",
+        "Force system font",
+        "Full width feed media",
+        "Full-screen reply",
+        "Hide Answers preview",
+        "Hide Ask button",
+        "Hide People also search for section",
+        "Hide Related Posts section",
+        "Hide Trending shelves",
+        "Hide Videos for you shelf",
+        "Hide ads",
+        "Hide comment flairs and badges",
+        "Hide communities shelf",
+        "Hide community highlights",
+        "Hide community menu badge",
+        "Hide exit hint",
+        "Hide home tabs",
+        "Hide in-app toasts",
+        "Hide interactive posts",
+        "Hide media viewer components",
+        "Hide navigation buttons",
+        "Hide pinned posts",
+        "Hide post buttons",
+        "Hide search bar logo",
+        "Hide sidebar components",
+        "Hide suspension banner",
+        "Hide viewed posts",
+        "High quality avatars",
+        "High-contrast navigation buttons",
+        "Home feed tabs",
+        "Immersive mode",
+        "Keep feed position",
+        "Keep media viewer in subreddit",
+        "Keyword filters",
+        "Media viewer black background",
+        "Media viewer fade",
+        "Navigation icon size",
+        "Navigation label size",
+        "Open links directly",
+        "Open links externally",
+        "Open system share sheet",
+        "Permanently disable NSFW content",
+        "Post quick buttons",
+        "Post side panel",
+        "Private browsing mode",
+        "Recently visited community limit",
+        "Redgifs audio",
+        "Remember collapsed comments",
+        "Remove subreddit dialog",
+        "Rounded post cards",
+        "Sanitize sharing links",
+        "Saved tab in Home",
+        "Search hidden profiles",
+        "See-through status bar",
+        "Settings assistant",
+        "Settings in sidebar",
+        "Share post content",
+        "Show flairs in home feed",
+        "Show post text in feed",
+        "Snap feed scrolling",
+        "Spoof signature",
+        "Start as guest",
+        "Subreddit filters",
+        "Swipe posts",
+        "Swipe up for comments",
+        "Tablet grid feed",
+        "Theme",
+        "Video picture-in-picture",
+        "Video playback speed",
+        "Volume key navigation"
+      ],
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
+    },
+    "reddit-morphe-experimental-module-v2026.52.0-arm64-v8a.zip": {
+      "name": "reddit-morphe-experimental",
+      "version": "2026.52.0",
+      "appKey": "reddit",
+      "appName": "Reddit",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "morphe",
+      "brandName": "Morphe",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "com.reddit.frontpage",
+      "patchSources": [
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
+      ],
+      "appliedPatches": [
+        "Always show Hide",
+        "App icon",
+        "Auto captions",
+        "AutoModerator comments",
+        "Change start page",
+        "Chat bubbles",
+        "Collapse all comments",
+        "Collapsed page headers",
+        "Colorize comment indent lines",
+        "Comment emoji reply",
+        "Content-type filter",
+        "Copy text",
+        "Custom Feeds sidebar row",
+        "Custom font",
+        "Customize navigation bar",
+        "Customize post layout",
+        "Default video quality",
+        "Disable bottom bar auto-hide",
+        "Disable home feed auto-refresh",
+        "Disable modern home",
+        "Disable post detail swipe",
+        "Disable refresh on back to exit",
+        "Disable screenshot popup",
+        "Disable swipe to delete notifications",
+        "Disable trackers",
+        "Double-tap to upvote",
+        "Downloads",
+        "Enable debugging",
+        "Feed auto-scroll",
+        "Feed media max height",
+        "Finer text size",
+        "Fix NSFW warnings and unintended reveals",
+        "Flair filters",
+        "Force system font",
+        "Full width feed media",
+        "Full-screen reply",
+        "Hide Answers preview",
+        "Hide Ask button",
+        "Hide People also search for section",
+        "Hide Related Posts section",
+        "Hide Trending shelves",
+        "Hide Videos for you shelf",
+        "Hide ads",
+        "Hide comment flairs and badges",
+        "Hide communities shelf",
+        "Hide community highlights",
+        "Hide community menu badge",
+        "Hide exit hint",
+        "Hide home tabs",
+        "Hide in-app toasts",
+        "Hide interactive posts",
+        "Hide media viewer components",
+        "Hide navigation buttons",
+        "Hide pinned posts",
+        "Hide post buttons",
+        "Hide search bar logo",
+        "Hide sidebar components",
+        "Hide suspension banner",
+        "Hide viewed posts",
+        "High quality avatars",
+        "High-contrast navigation buttons",
+        "Home feed tabs",
+        "Immersive mode",
+        "Keep feed position",
+        "Keep media viewer in subreddit",
+        "Keyword filters",
+        "Media viewer black background",
+        "Media viewer fade",
+        "Navigation icon size",
+        "Navigation label size",
+        "Open links directly",
+        "Open links externally",
+        "Open system share sheet",
+        "Permanently disable NSFW content",
+        "Post quick buttons",
+        "Post side panel",
+        "Private browsing mode",
+        "Recently visited community limit",
+        "Redgifs audio",
+        "Remember collapsed comments",
+        "Remove subreddit dialog",
+        "Rounded post cards",
+        "Sanitize sharing links",
+        "Saved tab in Home",
+        "Search hidden profiles",
+        "See-through status bar",
+        "Settings assistant",
+        "Settings in sidebar",
+        "Share post content",
+        "Show flairs in home feed",
+        "Show post text in feed",
+        "Snap feed scrolling",
+        "Spoof signature",
+        "Start as guest",
+        "Subreddit filters",
+        "Swipe posts",
+        "Swipe up for comments",
+        "Tablet grid feed",
+        "Theme",
+        "Video picture-in-picture",
+        "Video playback speed",
+        "Volume key navigation"
+      ],
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
+    },
+    "reddit-morphe-experimental-module-v2026.52.0-arm-v7a.zip": {
+      "name": "reddit-morphe-experimental",
+      "version": "2026.52.0",
+      "appKey": "reddit",
+      "appName": "Reddit",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "morphe",
+      "brandName": "Morphe",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "com.reddit.frontpage",
+      "patchSources": [
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
+      ],
+      "appliedPatches": [
+        "Always show Hide",
+        "App icon",
+        "Auto captions",
+        "AutoModerator comments",
+        "Change start page",
+        "Chat bubbles",
+        "Collapse all comments",
+        "Collapsed page headers",
+        "Colorize comment indent lines",
+        "Comment emoji reply",
+        "Content-type filter",
+        "Copy text",
+        "Custom Feeds sidebar row",
+        "Custom font",
+        "Customize navigation bar",
+        "Customize post layout",
+        "Default video quality",
+        "Disable bottom bar auto-hide",
+        "Disable home feed auto-refresh",
+        "Disable modern home",
+        "Disable post detail swipe",
+        "Disable refresh on back to exit",
+        "Disable screenshot popup",
+        "Disable swipe to delete notifications",
+        "Disable trackers",
+        "Double-tap to upvote",
+        "Downloads",
+        "Enable debugging",
+        "Feed auto-scroll",
+        "Feed media max height",
+        "Finer text size",
+        "Fix NSFW warnings and unintended reveals",
+        "Flair filters",
+        "Force system font",
+        "Full width feed media",
+        "Full-screen reply",
+        "Hide Answers preview",
+        "Hide Ask button",
+        "Hide People also search for section",
+        "Hide Related Posts section",
+        "Hide Trending shelves",
+        "Hide Videos for you shelf",
+        "Hide ads",
+        "Hide comment flairs and badges",
+        "Hide communities shelf",
+        "Hide community highlights",
+        "Hide community menu badge",
+        "Hide exit hint",
+        "Hide home tabs",
+        "Hide in-app toasts",
+        "Hide interactive posts",
+        "Hide media viewer components",
+        "Hide navigation buttons",
+        "Hide pinned posts",
+        "Hide post buttons",
+        "Hide search bar logo",
+        "Hide sidebar components",
+        "Hide suspension banner",
+        "Hide viewed posts",
+        "High quality avatars",
+        "High-contrast navigation buttons",
+        "Home feed tabs",
+        "Immersive mode",
+        "Keep feed position",
+        "Keep media viewer in subreddit",
+        "Keyword filters",
+        "Media viewer black background",
+        "Media viewer fade",
+        "Navigation icon size",
+        "Navigation label size",
+        "Open links directly",
+        "Open links externally",
+        "Open system share sheet",
+        "Permanently disable NSFW content",
+        "Post quick buttons",
+        "Post side panel",
+        "Private browsing mode",
+        "Recently visited community limit",
+        "Redgifs audio",
+        "Remember collapsed comments",
+        "Remove subreddit dialog",
+        "Rounded post cards",
+        "Sanitize sharing links",
+        "Saved tab in Home",
+        "Search hidden profiles",
+        "See-through status bar",
+        "Settings assistant",
+        "Settings in sidebar",
+        "Share post content",
+        "Show flairs in home feed",
+        "Show post text in feed",
+        "Snap feed scrolling",
+        "Spoof signature",
+        "Start as guest",
+        "Subreddit filters",
+        "Swipe posts",
+        "Swipe up for comments",
+        "Tablet grid feed",
+        "Theme",
+        "Video picture-in-picture",
+        "Video playback speed",
+        "Volume key navigation"
+      ],
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
+    },
+    "reddit-morphe-experimental-v2026.52.0-arm64-v8a.apk": {
+      "name": "reddit-morphe-experimental",
+      "version": "2026.52.0",
+      "appKey": "reddit",
+      "appName": "Reddit",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "morphe",
+      "brandName": "Morphe",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "com.reddit.frontpage",
+      "patchSources": [
+        "MorpheApp/patches-2.9.0-dev.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2"
+      ],
+      "appliedPatches": [
+        "Always show Hide",
+        "App icon",
+        "Auto captions",
+        "AutoModerator comments",
+        "Change start page",
+        "Chat bubbles",
+        "Collapse all comments",
+        "Collapsed page headers",
+        "Colorize comment indent lines",
+        "Comment emoji reply",
+        "Content-type filter",
+        "Copy text",
+        "Custom Feeds sidebar row",
+        "Custom font",
+        "Customize navigation bar",
+        "Customize post layout",
+        "Default video quality",
+        "Disable bottom bar auto-hide",
+        "Disable home feed auto-refresh",
+        "Disable modern home",
+        "Disable post detail swipe",
+        "Disable refresh on back to exit",
+        "Disable screenshot popup",
+        "Disable swipe to delete notifications",
+        "Disable trackers",
+        "Double-tap to upvote",
+        "Downloads",
+        "Enable debugging",
+        "Feed auto-scroll",
+        "Feed media max height",
+        "Finer text size",
+        "Fix NSFW warnings and unintended reveals",
+        "Flair filters",
+        "Force system font",
+        "Full width feed media",
+        "Full-screen reply",
+        "Hide Answers preview",
+        "Hide Ask button",
+        "Hide People also search for section",
+        "Hide Related Posts section",
+        "Hide Trending shelves",
+        "Hide Videos for you shelf",
+        "Hide ads",
+        "Hide comment flairs and badges",
+        "Hide communities shelf",
+        "Hide community highlights",
+        "Hide community menu badge",
+        "Hide exit hint",
+        "Hide home tabs",
+        "Hide in-app toasts",
+        "Hide interactive posts",
+        "Hide media viewer components",
+        "Hide navigation buttons",
+        "Hide pinned posts",
+        "Hide post buttons",
+        "Hide search bar logo",
+        "Hide sidebar components",
+        "Hide suspension banner",
+        "Hide viewed posts",
+        "High quality avatars",
+        "High-contrast navigation buttons",
+        "Home feed tabs",
+        "Immersive mode",
+        "Keep feed position",
+        "Keep media viewer in subreddit",
+        "Keyword filters",
+        "Media viewer black background",
+        "Media viewer fade",
+        "Navigation icon size",
+        "Navigation label size",
+        "Open links directly",
+        "Open links externally",
+        "Open system share sheet",
+        "Permanently disable NSFW content",
+        "Post quick buttons",
+        "Post side panel",
+        "Private browsing mode",
+        "Recently visited community limit",
+        "Redgifs audio",
+        "Remember collapsed comments",
+        "Remove subreddit dialog",
+        "Rounded post cards",
+        "Sanitize sharing links",
+        "Saved tab in Home",
+        "Search hidden profiles",
+        "See-through status bar",
+        "Settings assistant",
+        "Settings in sidebar",
+        "Share post content",
+        "Show flairs in home feed",
+        "Show post text in feed",
+        "Snap feed scrolling",
+        "Spoof signature",
+        "Start as guest",
+        "Subreddit filters",
+        "Swipe posts",
+        "Swipe up for comments",
+        "Tablet grid feed",
+        "Theme",
+        "Video picture-in-picture",
+        "Video playback speed",
+        "Volume key navigation"
+      ],
+      "originBuild": "260402",
+      "publishedAt": "2026-12-27T11:41:48Z"
     }
   }
 }
