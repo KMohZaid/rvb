@@ -108,8 +108,8 @@
     "stable_date": "2026-06-02T20:22:14Z"
   },
   "RashKash103/sync-up": {
-    "beta": "v1.22.0-dev.1",
-    "beta_date": "2026-12-26T22:04:02Z",
+    "beta": "v1.22.0-dev.2",
+    "beta_date": "2026-12-27T18:23:48Z",
     "blocked": false,
     "host": "github",
     "repo": "RashKash103/sync-up",
@@ -486,13 +486,13 @@
     "stable_date": "2026-12-27T13:42:10Z"
   },
   "hyzor/hyzor-morphe-patches": {
-    "beta": "v1.28.1-dev.1",
-    "beta_date": "2026-12-27T07:39:53Z",
+    "beta": "v1.28.3-dev.1",
+    "beta_date": "2026-12-27T20:36:01Z",
     "blocked": false,
     "host": "github",
     "repo": "hyzor/hyzor-morphe-patches",
-    "stable": "v1.28.1",
-    "stable_date": "2026-12-27T10:10:01Z"
+    "stable": "v1.28.3",
+    "stable_date": "2026-12-27T20:40:11Z"
   },
   "hyzor/hyzor-morphe-patchess": {
     "beta": "",
@@ -585,13 +585,13 @@
     "stable_date": "2026-07-12T15:14:45Z"
   },
   "kondratjev/morphe-patches": {
-    "beta": "v1.31.0-dev.3",
-    "beta_date": "2026-12-27T10:15:02Z",
+    "beta": "v1.31.0-dev.4",
+    "beta_date": "2026-12-27T20:16:54Z",
     "blocked": false,
     "host": "github",
     "repo": "kondratjev/morphe-patches",
-    "stable": "v1.30.2",
-    "stable_date": "2026-12-19T15:25:32Z"
+    "stable": "v1.31.0",
+    "stable_date": "2026-12-27T20:22:15Z"
   },
   "kurageno8156-lgtm/tiktok-lite-patches": {
     "beta": "v1.2.4-dev.1",
