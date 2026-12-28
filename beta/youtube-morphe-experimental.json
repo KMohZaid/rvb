@@ -1,6 +1,6 @@
 {
-  "version": "v21.51.370 (patches dev.3.mpp)",
-  "versionCode": 260404,
+  "version": "v21.51.370 (patches dev.4.mpp)",
+  "versionCode": 260410,
   "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/youtube-morphe-experimental-module-v21.51.370-all.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260404.md"
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260410.md"
 }
