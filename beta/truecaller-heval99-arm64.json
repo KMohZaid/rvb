@@ -1,6 +1,6 @@
 {
-  "version": "v26.49.9 (patches dev.11.mpp)",
-  "versionCode": 260404,
+  "version": "v26.49.9 (patches dev.12.mpp)",
+  "versionCode": 260408,
   "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/truecaller-heval99-module-v26.49.9-arm64-v8a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260404.md"
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260408.md"
 }
