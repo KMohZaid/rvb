@@ -1024,14 +1024,14 @@
       ]
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
-      "hash": "0c9faafb112d12b0a31d0e7eb3954c78",
+      "hash": "57ee2baf480e91e4f080805231f5283b",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
-      "hash": "b6422b5b851e864b3d657bd7f78b60c9",
+      "hash": "4271e2e743c991eebe587d8a2939e71b",
       "kinds": [
         "apk"
       ]
@@ -1677,7 +1677,7 @@
       ]
     },
     "gmail-bearinmindcat-v2026.11.02.1012472355.Release-all": {
-      "hash": "567f248c4d5ef7909a951049e2e79556",
+      "hash": "ffe866bc3befcd36e1971686a801392a",
       "kinds": [
         "apk"
       ]
@@ -1733,7 +1733,7 @@
       ]
     },
     "waze-bearinmindcat-v5.27.5.0-all": {
-      "hash": "a66b59693adc1f167ca3dce0b091d96e",
+      "hash": "805f6626e72aeb44eb5a7cb64c540d25",
       "kinds": [
         "apk"
       ]
