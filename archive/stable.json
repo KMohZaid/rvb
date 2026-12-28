@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-27T23:44:44Z"
+    "publishedAt": "2026-12-28T06:47:39Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -304,10 +304,10 @@
       "subVariant": null,
       "packageName": "in.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -319,8 +319,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "amazon-india-rushiranpise-v32.19.0.300-arm64-v8a.apk": {
       "name": "amazon-india-rushiranpise",
@@ -335,10 +335,10 @@
       "subVariant": null,
       "packageName": "in.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -350,8 +350,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a.apk": {
       "name": "amazon-shopping-rushiranpise",
@@ -366,10 +366,10 @@
       "subVariant": null,
       "packageName": "com.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -381,8 +381,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
       "name": "amazon-shopping-rushiranpise",
@@ -397,10 +397,10 @@
       "subVariant": null,
       "packageName": "com.amazon.mShop.android.shopping",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -412,8 +412,8 @@
         "Price history charts",
         "Remove ads"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "beta-maniac-rushiranpise-v0.11.0-arm64-v8a.apk": {
       "name": "beta-maniac-rushiranpise",
@@ -622,16 +622,16 @@
       "subVariant": null,
       "packageName": "com.citymapper.app.release",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Unlock Club"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "citymapper-rushiranpise-v11.60-arm-v7a.apk": {
       "name": "citymapper-rushiranpise",
@@ -646,16 +646,16 @@
       "subVariant": null,
       "packageName": "com.citymapper.app.release",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Unlock Club"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "cloudflare-warp-rushiranpise-v6.38.11-arm-v7a.apk": {
       "name": "cloudflare-warp-rushiranpise",
@@ -670,17 +670,17 @@
       "subVariant": null,
       "packageName": "com.cloudflare.onedotonedotonedotone",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Disable Analytics / Telemetry",
         "Spoof WARP+ Unlimited UI"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "cloudflare-warp-rushiranpise-v6.38.11-arm64-v8a.apk": {
       "name": "cloudflare-warp-rushiranpise",
@@ -695,17 +695,17 @@
       "subVariant": null,
       "packageName": "com.cloudflare.onedotonedotonedotone",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Disable Analytics / Telemetry",
         "Spoof WARP+ Unlimited UI"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "f-droid-patchweaver-v1.23.2-arm-v7a.apk": {
       "name": "f-droid-patchweaver",
@@ -1822,16 +1822,16 @@
       "subVariant": null,
       "packageName": "com.arlosoft.macrodroid",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Unlock Pro"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
       "name": "messenger-rushiranpise",
@@ -1846,10 +1846,10 @@
       "subVariant": null,
       "packageName": "app.morphe.messenger.orca",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Allow screen capture",
@@ -1861,8 +1861,8 @@
         "Hide inbox ads",
         "Open links externally"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
       "name": "messenger-rushiranpise",
@@ -1877,10 +1877,10 @@
       "subVariant": null,
       "packageName": "app.morphe.messenger.orca",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Allow screen capture",
@@ -1892,8 +1892,8 @@
         "Hide inbox ads",
         "Open links externally"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "microsoft-edge-quantavil-v157.0.4341.53-arm-v7a.apk": {
       "name": "microsoft-edge-quantavil",
@@ -1960,16 +1960,16 @@
       "subVariant": null,
       "packageName": "com.microsoft.office.word",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Unlock Word"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "moon-reader-binarymend-v10.5-arm-v7a.apk": {
       "name": "moon-reader-binarymend",
@@ -2058,18 +2058,18 @@
       "subVariant": null,
       "packageName": "com.picsart.studio",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Remove Ads",
         "Remove Watermark",
         "Unlock Premium"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "pinterest-binarymend-v14.11.0-arm64-v8a.apk": {
       "name": "pinterest-binarymend",
@@ -2832,10 +2832,10 @@
       "subVariant": null,
       "packageName": "org.telegram.messenger",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Anti-delete messages",
@@ -2853,8 +2853,8 @@
         "Use normal paste",
         "Voice to music"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
       "name": "telegram-rushiranpise-google-play",
@@ -2869,10 +2869,10 @@
       "subVariant": null,
       "packageName": "org.telegram.messenger",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Anti-delete messages",
@@ -2890,8 +2890,8 @@
         "Use normal paste",
         "Voice to music"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "termius-rushiranpise-v7.11.2-arm64-v8a.apk": {
       "name": "termius-rushiranpise",
@@ -19807,18 +19807,18 @@
       "subVariant": null,
       "packageName": "com.instantbits.cast.webvideo",
       "patchSources": [
-        "mwbra130/patches-0.0.4.mpp"
+        "mwbra130/patches-0.0.8.mpp"
       ],
       "changelogs": [
-        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.4"
+        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.8"
       ],
       "appliedPatches": [
         "Disable PairIP license check",
         "Hide subscription error banner",
         "Unlock premium"
       ],
-      "originBuild": "260318",
-      "publishedAt": "2026-12-16T06:14:52Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "terabox-hxreborn-v4.30.5-arm64-v8a.apk": {
       "name": "terabox-hxreborn",
@@ -19870,21 +19870,21 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Change package name",
         "Enable DCIM folders backup control",
         "Fix DCIM folder classification",
-        "GmsCore support",
+        "MicroG support",
         "Spoof features"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk": {
       "name": "google-photos-rushiranpise",
@@ -19899,21 +19899,21 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Change package name",
         "Enable DCIM folders backup control",
         "Fix DCIM folder classification",
-        "GmsCore support",
+        "MicroG support",
         "Spoof features"
       ],
-      "originBuild": "260322",
-      "publishedAt": "2026-12-16T19:06:44Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm-v7a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -20286,10 +20286,10 @@
       "subVariant": null,
       "packageName": "com.picsart.studio",
       "patchSources": [
-        "WaggBR/patches-1.3.0.mpp"
+        "WaggBR/patches-1.4.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.3.0"
+        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.4.1"
       ],
       "appliedPatches": [
         "Enable dark mode",
@@ -20298,8 +20298,8 @@
         "Skip onboarding and login",
         "Unlock Premium"
       ],
-      "originBuild": "260381",
-      "publishedAt": "2026-12-24T12:23:06Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "brave-browser-dh6k-beta-v1.103.51-arm64-v8a.apk": {
       "name": "brave-browser-dh6k-beta",
@@ -21100,10 +21100,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.73.1.mpp"
+        "ajstrick81/patches-1.73.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.2"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -21111,8 +21111,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260407",
-      "publishedAt": "2026-12-27T23:44:20Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
     },
     "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
       "name": "brave-browser-heval99",

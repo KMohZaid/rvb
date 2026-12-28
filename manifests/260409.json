@@ -1,0 +1,582 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260409",
+    "channel": "stable",
+    "publishedAt": "2026-12-28T06:46:23Z"
+  },
+  "files": {
+    "amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
+      "name": "amazon-india-rushiranpise",
+      "version": "32.19.0.300",
+      "appKey": "amazonindia",
+      "appName": "Amazon India",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "in.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "amazon-india-rushiranpise-v32.19.0.300-arm64-v8a.apk": {
+      "name": "amazon-india-rushiranpise",
+      "version": "32.19.0.300",
+      "appKey": "amazonindia",
+      "appName": "Amazon India",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "in.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
+      "name": "amazon-shopping-rushiranpise",
+      "version": "32.19.0.100",
+      "appKey": "amazonshopping",
+      "appName": "Amazon Shopping",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a.apk": {
+      "name": "amazon-shopping-rushiranpise",
+      "version": "32.19.0.100",
+      "appKey": "amazonshopping",
+      "appName": "Amazon Shopping",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "citymapper-rushiranpise-v11.60-arm64-v8a.apk": {
+      "name": "citymapper-rushiranpise",
+      "version": "11.60",
+      "appKey": "citymapper",
+      "appName": "Citymapper",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.citymapper.app.release",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Club"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "citymapper-rushiranpise-v11.60-arm-v7a.apk": {
+      "name": "citymapper-rushiranpise",
+      "version": "11.60",
+      "appKey": "citymapper",
+      "appName": "Citymapper",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.citymapper.app.release",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Club"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "cloudflare-warp-rushiranpise-v6.38.11-arm-v7a.apk": {
+      "name": "cloudflare-warp-rushiranpise",
+      "version": "6.38.11",
+      "appKey": "cloudflarewarp",
+      "appName": "Cloudflare WARP",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.cloudflare.onedotonedotonedotone",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Disable Analytics / Telemetry",
+        "Spoof WARP+ Unlimited UI"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "cloudflare-warp-rushiranpise-v6.38.11-arm64-v8a.apk": {
+      "name": "cloudflare-warp-rushiranpise",
+      "version": "6.38.11",
+      "appKey": "cloudflarewarp",
+      "appName": "Cloudflare WARP",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.cloudflare.onedotonedotonedotone",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Disable Analytics / Telemetry",
+        "Spoof WARP+ Unlimited UI"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk": {
+      "name": "google-photos-rushiranpise",
+      "version": "7.98.0.1007591100",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Change package name",
+        "Enable DCIM folders backup control",
+        "Fix DCIM folder classification",
+        "MicroG support",
+        "Spoof features"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
+      "name": "google-photos-rushiranpise",
+      "version": "7.98.0.1007591100",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Change package name",
+        "Enable DCIM folders backup control",
+        "Fix DCIM folder classification",
+        "MicroG support",
+        "Spoof features"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "macrodroid-rushiranpise-v5.66.9-arm64-v8a.apk": {
+      "name": "macrodroid-rushiranpise",
+      "version": "5.66.9",
+      "appKey": "macrodroid",
+      "appName": "MacroDroid",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.arlosoft.macrodroid",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Pro"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
+      "name": "messenger-rushiranpise",
+      "version": "576.0.0.47.92",
+      "appKey": "messenger",
+      "appName": "Messenger",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.messenger.orca",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Allow screen capture",
+        "Block screenshot detection",
+        "Change package name",
+        "Disable media transcoding",
+        "Disable typing indicator",
+        "Enable chat heads",
+        "Hide inbox ads",
+        "Open links externally"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
+      "name": "messenger-rushiranpise",
+      "version": "576.0.0.47.92",
+      "appKey": "messenger",
+      "appName": "Messenger",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.messenger.orca",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Allow screen capture",
+        "Block screenshot detection",
+        "Change package name",
+        "Disable media transcoding",
+        "Disable typing indicator",
+        "Enable chat heads",
+        "Hide inbox ads",
+        "Open links externally"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "microsoft-word-rushiranpise-v16.0.20228.20090-arm64-v8a.apk": {
+      "name": "microsoft-word-rushiranpise",
+      "version": "16.0.20228.20090",
+      "appKey": "microsoftword",
+      "appName": "Microsoft Word",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.microsoft.office.word",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Word"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk": {
+      "name": "netflix-ajstrick81-android-tv",
+      "version": "13.2.2",
+      "appKey": "netflix",
+      "appName": "Netflix",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.netflix.ninja.clone",
+      "patchSources": [
+        "ajstrick81/patches-1.73.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.2"
+      ],
+      "appliedPatches": [
+        "Disable Netflix CertCheck",
+        "Remove Netflix ads (bundle engine)",
+        "Remove Netflix ads (loader)",
+        "Clone Netflix"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "picsart-waggbr-v31.2.6-all.apk": {
+      "name": "picsart-waggbr",
+      "version": "31.2.6",
+      "appKey": "picsart",
+      "appName": "PicsArt",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "waggbr",
+      "brandName": "WaggBR",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.picsart.studio",
+      "patchSources": [
+        "WaggBR/patches-1.4.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.4.1"
+      ],
+      "appliedPatches": [
+        "Enable dark mode",
+        "Hide Try PRO button",
+        "Remove Ads",
+        "Skip onboarding and login",
+        "Unlock Premium"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "picsart-rushiranpise-v30.7.8-all.apk": {
+      "name": "picsart-rushiranpise",
+      "version": "30.7.8",
+      "appKey": "picsart",
+      "appName": "PicsArt",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.picsart.studio",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Remove Ads",
+        "Remove Watermark",
+        "Unlock Premium"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
+      "name": "telegram-rushiranpise-google-play",
+      "version": "12.10.1",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": "Google Play",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Anti-delete messages",
+        "Anti-disappearing media",
+        "Anti-screenshot notification",
+        "Bypass channel restrictions",
+        "Bypass content restrictions",
+        "Bypass integrity check",
+        "Disable auto-update",
+        "Disable channel switching",
+        "Download speed boost",
+        "Hide typing indicator",
+        "Remove ads",
+        "Unlock Premium",
+        "Use normal paste",
+        "Voice to music"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk": {
+      "name": "telegram-rushiranpise-google-play",
+      "version": "12.10.1",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": "Google Play",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Anti-delete messages",
+        "Anti-disappearing media",
+        "Anti-screenshot notification",
+        "Bypass channel restrictions",
+        "Bypass content restrictions",
+        "Bypass integrity check",
+        "Disable auto-update",
+        "Disable channel switching",
+        "Download speed boost",
+        "Hide typing indicator",
+        "Remove ads",
+        "Unlock Premium",
+        "Use normal paste",
+        "Voice to music"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    },
+    "web-video-cast-mwbra130-v6.1.0-all.apk": {
+      "name": "web-video-cast-mwbra130",
+      "version": "6.1.0",
+      "appKey": "webvideocast",
+      "appName": "Web Video Cast",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mwbra130",
+      "brandName": "mwbra130",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.instantbits.cast.webvideo",
+      "patchSources": [
+        "mwbra130/patches-0.0.8.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.8"
+      ],
+      "appliedPatches": [
+        "Disable PairIP license check",
+        "Hide subscription error banner",
+        "Unlock premium"
+      ],
+      "originBuild": "260409",
+      "publishedAt": "2026-12-28T06:46:23Z"
+    }
+  }
+}
