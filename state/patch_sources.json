@@ -45,8 +45,8 @@
     "stable_date": "2026-09-30T17:03:44Z"
   },
   "IMXEren/mix-patches": {
-    "beta": "v2.1.0-dev.13",
-    "beta_date": "2026-12-25T16:18:17.600Z",
+    "beta": "v2.1.0-dev.14",
+    "beta_date": "2026-12-28T00:52:45.060Z",
     "blocked": false,
     "host": "gitlab",
     "repo": "IMXEren/mix-patches",
@@ -108,8 +108,8 @@
     "stable_date": "2026-06-02T20:22:14Z"
   },
   "RashKash103/sync-up": {
-    "beta": "v1.22.0-dev.3",
-    "beta_date": "2026-12-27T21:32:24Z",
+    "beta": "v1.22.0-dev.4",
+    "beta_date": "2026-12-28T04:03:38Z",
     "blocked": false,
     "host": "github",
     "repo": "RashKash103/sync-up",
@@ -234,13 +234,13 @@
     "stable_date": "2026-11-03T09:15:56Z"
   },
   "WaggBR/Wagg13Patch_Morphe": {
-    "beta": "v1.3.0-dev.1",
-    "beta_date": "2026-12-24T07:54:14Z",
+    "beta": "v1.4.0-dev.1",
+    "beta_date": "2026-12-27T23:49:58Z",
     "blocked": false,
     "host": "github",
     "repo": "WaggBR/Wagg13Patch_Morphe",
-    "stable": "v1.3.0",
-    "stable_date": "2026-12-24T07:59:39Z"
+    "stable": "v1.4.1",
+    "stable_date": "2026-12-28T01:14:11Z"
   },
   "XBadFellaX/BadFella-Patches": {
     "beta": "v3.2.0-dev.2",
@@ -257,8 +257,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.73.1",
-    "stable_date": "2026-12-27T22:31:49Z"
+    "stable": "v1.73.2",
+    "stable_date": "2026-12-28T02:53:36Z"
   },
   "andrewliang25/morphe-patches": {
     "beta": "v5.1.0-dev.2",
@@ -333,8 +333,8 @@
     "stable_date": "2026-10-25T06:39:44Z"
   },
   "byehi98/okish-morphe-patches": {
-    "beta": "v1.59.0-dev.3",
-    "beta_date": "2026-12-27T12:58:57Z",
+    "beta": "v1.59.0-dev.4",
+    "beta_date": "2026-12-28T05:26:09Z",
     "blocked": false,
     "host": "github",
     "repo": "byehi98/okish-morphe-patches",
@@ -432,8 +432,8 @@
     "stable_date": "2026-12-24T19:08:51Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v4.0.0-dev.11",
-    "beta_date": "2026-12-27T14:59:24Z",
+    "beta": "v4.0.0-dev.12",
+    "beta_date": "2026-12-28T03:27:12Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
@@ -540,8 +540,8 @@
     "stable_date": "2026-09-10T16:33:50Z"
   },
   "jasonwu1994/Gboard-patches": {
-    "beta": "v5.2.1-dev.1",
-    "beta_date": "2026-12-27T00:21:24Z",
+    "beta": "v5.3.0-dev.2",
+    "beta_date": "2026-12-28T00:00:52Z",
     "blocked": false,
     "host": "github",
     "repo": "jasonwu1994/Gboard-patches",
@@ -680,8 +680,8 @@
     "blocked": false,
     "host": "github",
     "repo": "mwbra130/Retro-Bowl-College",
-    "stable": "v0.0.4",
-    "stable_date": "2026-12-16T05:29:39Z"
+    "stable": "v0.0.8",
+    "stable_date": "2026-12-28T02:04:52Z"
   },
   "newuser7171/telegram-morphe-patches-": {
     "beta": "",
@@ -738,13 +738,13 @@
     "stable_date": ""
   },
   "rushiranpise/morphe-patches": {
-    "beta": "v1.24.0-dev.1",
-    "beta_date": "2026-12-15T18:33:54Z",
+    "beta": "v1.25.0-dev.1",
+    "beta_date": "2026-12-28T00:34:38Z",
     "blocked": false,
     "host": "github",
     "repo": "rushiranpise/morphe-patches",
-    "stable": "v1.24.0",
-    "stable_date": "2026-12-16T17:57:20Z"
+    "stable": "v1.25.0",
+    "stable_date": "2026-12-28T01:12:09Z"
   },
   "salmanbappi/Quwis-Patches": {
     "beta": "",
