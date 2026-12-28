@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T06:47:39Z"
+    "publishedAt": "2026-12-28T14:20:04Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -6264,10 +6264,10 @@
       "subVariant": null,
       "packageName": "com.thesortdapp.sortd",
       "patchSources": [
-        "hxreborn/patches-1.113.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Enable guest sign-in",
@@ -6275,8 +6275,8 @@
         "Remove bulk import limit",
         "Unlock premium"
       ],
-      "originBuild": "260401",
-      "publishedAt": "2026-12-27T06:07:42Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "aliexpress-hxreborn-v8.180.1-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -7665,18 +7665,18 @@
       "subVariant": null,
       "packageName": "com.internet.speed.meter.lite",
       "patchSources": [
-        "hxreborn/patches-1.113.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Remove ads",
         "Unlock premium"
       ],
-      "originBuild": "260401",
-      "publishedAt": "2026-12-27T06:07:42Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "moon-reader-hxreborn-v10.8-all.apk": {
       "name": "moon-reader-hxreborn",
@@ -7691,18 +7691,18 @@
       "subVariant": null,
       "packageName": "com.flyersoft.moonreader",
       "patchSources": [
-        "hxreborn/patches-1.109.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Hide ads",
         "Unlock pro"
       ],
-      "originBuild": "260358",
-      "publishedAt": "2026-12-21T07:42:40Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "musicolet-hxreborn-v6.14.1build540-all.apk": {
       "name": "musicolet-hxreborn",
@@ -7717,16 +7717,16 @@
       "subVariant": null,
       "packageName": "in.krosbits.musicolet",
       "patchSources": [
-        "hxreborn/patches-1.109.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Unlock premium"
       ],
-      "originBuild": "260358",
-      "publishedAt": "2026-12-21T07:42:40Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "musicolet-cast-plugin-hxreborn-v1.9-all.apk": {
       "name": "musicolet-cast-plugin-hxreborn",
@@ -7741,16 +7741,16 @@
       "subVariant": null,
       "packageName": "in.krosbits.castplugin",
       "patchSources": [
-        "hxreborn/patches-1.109.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Remove app protection"
       ],
-      "originBuild": "260358",
-      "publishedAt": "2026-12-21T07:42:40Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "pinterest-browzomje-v14.46.0-arm-v7a.apk": {
       "name": "pinterest-browzomje",
@@ -8042,10 +8042,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -8060,8 +8060,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -8076,10 +8076,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -8094,8 +8094,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -8186,16 +8186,16 @@
       "subVariant": null,
       "packageName": "com.mchutov.Quranify",
       "patchSources": [
-        "hxreborn/patches-1.111.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Unlock premium"
       ],
-      "originBuild": "260388",
-      "publishedAt": "2026-12-25T06:25:28Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "readera-hxreborn-v26.11.06+2360-all.apk": {
       "name": "readera-hxreborn",
@@ -8210,10 +8210,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -8248,8 +8248,8 @@
         "Spoken sentence highlight color",
         "Stop Read aloud at book end"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "ridmik-keyboard-hxreborn-v20.0.0-all.apk": {
       "name": "ridmik-keyboard-hxreborn",
@@ -8940,17 +8940,17 @@
       "subVariant": null,
       "packageName": "com.lonelycatgames.Xplore",
       "patchSources": [
-        "hxreborn/patches-1.109.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Unlock premium"
       ],
-      "originBuild": "260358",
-      "publishedAt": "2026-12-21T07:42:40Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "yuka-food-cosmetic-scanner-hxreborn-v5.9.1-all.apk": {
       "name": "yuka-food-cosmetic-scanner-hxreborn",
@@ -8965,17 +8965,17 @@
       "subVariant": null,
       "packageName": "io.yuka.android",
       "patchSources": [
-        "hxreborn/patches-1.113.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Hide Search tab",
         "Unlock premium"
       ],
-      "originBuild": "260401",
-      "publishedAt": "2026-12-27T06:07:42Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "acalendar-hxreborn-v2.9.6-arm-v7a.apk": {
       "name": "acalendar-hxreborn",
@@ -9038,18 +9038,18 @@
       "subVariant": null,
       "packageName": "com.ilovepdf.www",
       "patchSources": [
-        "hxreborn/patches-1.113.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "GmsCore support",
         "Remove rating prompts",
         "Unlock premium"
       ],
-      "originBuild": "260401",
-      "publishedAt": "2026-12-27T06:07:42Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "at4k-launcher-hooman-android-tv-v0.99-all.apk": {
       "name": "at4k-launcher-hooman-android-tv",
@@ -14293,10 +14293,10 @@
       "subVariant": null,
       "packageName": "com.athan",
       "patchSources": [
-        "hxreborn/patches-1.109.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Dark theme",
@@ -14307,8 +14307,8 @@
         "Save images to gallery",
         "Unlock premium"
       ],
-      "originBuild": "260358",
-      "publishedAt": "2026-12-21T07:42:40Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "ridmik-keyboard-hxreborn-v21.1.0-all.apk": {
       "name": "ridmik-keyboard-hxreborn",
@@ -14347,10 +14347,10 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -14358,8 +14358,8 @@
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "showly-hxreborn-v3.73.0-arm64-v8a.apk": {
       "name": "showly-hxreborn",
@@ -14374,10 +14374,10 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -14385,8 +14385,8 @@
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "calorie-counter-kondratjev-v11.11.0.1-arm64-v8a.apk": {
       "name": "calorie-counter-kondratjev",
@@ -15020,10 +15020,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Claim GoGo Match check-in",
@@ -15036,14 +15036,16 @@
         "GmsCore support",
         "Hide navigation buttons",
         "Remove bundle deals",
+        "Remove promotional notifications",
         "Remove promotional popups",
         "Remove sponsored items",
+        "Sanitize sharing links",
         "Skip splash promotions",
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "aliexpress-hxreborn-v8.180.6-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -15058,10 +15060,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Claim GoGo Match check-in",
@@ -15074,14 +15076,16 @@
         "GmsCore support",
         "Hide navigation buttons",
         "Remove bundle deals",
+        "Remove promotional notifications",
         "Remove promotional popups",
         "Remove sponsored items",
+        "Sanitize sharing links",
         "Skip splash promotions",
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "google-photos-akashsriram-unclone-v8.3.0.1032258758-arm-v7a.apk": {
       "name": "google-photos-akashsriram-unclone",
@@ -16811,10 +16815,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.76.0.mpp"
+        "lavinhoque33/patches-1.77.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -16907,6 +16911,7 @@
         "Settings menu filter",
         "Settings sections",
         "Shorts components",
+        "Shorts seekbar position",
         "Skip live Shorts",
         "Skip silence",
         "Snack bar components",
@@ -16918,6 +16923,7 @@
         "Theme",
         "Toolbar components",
         "Transcript tools",
+        "Translate comments",
         "Translate live chat",
         "Ungroup notifications",
         "Unlock queue",
@@ -16938,8 +16944,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260393",
-      "publishedAt": "2026-12-25T23:59:24Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "youtube-lavinhoque33-module-v21.49.128-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -16954,10 +16960,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.76.0.mpp"
+        "lavinhoque33/patches-1.77.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -17049,6 +17055,7 @@
         "Settings menu filter",
         "Settings sections",
         "Shorts components",
+        "Shorts seekbar position",
         "Skip live Shorts",
         "Skip silence",
         "Snack bar components",
@@ -17060,6 +17067,7 @@
         "Theme",
         "Toolbar components",
         "Transcript tools",
+        "Translate comments",
         "Translate live chat",
         "Ungroup notifications",
         "Unlock queue",
@@ -17080,8 +17088,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260393",
-      "publishedAt": "2026-12-25T23:59:24Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -17096,10 +17104,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.76.0.mpp"
+        "lavinhoque33/patches-1.77.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17165,6 +17173,7 @@
         "Spoof video streams",
         "Third-party lyrics",
         "Track crossfade",
+        "Translate comments",
         "Video effects",
         "Video playback",
         "Visual preferences icons for YouTube Music",
@@ -17176,8 +17185,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260393",
-      "publishedAt": "2026-12-25T23:59:24Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -17192,10 +17201,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.76.0.mpp"
+        "lavinhoque33/patches-1.77.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -17262,6 +17271,7 @@
         "Spoof video streams",
         "Third-party lyrics",
         "Track crossfade",
+        "Translate comments",
         "Video effects",
         "Video playback",
         "Visual preferences icons for YouTube Music",
@@ -17273,8 +17283,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260393",
-      "publishedAt": "2026-12-25T23:59:24Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "reddit-morphe-experimental-v2026.50.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
@@ -18353,10 +18363,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -18373,8 +18383,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "proton-mail-hxreborn-v7.12.14-arm-v7a.apk": {
       "name": "proton-mail-hxreborn",
@@ -18389,10 +18399,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -18409,8 +18419,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "sofascore-heval99-v26.11.30-arm-v7a.apk": {
       "name": "sofascore-heval99",
@@ -19783,16 +19793,16 @@
       "subVariant": null,
       "packageName": "tech.coddy.coddyapp",
       "patchSources": [
-        "hxreborn/patches-1.109.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Unlock premium"
       ],
-      "originBuild": "260358",
-      "publishedAt": "2026-12-21T07:42:40Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "web-video-cast-mwbra130-v6.1.0-all.apk": {
       "name": "web-video-cast-mwbra130",
@@ -19928,10 +19938,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.76.0.mpp"
+        "lavinhoque33/patches-1.77.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -19997,6 +20007,7 @@
         "Spoof video streams",
         "Third-party lyrics",
         "Track crossfade",
+        "Translate comments",
         "Video effects",
         "Video playback",
         "Visual preferences icons for YouTube Music",
@@ -20008,8 +20019,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260393",
-      "publishedAt": "2026-12-25T23:59:24Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -20024,10 +20035,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.76.0.mpp"
+        "lavinhoque33/patches-1.77.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -20094,6 +20105,7 @@
         "Spoof video streams",
         "Third-party lyrics",
         "Track crossfade",
+        "Translate comments",
         "Video effects",
         "Video playback",
         "Visual preferences icons for YouTube Music",
@@ -20105,8 +20117,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260393",
-      "publishedAt": "2026-12-25T23:59:24Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "boost-for-reddit-wchill-v1.14.5-all.apk": {
       "name": "boost-for-reddit-wchill",
@@ -24349,10 +24361,10 @@
       "subVariant": null,
       "packageName": "me.proton.android.lumo",
       "patchSources": [
-        "hxreborn/patches-1.111.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Fix input spacing",
@@ -24361,8 +24373,8 @@
         "Store encryption key in TEE",
         "Unlock premium"
       ],
-      "originBuild": "260388",
-      "publishedAt": "2026-12-25T06:25:28Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -24377,10 +24389,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -24401,8 +24413,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -24417,10 +24429,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -24441,8 +24453,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "terabox-hxreborn-v4.31.0-arm64-v8a.apk": {
       "name": "terabox-hxreborn",
@@ -24457,10 +24469,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.114.0.mpp"
+        "hxreborn/patches-1.115.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -24479,8 +24491,8 @@
         "Start page",
         "Unlock Premium Plus"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-27T15:56:58Z"
+      "originBuild": "260411",
+      "publishedAt": "2026-12-28T14:17:26Z"
     },
     "block-blast-imnoammm-v11.2.2-all.apk": {
       "name": "block-blast-imnoammm",
