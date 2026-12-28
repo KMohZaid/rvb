@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T19:13:45Z"
+    "publishedAt": "2026-12-28T23:12:51Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -768,13 +768,14 @@
       "subVariant": null,
       "packageName": "com.google.android.gm",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.11.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.11.0"
       ],
       "appliedPatches": [
         "Block remote images",
+        "Block tracking pixels",
         "Extra compact list",
         "Hide AI",
         "Hide Compose button",
@@ -787,8 +788,8 @@
         "Strip link trackers",
         "Turn off Smart Compose"
       ],
-      "originBuild": "260412",
-      "publishedAt": "2026-12-28T19:10:57Z"
+      "originBuild": "260413",
+      "publishedAt": "2026-12-28T23:11:33Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -4122,10 +4123,10 @@
       "subVariant": null,
       "packageName": "com.waze",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.11.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.11.0"
       ],
       "appliedPatches": [
         "Alert distances",
@@ -4157,8 +4158,8 @@
         "Speed limit sign",
         "Stay awake in the background"
       ],
-      "originBuild": "260412",
-      "publishedAt": "2026-12-28T19:10:57Z"
+      "originBuild": "260413",
+      "publishedAt": "2026-12-28T23:11:33Z"
     },
     "windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
       "name": "windscribe-vpn-rushiranpise",
@@ -7419,10 +7420,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.2.0.mpp"
+        "jasonwu1994/patches-5.3.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -7473,8 +7474,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260413",
+      "publishedAt": "2026-12-28T23:11:33Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -7489,10 +7490,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.2.0.mpp"
+        "jasonwu1994/patches-5.3.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -7542,8 +7543,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260413",
+      "publishedAt": "2026-12-28T23:11:33Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -7558,10 +7559,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.2.0.mpp"
+        "jasonwu1994/patches-5.3.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -7611,8 +7612,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260413",
+      "publishedAt": "2026-12-28T23:11:33Z"
     },
     "google-phone-balu100-module-v248.0.1022333004-arm64-v8a.zip": {
       "name": "google-phone-balu100",
