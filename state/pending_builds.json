@@ -5,10 +5,10 @@
       "arches": [
         "arm-v7a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 52307228385,
-      "ts": "2026-12-28T14:16:12Z",
+      "run": 52362484603,
+      "ts": "2026-12-28T19:09:45Z",
       "cfg": "a22e41ebd2c349db82481542044ad329f1fdf057"
     },
     "Terabox-hxreborn": {
@@ -16,10 +16,10 @@
       "arches": [
         "arm-v7a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 52307228385,
-      "ts": "2026-12-28T14:16:12Z",
+      "run": 52362484603,
+      "ts": "2026-12-28T19:09:45Z",
       "cfg": "2f581881fa157589443eb614521c6f88d83e0b7b"
     }
   },
