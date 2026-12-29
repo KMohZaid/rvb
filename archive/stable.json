@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-29T02:59:44Z"
+    "publishedAt": "2026-12-29T07:08:16Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -8433,32 +8433,6 @@
         "Pin shortcuts on Home",
         "Spicetify extensions",
         "Theme colors"
-      ],
-      "originBuild": "260265",
-      "publishedAt": "2026-12-09T15:26:10Z"
-    },
-    "swamp-attack-byehi98-v4.9.1.0-all.apk": {
-      "name": "swamp-attack-byehi98",
-      "version": "4.9.1.0",
-      "appKey": "swampattack",
-      "appName": "Swamp Attack",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "byehi98",
-      "brandName": "byehi98",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.outfit7.movingeye.swampattack",
-      "patchSources": [
-        "byehi98/patches-1.54.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0"
-      ],
-      "appliedPatches": [
-        "Free Store",
-        "Instant Rewards",
-        "Remove Ads"
       ],
       "originBuild": "260265",
       "publishedAt": "2026-12-09T15:26:10Z"
@@ -24286,10 +24260,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.1.mpp"
+        "lokesh-sparrow/patches-3.12.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24313,8 +24287,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260412",
-      "publishedAt": "2026-12-28T19:10:57Z"
+      "originBuild": "260416",
+      "publishedAt": "2026-12-29T07:07:50Z"
     },
     "linkedin-lokesh-v4.1.1288-arm64-v8a.apk": {
       "name": "linkedin-lokesh",
@@ -24329,10 +24303,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.1.mpp"
+        "lokesh-sparrow/patches-3.12.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24356,8 +24330,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260412",
-      "publishedAt": "2026-12-28T19:10:57Z"
+      "originBuild": "260416",
+      "publishedAt": "2026-12-29T07:07:50Z"
     },
     "proton-lumo-hxreborn-v2.2.1-nogms-all.apk": {
       "name": "proton-lumo-hxreborn",
