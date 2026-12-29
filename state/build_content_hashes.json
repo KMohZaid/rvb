@@ -2439,28 +2439,28 @@
       ]
     },
     "twitter-piko-v12.19.1-release.0-arm64-v8a": {
-      "hash": "3d27a851c7a976498abcce385f4a2ed4",
+      "hash": "0e3cd372957c7484ec4eb4ca78cd61f7",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "twitter-piko-v12.19.1-release.0-arm-v7a": {
-      "hash": "485f9379d7aacc8460b2cfc9de981ff2",
+      "hash": "7311bb82f29c0b1a64a932c1b600070f",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "twitter-piko-material-you-v12.19.1-release.0-arm64-v8a": {
-      "hash": "aa522b30508355d5a6b205786003cd3c",
+      "hash": "bf4d77ecd8c5114ee3babdd6a48cbdc9",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "twitter-piko-material-you-v12.19.1-release.0-arm-v7a": {
-      "hash": "764e5ebba9dff5d68105420c01c9940c",
+      "hash": "5b0dd0eade47df5893ccd3f14895349e",
       "kinds": [
         "apk",
         "module"
@@ -2493,14 +2493,14 @@
       ]
     },
     "instagram-piko-v458.0.0.58.163-arm64-v8a": {
-      "hash": "bd5dfb33e636a5b3a6efa2c6acc163c8",
+      "hash": "cf5b8671941ca12aa0ce3cf901a96940",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "instagram-piko-clone-v458.0.0.58.163-arm64-v8a": {
-      "hash": "af30ed2990181db1a0d4e90a12067779",
+      "hash": "d56480d58863c349793f788665813747",
       "kinds": [
         "apk"
       ]
@@ -2633,6 +2633,18 @@
       "kinds": [
         "apk",
         "module"
+      ]
+    },
+    "twitter-piko-newx-v12.54.3-prod.01-arm64-v8a": {
+      "hash": "eff52f0a03c016caf10ac45723b32d12",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitter-piko-newx-v12.54.3-prod.01-arm-v7a": {
+      "hash": "adb8e923c43440c97c7e1915e7cc3d87",
+      "kinds": [
+        "apk"
       ]
     }
   }
