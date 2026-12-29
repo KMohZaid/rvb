@@ -8,7 +8,8 @@
       "attempts": 1,
       "parked": false,
       "run": 52526676463,
-      "ts": "2026-12-29T13:37:52Z"
+      "ts": "2026-12-29T13:37:52Z",
+      "cfg": "a22e41ebd2c349db82481542044ad329f1fdf057"
     },
     "Terabox-hxreborn": {
       "reason": "retry",
@@ -18,7 +19,8 @@
       "attempts": 1,
       "parked": false,
       "run": 52526676463,
-      "ts": "2026-12-29T13:37:52Z"
+      "ts": "2026-12-29T13:37:52Z",
+      "cfg": "2f581881fa157589443eb614521c6f88d83e0b7b"
     }
   },
   "beta": {}
