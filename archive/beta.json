@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-28T14:00:21Z"
+    "publishedAt": "2026-12-29T00:58:17Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -2848,10 +2848,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -2931,8 +2931,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "twitter-piko-material-you-v12.19.1-release.0-arm64-v8a.apk": {
       "name": "twitter-piko-material-you",
@@ -2947,10 +2947,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -3030,8 +3030,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "twitter-piko-material-you-module-v12.19.1-release.0-arm-v7a.zip": {
       "name": "twitter-piko-material-you",
@@ -3046,10 +3046,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -3129,8 +3129,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
       "name": "twitter-piko-material-you",
@@ -3145,10 +3145,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -3228,8 +3228,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "twitter-piko-newx-v12.50.0-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
@@ -3392,10 +3392,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -3473,8 +3473,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "twitter-piko-module-v12.19.1-release.0-arm64-v8a.zip": {
       "name": "twitter-piko",
@@ -3489,10 +3489,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -3570,8 +3570,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "twitter-piko-module-v12.19.1-release.0-arm-v7a.zip": {
       "name": "twitter-piko",
@@ -3586,10 +3586,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -3667,8 +3667,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "twitter-piko-v12.19.1-release.0-arm-v7a.apk": {
       "name": "twitter-piko",
@@ -3683,10 +3683,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -3764,8 +3764,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "youtube-music-morphe-experimental-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -3973,10 +3973,10 @@
       "subVariant": "Clone",
       "packageName": "com.instagram.android.piko",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.5.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add settings",
@@ -4053,8 +4053,8 @@
         "Disable Play Store updates",
         "Clone"
       ],
-      "originBuild": "260373",
-      "publishedAt": "2026-12-23T19:45:50Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "instagram-piko-v458.0.0.58.163-arm64-v8a.apk": {
       "name": "instagram-piko",
@@ -4069,10 +4069,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.5.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add settings",
@@ -4148,8 +4148,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260373",
-      "publishedAt": "2026-12-23T19:45:50Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "instagram-piko-module-v458.0.0.58.163-arm64-v8a.zip": {
       "name": "instagram-piko",
@@ -4164,10 +4164,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "crimera/patches-3.13.0-dev.5.mpp"
+        "crimera/patches-3.14.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5"
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
       ],
       "appliedPatches": [
         "Add settings",
@@ -4243,8 +4243,8 @@
         "View story mentions",
         "Disable Play Store updates"
       ],
-      "originBuild": "260373",
-      "publishedAt": "2026-12-23T19:45:50Z"
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     },
     "boost-for-reddit-wchill-v1.14.5-all.apk": {
       "name": "boost-for-reddit-wchill",
@@ -7768,6 +7768,154 @@
       ],
       "originBuild": "260410",
       "publishedAt": "2026-12-28T13:56:08Z"
+    },
+    "twitter-piko-newx-v12.54.3-prod.01-arm-v7a.apk": {
+      "name": "twitter-piko-newx",
+      "version": "12.54.3-prod.01",
+      "appKey": "twitter",
+      "appName": "Twitter",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "piko",
+      "brandName": "Piko",
+      "variant": "NewX",
+      "subVariant": null,
+      "packageName": "com.twitter.android",
+      "patchSources": [
+        "crimera/patches-3.14.0-dev.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
+      ],
+      "appliedPatches": [
+        "NewX: Client-side bookmark folders",
+        "NewX: Crash logs",
+        "NewX: Custom font",
+        "NewX: Custom sharing domain",
+        "NewX: Customize drawer items",
+        "NewX: Customize inline actions",
+        "NewX: Customize media menu items",
+        "NewX: Customize navigation bar",
+        "NewX: Customize post menu items",
+        "NewX: Customize profile tabs",
+        "NewX: Customize timeline tabs",
+        "NewX: Disable automatic timeline refresh",
+        "NewX: Disable blur effects",
+        "NewX: Disable video player scrolling",
+        "NewX: Enable quality-of-life feature flags",
+        "NewX: Feature switch overrides",
+        "NewX: Filter For You by topic",
+        "NewX: Filter posts by keyword",
+        "NewX: Gallery profile Photos tab",
+        "NewX: Hide AI-generated posts",
+        "NewX: Hide Discover more",
+        "NewX: Hide Spaces bar",
+        "NewX: Hide Videos for you",
+        "NewX: Hide compose button",
+        "NewX: Hide new posts pill",
+        "NewX: Hide post author actions",
+        "NewX: Hide post reply bar",
+        "NewX: Hide posts by verified account type",
+        "NewX: Hide premium upsell",
+        "NewX: Hide profile Grok button",
+        "NewX: Hide timeline tabs bar",
+        "NewX: Hide who to follow",
+        "NewX: Inline download button",
+        "NewX: Native text selection menu",
+        "NewX: Open canonical URLs",
+        "NewX: Permanent share links",
+        "NewX: Redirect downloads to chosen folder",
+        "NewX: Remove ads",
+        "NewX: Remove share tracking parameters",
+        "NewX: Restore pinned home tab",
+        "NewX: Restore timeline position",
+        "NewX: Set default media tab",
+        "NewX: Set default profile post sorting",
+        "NewX: Set default reply sorting",
+        "NewX: Show poll results",
+        "NewX: Show sensitive media",
+        "NewX: Theme",
+        "NewX: Translator",
+        "NewX: Unlock color customization",
+        "NewX: Unlock downloads",
+        "Disable Play Store updates"
+      ],
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
+    },
+    "twitter-piko-newx-v12.54.3-prod.01-arm64-v8a.apk": {
+      "name": "twitter-piko-newx",
+      "version": "12.54.3-prod.01",
+      "appKey": "twitter",
+      "appName": "Twitter",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "piko",
+      "brandName": "Piko",
+      "variant": "NewX",
+      "subVariant": null,
+      "packageName": "com.twitter.android",
+      "patchSources": [
+        "crimera/patches-3.14.0-dev.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
+      ],
+      "appliedPatches": [
+        "NewX: Client-side bookmark folders",
+        "NewX: Crash logs",
+        "NewX: Custom font",
+        "NewX: Custom sharing domain",
+        "NewX: Customize drawer items",
+        "NewX: Customize inline actions",
+        "NewX: Customize media menu items",
+        "NewX: Customize navigation bar",
+        "NewX: Customize post menu items",
+        "NewX: Customize profile tabs",
+        "NewX: Customize timeline tabs",
+        "NewX: Disable automatic timeline refresh",
+        "NewX: Disable blur effects",
+        "NewX: Disable video player scrolling",
+        "NewX: Enable quality-of-life feature flags",
+        "NewX: Feature switch overrides",
+        "NewX: Filter For You by topic",
+        "NewX: Filter posts by keyword",
+        "NewX: Gallery profile Photos tab",
+        "NewX: Hide AI-generated posts",
+        "NewX: Hide Discover more",
+        "NewX: Hide Spaces bar",
+        "NewX: Hide Videos for you",
+        "NewX: Hide compose button",
+        "NewX: Hide new posts pill",
+        "NewX: Hide post author actions",
+        "NewX: Hide post reply bar",
+        "NewX: Hide posts by verified account type",
+        "NewX: Hide premium upsell",
+        "NewX: Hide profile Grok button",
+        "NewX: Hide timeline tabs bar",
+        "NewX: Hide who to follow",
+        "NewX: Inline download button",
+        "NewX: Native text selection menu",
+        "NewX: Open canonical URLs",
+        "NewX: Permanent share links",
+        "NewX: Redirect downloads to chosen folder",
+        "NewX: Remove ads",
+        "NewX: Remove share tracking parameters",
+        "NewX: Restore pinned home tab",
+        "NewX: Restore timeline position",
+        "NewX: Set default media tab",
+        "NewX: Set default profile post sorting",
+        "NewX: Set default reply sorting",
+        "NewX: Show poll results",
+        "NewX: Show sensitive media",
+        "NewX: Theme",
+        "NewX: Translator",
+        "NewX: Unlock color customization",
+        "NewX: Unlock downloads",
+        "Disable Play Store updates"
+      ],
+      "originBuild": "260414",
+      "publishedAt": "2026-12-29T00:56:42Z"
     }
   }
 }
