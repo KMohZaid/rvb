@@ -2556,14 +2556,14 @@
       ]
     },
     "truecaller-heval99-v26.49.9-arm64-v8a": {
-      "hash": "798b6224baa93df4f4ba91d9fbf13693",
+      "hash": "4366be9b8195bde2fc9460d223f74a8e",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "truecaller-heval99-v26.49.9-arm-v7a": {
-      "hash": "4b786c776f42f5d22ce5141f6f57cebd",
+      "hash": "475dcbaa9e22363f01ae89239e0f482d",
       "kinds": [
         "apk",
         "module"
