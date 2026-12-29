@@ -1293,18 +1293,6 @@
         "apk"
       ]
     },
-    "sofascore-heval99-v26.11.30-arm64-v8a": {
-      "hash": "d4cbee28788135b56986b4a158e90f8b",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "sofascore-heval99-v26.11.30-arm-v7a": {
-      "hash": "6b42df8b2580c30de68ea341dbe484b9",
-      "kinds": [
-        "apk"
-      ]
-    },
     "myfitnesspal-heval99-v26.49.0-arm64-v8a": {
       "hash": "5c7ae61f8e8791fc95048ead653bdc93",
       "kinds": [
