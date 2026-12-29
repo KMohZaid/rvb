@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-29T13:22:18Z"
+    "publishedAt": "2026-12-29T20:39:44Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -4383,10 +4383,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.12.mpp"
+        "heval99/patches-4.1.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.12"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.1.0-dev.1"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -4442,8 +4442,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260408",
-      "publishedAt": "2026-12-28T06:29:55Z"
+      "originBuild": "260420",
+      "publishedAt": "2026-12-29T20:37:55Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -4458,10 +4458,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.12.mpp"
+        "heval99/patches-4.1.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.12"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.1.0-dev.1"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -4517,8 +4517,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260408",
-      "publishedAt": "2026-12-28T06:29:55Z"
+      "originBuild": "260420",
+      "publishedAt": "2026-12-29T20:37:55Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -4533,10 +4533,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.12.mpp"
+        "heval99/patches-4.1.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.12"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.1.0-dev.1"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -4591,8 +4591,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260408",
-      "publishedAt": "2026-12-28T06:29:55Z"
+      "originBuild": "260420",
+      "publishedAt": "2026-12-29T20:37:55Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -4607,10 +4607,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.12.mpp"
+        "heval99/patches-4.1.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.12"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.1.0-dev.1"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -4665,8 +4665,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260408",
-      "publishedAt": "2026-12-28T06:29:55Z"
+      "originBuild": "260420",
+      "publishedAt": "2026-12-29T20:37:55Z"
     },
     "twitter-piko-newx-v12.53.0-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
