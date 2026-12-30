@@ -1,6 +1,6 @@
 {
-  "version": "v12.19.1-release.0 (patches dev.1.mpp)",
-  "versionCode": 260414,
-  "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/twitter-piko-module-v12.19.1-release.0-arm64-v8a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260414.md"
+  "version": "v12.54.3-prod.01 (patches dev.2.mpp)",
+  "versionCode": 260425,
+  "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/beta/twitter-piko-module-v12.54.3-prod.01-arm64-v8a.zip",
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260425.md"
 }
