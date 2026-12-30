@@ -1837,7 +1837,7 @@
       ]
     },
     "netflix-ajstrick81-android-tv-v13.2.2-arm-v7a": {
-      "hash": "9c10ca00162e567ca1bc0740904f9b8e",
+      "hash": "e5a9b7c361f76c8222303a295d56b05d",
       "kinds": [
         "apk"
       ]
@@ -2190,13 +2190,13 @@
       ]
     },
     "linkedin-lokesh-v4.1.1288-arm-v7a": {
-      "hash": "19df196127965ff63a5c44130a5c0d14",
+      "hash": "49d73dc60392149ea8442bcc7a3644f6",
       "kinds": [
         "apk"
       ]
     },
     "linkedin-lokesh-v4.1.1288-arm64-v8a": {
-      "hash": "8d7c8ddc0bd5b665942006904f43f545",
+      "hash": "adab4fa04a58686253f179faf6879564",
       "kinds": [
         "apk"
       ]
@@ -2397,6 +2397,18 @@
     },
     "facebook-hushfacebook-material-you-v591.1.0.61.56-arm-v7a": {
       "hash": "5216c71952d170decc33b5bdaad85c46",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-hyzor-v3.34.3-arm64-v8a": {
+      "hash": "e74577ed789debe6e2d5e1f5aaace480",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-hyzor-v3.34.3-arm-v7a": {
+      "hash": "39cba41ae60633d7c04bb041606c5f01",
       "kinds": [
         "apk"
       ]
