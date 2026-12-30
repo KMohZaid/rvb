@@ -497,7 +497,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/mimo/com.getmimo"
   },
   "Coddy-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "tech.coddy.coddyapp",
     "app-name": "Coddy",
     "brand": "hxreborn",
@@ -1206,7 +1206,7 @@
   "Terabox-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.dubox.drive",
     "app-name": "TeraBox",
     "patch-folder": "terabox",
@@ -2418,7 +2418,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/microsoft-swiftkey-ai-keyboard/com.touchtype.swiftkey"
   },
   "SyncForReddit-RashKash103": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.laurencedawson.reddit_sync",
     "app-name": "Sync For Reddit",
     "brand": "RashKash103",
