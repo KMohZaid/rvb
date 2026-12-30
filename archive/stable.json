@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-30T06:34:21Z"
+    "publishedAt": "2026-12-30T16:08:13Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -20906,10 +20906,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.73.2.mpp"
+        "ajstrick81/patches-1.74.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.74.1"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -20917,8 +20917,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260409",
-      "publishedAt": "2026-12-28T06:46:23Z"
+      "originBuild": "260424",
+      "publishedAt": "2026-12-30T16:06:42Z"
     },
     "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
       "name": "brave-browser-heval99",
@@ -24069,10 +24069,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.2.mpp"
+        "lokesh-sparrow/patches-3.13.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24096,8 +24096,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260416",
-      "publishedAt": "2026-12-29T07:07:50Z"
+      "originBuild": "260424",
+      "publishedAt": "2026-12-30T16:06:42Z"
     },
     "linkedin-lokesh-v4.1.1288-arm64-v8a.apk": {
       "name": "linkedin-lokesh",
@@ -24112,10 +24112,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.2.mpp"
+        "lokesh-sparrow/patches-3.13.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24139,8 +24139,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260416",
-      "publishedAt": "2026-12-29T07:07:50Z"
+      "originBuild": "260424",
+      "publishedAt": "2026-12-30T16:06:42Z"
     },
     "proton-lumo-hxreborn-v2.2.1-nogms-all.apk": {
       "name": "proton-lumo-hxreborn",
@@ -26689,6 +26689,58 @@
       ],
       "originBuild": "260422",
       "publishedAt": "2026-12-30T06:33:14Z"
+    },
+    "trakt-tv-hyzor-v3.34.3-arm-v7a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.28.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.4"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260424",
+      "publishedAt": "2026-12-30T16:06:42Z"
+    },
+    "trakt-tv-hyzor-v3.34.3-arm64-v8a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.28.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.4"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260424",
+      "publishedAt": "2026-12-30T16:06:42Z"
     }
   }
 }
