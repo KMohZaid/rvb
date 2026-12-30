@@ -1,4 +1,25 @@
 {
-  "stable": {},
+  "stable": {
+    "Coddy-hxreborn": {
+      "reason": "retry",
+      "arches": [
+        "arm-v7a"
+      ],
+      "attempts": 1,
+      "parked": false,
+      "run": 52828228733,
+      "ts": "2026-12-30T20:30:32Z"
+    },
+    "Terabox-hxreborn": {
+      "reason": "retry",
+      "arches": [
+        "arm-v7a"
+      ],
+      "attempts": 1,
+      "parked": false,
+      "run": 52828228733,
+      "ts": "2026-12-30T20:30:32Z"
+    }
+  },
   "beta": {}
 }
