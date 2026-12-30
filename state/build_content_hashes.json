@@ -633,18 +633,6 @@
         "apk"
       ]
     },
-    "aliexpress-hxreborn-v8.180.1-arm64-v8a": {
-      "hash": "af6ed3f494863ba3632029dc56847521",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "aliexpress-hxreborn-v8.180.1-arm-v7a": {
-      "hash": "c9b3206222e5227d221421595e741ea3",
-      "kinds": [
-        "apk"
-      ]
-    },
     "duolingo-hyzor-v6.107.4-arm64-v8a": {
       "hash": "033a1e179ba3627a37e246a7554334fc",
       "kinds": [
@@ -761,18 +749,6 @@
     },
     "proton-lumo-hxreborn-v2.2.0-nogms-all": {
       "hash": "556bb7cfcd8ecd8083efbdedb2e652ad",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "proton-mail-hxreborn-v7.12.13-arm64-v8a": {
-      "hash": "d45625e53abcae9194124c3424b17e7e",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "proton-mail-hxreborn-v7.12.13-arm-v7a": {
-      "hash": "057e647def0ab960929d24ae2dc0166a",
       "kinds": [
         "apk"
       ]
@@ -2615,13 +2591,6 @@
     },
     "youtube-music-morphe-experimental-v9.50.51-arm-v7a": {
       "hash": "35ac6a98b8455adfe7869054b06e9f78",
-      "kinds": [
-        "apk",
-        "module"
-      ]
-    },
-    "youtube-morphe-experimental-v21.50.522-all": {
-      "hash": "2768595f7d79cfc1fae87b63a7a68d15",
       "kinds": [
         "apk",
         "module"
