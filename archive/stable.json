@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-31T20:24:55Z"
+    "publishedAt": "2026-12-31T22:17:24Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -4472,10 +4472,10 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -4494,8 +4494,8 @@
         "Reels 2x speed",
         "Messenger install compatibility"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "facebook-froggo-v573.0.0.37.74-arm64-v8a.apk": {
       "name": "facebook-froggo",
@@ -5007,10 +5007,10 @@
       "subVariant": null,
       "packageName": "com.facebook.orca",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
         "Disable typing indicator",
@@ -5021,8 +5021,8 @@
         "Open links externally",
         "Remove Meta AI"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
       "name": "messenger-devanced",
@@ -5037,10 +5037,10 @@
       "subVariant": null,
       "packageName": "com.facebook.orca",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
         "Disable typing indicator",
@@ -5051,8 +5051,8 @@
         "Open links externally",
         "Remove Meta AI"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk": {
       "name": "microsoft-lens-devanced",
@@ -5198,18 +5198,18 @@
       "subVariant": null,
       "packageName": "com.microblink.photomath",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
         "Hide update popup",
         "Spoof device ID",
         "Unlock plus"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "photomath-devanced-v8.48.0-arm64-v8a.apk": {
       "name": "photomath-devanced",
@@ -5224,18 +5224,18 @@
       "subVariant": null,
       "packageName": "com.microblink.photomath",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
         "Hide update popup",
         "Spoof device ID",
         "Unlock plus"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "picsart-waggbr-v30.9.5-all.apk": {
       "name": "picsart-waggbr",
@@ -5448,10 +5448,10 @@
       "subVariant": null,
       "packageName": "com.strava",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
         "Add 'Give Kudos' button to 'Group Activity'",
@@ -5465,8 +5465,8 @@
         "Overwrite media upload parameters",
         "Unlock subscription features"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "strava-devanced-v477.14-arm64-v8a.apk": {
       "name": "strava-devanced",
@@ -5481,10 +5481,10 @@
       "subVariant": null,
       "packageName": "com.strava",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
         "Add 'Give Kudos' button to 'Group Activity'",
@@ -5498,8 +5498,8 @@
         "Overwrite media upload parameters",
         "Unlock subscription features"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "telegram-aunali321-foss-v13.4.4-arm64-v8a.apk": {
       "name": "telegram-aunali321-foss",
@@ -22583,18 +22583,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
-        "Fix selected account persistence",
         "MicroG support",
         "Spoof features"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "google-photos-devanced-module-v8.2.1.1030128190-arm64-v8a.zip": {
       "name": "google-photos-devanced",
@@ -22609,17 +22608,16 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
-        "Fix selected account persistence",
         "Spoof features"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "google-photos-devanced-module-v8.2.1.1030128190-arm-v7a.zip": {
       "name": "google-photos-devanced",
@@ -22634,17 +22632,16 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
-        "Fix selected account persistence",
         "Spoof features"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "google-photos-devanced-v8.2.1.1030128190-arm-v7a.apk": {
       "name": "google-photos-devanced",
@@ -22659,18 +22656,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-2.0.0.mpp"
+        "RookieEnough/patches-2.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
       ],
       "appliedPatches": [
-        "Fix selected account persistence",
         "MicroG support",
         "Spoof features"
       ],
-      "originBuild": "260396",
-      "publishedAt": "2026-12-26T11:46:52Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-31T22:16:20Z"
     },
     "offline-games-ggyasin-v3.17.1-arm64-v8a.apk": {
       "name": "offline-games-ggyasin",
