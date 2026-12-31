@@ -275,7 +275,11 @@
   },
   "jkennethcarino/adobo": {
     "beta": {},
-    "stable": {}
+    "stable": {
+      "com.imdb.mobile": "60b5f3ffd1ea29aef5195289cb8ee591",
+      "com.reddit.frontpage": "f919c50887d15d8ad2f3b36d2f5d1330",
+      "shared": "09952e199b69af8c7e54e7a23d76d02e"
+    }
   },
   "jordanwoodson/lurk-morphe-patches": {
     "beta": {},
