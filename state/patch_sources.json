@@ -257,8 +257,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.74.1",
-    "stable_date": "2026-12-30T13:35:05Z"
+    "stable": "v1.75.0",
+    "stable_date": "2026-12-31T16:27:24Z"
   },
   "andrewliang25/morphe-patches": {
     "beta": "v5.1.0-dev.2",
