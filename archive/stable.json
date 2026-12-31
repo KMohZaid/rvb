@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-30T20:34:05Z"
+    "publishedAt": "2026-12-31T06:27:00Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -6188,78 +6188,6 @@
       ],
       "originBuild": "260418",
       "publishedAt": "2026-12-29T13:39:00Z"
-    },
-    "aliexpress-hxreborn-v8.180.1-arm-v7a.apk": {
-      "name": "aliexpress-hxreborn",
-      "version": "8.180.1",
-      "appKey": "aliexpress",
-      "appName": "AliExpress",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.alibaba.aliexpresshd",
-      "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
-      ],
-      "appliedPatches": [
-        "Collect daily coins",
-        "Disable analytics",
-        "Disable update prompts",
-        "Enable image saving",
-        "Fix dark mode",
-        "GmsCore support",
-        "Hide navigation buttons",
-        "Remove bundle deals",
-        "Remove promotional popups",
-        "Remove sponsored items",
-        "Skip splash promotions",
-        "Spoof signature",
-        "Use daily spin"
-      ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
-    },
-    "aliexpress-hxreborn-v8.180.1-arm64-v8a.apk": {
-      "name": "aliexpress-hxreborn",
-      "version": "8.180.1",
-      "appKey": "aliexpress",
-      "appName": "AliExpress",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.alibaba.aliexpresshd",
-      "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
-      ],
-      "appliedPatches": [
-        "Collect daily coins",
-        "Disable analytics",
-        "Disable update prompts",
-        "Enable image saving",
-        "Fix dark mode",
-        "GmsCore support",
-        "Hide navigation buttons",
-        "Remove bundle deals",
-        "Remove promotional popups",
-        "Remove sponsored items",
-        "Skip splash promotions",
-        "Spoof signature",
-        "Use daily spin"
-      ],
-      "originBuild": "260273",
-      "publishedAt": "2026-12-10T20:38:28Z"
     },
     "athan-hxreborn-v11.0.8-all.apk": {
       "name": "athan-hxreborn",
@@ -13897,10 +13825,10 @@
       "subVariant": null,
       "packageName": "com.pinterest",
       "patchSources": [
-        "browzomje/patches-1.23.0.mpp"
+        "browzomje/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.23.0"
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Choose startup tab",
@@ -13942,8 +13870,8 @@
         "Show pin image information",
         "Use the system share sheet"
       ],
-      "originBuild": "260267",
-      "publishedAt": "2026-12-09T18:52:47Z"
+      "originBuild": "260429",
+      "publishedAt": "2026-12-31T06:26:21Z"
     },
     "pinterest-browzomje-v14.47.0-arm64-v8a.apk": {
       "name": "pinterest-browzomje",
@@ -13958,10 +13886,10 @@
       "subVariant": null,
       "packageName": "com.pinterest",
       "patchSources": [
-        "browzomje/patches-1.23.0.mpp"
+        "browzomje/patches-1.24.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.23.0"
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.24.0"
       ],
       "appliedPatches": [
         "Choose startup tab",
@@ -14003,78 +13931,8 @@
         "Show pin image information",
         "Use the system share sheet"
       ],
-      "originBuild": "260267",
-      "publishedAt": "2026-12-09T18:52:47Z"
-    },
-    "proton-mail-hxreborn-v7.12.13-arm64-v8a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.12.13",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Per-account notifications",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
-    },
-    "proton-mail-hxreborn-v7.12.13-arm-v7a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.12.13",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Per-account notifications",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260297",
-      "publishedAt": "2026-12-13T19:56:45Z"
+      "originBuild": "260429",
+      "publishedAt": "2026-12-31T06:26:21Z"
     },
     "mimo-hoodles-v9.30-arm-v7a.apk": {
       "name": "mimo-hoodles",
