@@ -90,7 +90,7 @@
   "browzomje/browzomje-patches": {
     "beta": {},
     "stable": {
-      "com.pinterest": "6cbf2f5942bdd6c7ccff4cae61b8dff6",
+      "com.pinterest": "ffb263016e8448f88411d7a044444218",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     }
   },
@@ -265,8 +265,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "beta": {
-      "com.google.android.inputmethod.latin": "ba6beb668bcca8883117cb600b06ea5d",
-      "shared": "ce9875cd74c9c524b8f70f86f5dddb16"
+      "com.google.android.inputmethod.latin": "3c119a6087bf8436b6f9e9724ce56546",
+      "shared": "b1af812ac126443b8dc6423956349d43"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "a3e35919a8b47fd031a9507da8118a2c",
