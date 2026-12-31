@@ -2424,6 +2424,24 @@
       "kinds": [
         "apk"
       ]
+    },
+    "reddit-adobo-v2026.52.0-arm64-v8a": {
+      "hash": "01e18aeb5da6904311025127674add4e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-adobo-v2026.52.0-arm-v7a": {
+      "hash": "491333647e7fa8662b538c140d7c95b5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "imdb-adobo-v9.3.8.109380300-all": {
+      "hash": "8ed6f7d39430d1eb59e61c6fd25682ff",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
