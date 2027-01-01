@@ -2196,7 +2196,7 @@
       ]
     },
     "block-blast-imnoammm-v11.2.5-all": {
-      "hash": "e7c333dac5f1141d614e306f21cf24d6",
+      "hash": "0dc084b06b514d6d01b56c1bb1e2ffc3",
       "kinds": [
         "apk"
       ]
@@ -2451,6 +2451,18 @@
     },
     "chess-com-hyzor-v4.10.42-googleplay-arm-v7a": {
       "hash": "6450e7ef3005ab1bc2a7da8dcc60fa24",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-lokesh-v4.1.1289-arm-v7a": {
+      "hash": "f1ed9d0b3f916b9a25e2e6a4fb0fb4b7",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-lokesh-v4.1.1289-arm64-v8a": {
+      "hash": "2ba763815820cec96106c7e12fcce74d",
       "kinds": [
         "apk"
       ]
