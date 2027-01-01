@@ -245,7 +245,7 @@
     "beta": {},
     "stable": {
       "com.block.juggle": "9b97846af544b6c01ba74c4ad7043d70",
-      "shared": "e363e4e5b7786fa834c523b366a07d54"
+      "shared": "42f67c7191d2aaa367d8d582aa008b3c"
     }
   },
   "imxeren/mix-patches": {
@@ -323,8 +323,8 @@
   "lokesh-sparrow/loki-patches": {
     "beta": {},
     "stable": {
-      "com.linkedin.android": "106dc3f91dbee4b072b8d674a2503f07",
-      "shared": "477ac767f46bc0e8f43dd17759d687f8"
+      "com.linkedin.android": "1792bd49eb213704928f1db955287236",
+      "shared": "aeb10dbeb4387bd690f19aeb1aed4fa4"
     }
   },
   "mich111discord/mightymichs-patches": {
