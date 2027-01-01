@@ -2454,6 +2454,18 @@
       "kinds": [
         "apk"
       ]
+    },
+    "chess-com-hyzor-v4.10.42-googleplay-arm64-v8a": {
+      "hash": "eccf073122ab58e77a19044788ae291e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-hyzor-v4.10.42-googleplay-arm-v7a": {
+      "hash": "6450e7ef3005ab1bc2a7da8dcc60fa24",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
