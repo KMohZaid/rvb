@@ -1204,14 +1204,14 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a": {
-      "hash": "a44fc2ee083f4bfb638449e3ffb37020",
+      "hash": "f4b13991e1aacc67c7d0ee327f8e167b",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-lavinhoque33-v21.49.128-all": {
-      "hash": "2390d5ee492442dab1ab28f01c95a734",
+      "hash": "0bd5f9aca418205097b44c0005cee93c",
       "kinds": [
         "apk",
         "module"
@@ -1610,7 +1610,7 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.50.51-arm-v7a": {
-      "hash": "9d96e077a669e3edec82c567bcecab6d",
+      "hash": "193be8278b7e2606bb39102973671281",
       "kinds": [
         "apk",
         "module"
