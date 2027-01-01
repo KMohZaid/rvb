@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2027-01-01T16:54:54Z"
+    "publishedAt": "2027-01-01T20:40:37Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm64-v8a.apk": {
@@ -24100,10 +24100,10 @@
       "subVariant": null,
       "packageName": "com.block.juggle",
       "patchSources": [
-        "ImNoammm/noams-morphe-patches-1.8.1.mpp"
+        "ImNoammm/noams-morphe-patches-1.10.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.8.1"
+        "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.10.0"
       ],
       "appliedPatches": [
         "Animation theme",
@@ -24122,8 +24122,8 @@
         "Tidy settings menu",
         "iOS generation algorithm"
       ],
-      "originBuild": "260394",
-      "publishedAt": "2026-12-26T06:10:44Z"
+      "originBuild": "270007",
+      "publishedAt": "2027-01-01T20:39:09Z"
     },
     "instagram-hushgram-clone-v460.0.0.45.74-arm-v7a.apk": {
       "name": "instagram-hushgram-clone",
@@ -26931,6 +26931,92 @@
       ],
       "originBuild": "270004",
       "publishedAt": "2027-01-01T13:33:29Z"
+    },
+    "linkedin-lokesh-v4.1.1289-arm-v7a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1289",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.14.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "270007",
+      "publishedAt": "2027-01-01T20:39:09Z"
+    },
+    "linkedin-lokesh-v4.1.1289-arm64-v8a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1289",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.14.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "270007",
+      "publishedAt": "2027-01-01T20:39:09Z"
     }
   }
 }
