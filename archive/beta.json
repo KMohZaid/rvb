@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2027-01-01T13:27:24Z"
+    "publishedAt": "2027-01-01T16:46:38Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -568,10 +568,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -590,6 +590,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -612,7 +614,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -630,6 +631,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -681,8 +683,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "reddit-morphe-module-v2026.40.0-arm64-v8a.zip": {
       "name": "reddit-morphe",
@@ -697,10 +699,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -719,6 +721,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -741,7 +745,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -759,6 +762,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -810,8 +814,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "reddit-morphe-v2026.40.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -826,10 +830,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -848,6 +852,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -870,7 +876,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -888,6 +893,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -939,8 +945,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "reddit-morphe-v2026.40.0-arm64-v8a.apk": {
       "name": "reddit-morphe",
@@ -955,10 +961,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -977,6 +983,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -999,7 +1007,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -1017,6 +1024,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -1068,8 +1076,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "tiktok-icysymmetra-v47.4.3-arm64-v8a.apk": {
       "name": "tiktok-icysymmetra",
@@ -2847,790 +2855,6 @@
       "originBuild": "260283",
       "publishedAt": "2026-12-12T06:24:22Z"
     },
-    "twitter-piko-material-you-v12.19.1-release.0-arm-v7a.apk": {
-      "name": "twitter-piko-material-you",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "Material You",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Bring back twitter",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Dynamic color",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
-    "twitter-piko-material-you-v12.19.1-release.0-arm64-v8a.apk": {
-      "name": "twitter-piko-material-you",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "Material You",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Bring back twitter",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Dynamic color",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
-    "twitter-piko-material-you-module-v12.19.1-release.0-arm-v7a.zip": {
-      "name": "twitter-piko-material-you",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "Material You",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Bring back twitter",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Dynamic color",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
-    "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
-      "name": "twitter-piko-material-you",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "Material You",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Bring back twitter",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Dynamic color",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
-    "twitter-piko-v12.19.1-release.0-arm64-v8a.apk": {
-      "name": "twitter-piko",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
-    "twitter-piko-module-v12.19.1-release.0-arm64-v8a.zip": {
-      "name": "twitter-piko",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
-    "twitter-piko-module-v12.19.1-release.0-arm-v7a.zip": {
-      "name": "twitter-piko",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
-    "twitter-piko-v12.19.1-release.0-arm-v7a.apk": {
-      "name": "twitter-piko",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.14.0-dev.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Fix 20 photos support",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Spoof client version",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260414",
-      "publishedAt": "2026-12-29T00:56:42Z"
-    },
     "youtube-music-morphe-experimental-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe-experimental",
       "version": "9.50.51",
@@ -4668,154 +3892,6 @@
       "originBuild": "260420",
       "publishedAt": "2026-12-29T20:37:55Z"
     },
-    "twitter-piko-newx-v12.53.0-prod.01-arm-v7a.apk": {
-      "name": "twitter-piko-newx",
-      "version": "12.53.0-prod.01",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "NewX",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
-      ],
-      "appliedPatches": [
-        "NewX: Client-side bookmark folders",
-        "NewX: Crash logs",
-        "NewX: Custom font",
-        "NewX: Custom sharing domain",
-        "NewX: Customize drawer items",
-        "NewX: Customize inline actions",
-        "NewX: Customize media menu items",
-        "NewX: Customize navigation bar",
-        "NewX: Customize post menu items",
-        "NewX: Customize profile tabs",
-        "NewX: Customize timeline tabs",
-        "NewX: Disable automatic timeline refresh",
-        "NewX: Disable blur effects",
-        "NewX: Disable video player scrolling",
-        "NewX: Enable quality-of-life feature flags",
-        "NewX: Feature switch overrides",
-        "NewX: Filter For You by topic",
-        "NewX: Filter posts by keyword",
-        "NewX: Gallery profile Photos tab",
-        "NewX: Hide AI-generated posts",
-        "NewX: Hide Discover more",
-        "NewX: Hide Spaces bar",
-        "NewX: Hide Videos for you",
-        "NewX: Hide compose button",
-        "NewX: Hide new posts pill",
-        "NewX: Hide post author actions",
-        "NewX: Hide post reply bar",
-        "NewX: Hide posts by verified account type",
-        "NewX: Hide premium upsell",
-        "NewX: Hide profile Grok button",
-        "NewX: Hide timeline tabs bar",
-        "NewX: Hide who to follow",
-        "NewX: Inline download button",
-        "NewX: Native text selection menu",
-        "NewX: Open canonical URLs",
-        "NewX: Permanent share links",
-        "NewX: Redirect downloads to chosen folder",
-        "NewX: Remove ads",
-        "NewX: Remove share tracking parameters",
-        "NewX: Restore pinned home tab",
-        "NewX: Restore timeline position",
-        "NewX: Set default media tab",
-        "NewX: Set default profile post sorting",
-        "NewX: Set default reply sorting",
-        "NewX: Show poll results",
-        "NewX: Show sensitive media",
-        "NewX: Theme",
-        "NewX: Translator",
-        "NewX: Unlock color customization",
-        "NewX: Unlock downloads",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
-    },
-    "twitter-piko-newx-v12.53.0-prod.01-arm64-v8a.apk": {
-      "name": "twitter-piko-newx",
-      "version": "12.53.0-prod.01",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "NewX",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.13.0-dev.4.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4"
-      ],
-      "appliedPatches": [
-        "NewX: Client-side bookmark folders",
-        "NewX: Crash logs",
-        "NewX: Custom font",
-        "NewX: Custom sharing domain",
-        "NewX: Customize drawer items",
-        "NewX: Customize inline actions",
-        "NewX: Customize media menu items",
-        "NewX: Customize navigation bar",
-        "NewX: Customize post menu items",
-        "NewX: Customize profile tabs",
-        "NewX: Customize timeline tabs",
-        "NewX: Disable automatic timeline refresh",
-        "NewX: Disable blur effects",
-        "NewX: Disable video player scrolling",
-        "NewX: Enable quality-of-life feature flags",
-        "NewX: Feature switch overrides",
-        "NewX: Filter For You by topic",
-        "NewX: Filter posts by keyword",
-        "NewX: Gallery profile Photos tab",
-        "NewX: Hide AI-generated posts",
-        "NewX: Hide Discover more",
-        "NewX: Hide Spaces bar",
-        "NewX: Hide Videos for you",
-        "NewX: Hide compose button",
-        "NewX: Hide new posts pill",
-        "NewX: Hide post author actions",
-        "NewX: Hide post reply bar",
-        "NewX: Hide posts by verified account type",
-        "NewX: Hide premium upsell",
-        "NewX: Hide profile Grok button",
-        "NewX: Hide timeline tabs bar",
-        "NewX: Hide who to follow",
-        "NewX: Inline download button",
-        "NewX: Native text selection menu",
-        "NewX: Open canonical URLs",
-        "NewX: Permanent share links",
-        "NewX: Redirect downloads to chosen folder",
-        "NewX: Remove ads",
-        "NewX: Remove share tracking parameters",
-        "NewX: Restore pinned home tab",
-        "NewX: Restore timeline position",
-        "NewX: Set default media tab",
-        "NewX: Set default profile post sorting",
-        "NewX: Set default reply sorting",
-        "NewX: Show poll results",
-        "NewX: Show sensitive media",
-        "NewX: Theme",
-        "NewX: Translator",
-        "NewX: Unlock color customization",
-        "NewX: Unlock downloads",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-22T20:15:51Z"
-    },
     "reddit-morphe-experimental-module-v2026.51.0-arm-v7a.zip": {
       "name": "reddit-morphe-experimental",
       "version": "2026.51.0",
@@ -5668,10 +4744,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -5753,8 +4829,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -5769,10 +4845,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -5855,8 +4931,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -5871,10 +4947,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -5957,8 +5033,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -5973,10 +5049,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6058,8 +5134,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "reddit-morphe-experimental-v2026.52.0-arm-v7a.apk": {
       "name": "reddit-morphe-experimental",
@@ -6074,10 +5150,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -6096,6 +5172,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -6118,7 +5196,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -6136,6 +5213,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -6187,8 +5265,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "reddit-morphe-experimental-module-v2026.52.0-arm64-v8a.zip": {
       "name": "reddit-morphe-experimental",
@@ -6203,10 +5281,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -6225,6 +5303,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -6247,7 +5327,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -6265,6 +5344,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -6316,8 +5396,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "reddit-morphe-experimental-module-v2026.52.0-arm-v7a.zip": {
       "name": "reddit-morphe-experimental",
@@ -6332,10 +5412,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -6354,6 +5434,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -6376,7 +5458,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -6394,6 +5475,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -6445,8 +5527,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "reddit-morphe-experimental-v2026.52.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
@@ -6461,10 +5543,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -6483,6 +5565,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -6505,7 +5589,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -6523,6 +5606,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -6574,8 +5658,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-morphe-experimental-module-v21.51.370-all.zip": {
       "name": "youtube-morphe-experimental",
@@ -6590,10 +5674,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -6618,6 +5702,7 @@
         "Custom branding",
         "Custom font",
         "Custom player overlay opacity",
+        "Customize feed video menu order",
         "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
@@ -6748,8 +5833,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-morphe-experimental-v21.51.370-all.apk": {
       "name": "youtube-morphe-experimental",
@@ -6764,10 +5849,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -6792,6 +5877,7 @@
         "Custom branding",
         "Custom font",
         "Custom player overlay opacity",
+        "Customize feed video menu order",
         "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
@@ -6923,8 +6009,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-morphe-module-v21.40.166-all.zip": {
       "name": "youtube-morphe",
@@ -6939,10 +6025,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -6967,6 +6053,7 @@
         "Custom branding",
         "Custom font",
         "Custom player overlay opacity",
+        "Customize feed video menu order",
         "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
@@ -7097,8 +6184,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-morphe-v21.40.166-all.apk": {
       "name": "youtube-morphe",
@@ -7113,10 +6200,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -7141,6 +6228,7 @@
         "Custom branding",
         "Custom font",
         "Custom player overlay opacity",
+        "Customize feed video menu order",
         "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
@@ -7272,8 +6360,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-music-morphe-v9.40.51-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -7288,10 +6376,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -7374,8 +6462,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-music-morphe-v9.40.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -7390,10 +6478,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -7476,8 +6564,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-music-morphe-module-v9.40.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -7492,10 +6580,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -7577,8 +6665,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "youtube-music-morphe-module-v9.40.51-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -7593,10 +6681,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -7678,8 +6766,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260430",
-      "publishedAt": "2026-12-31T13:04:16Z"
+      "originBuild": "270005",
+      "publishedAt": "2027-01-01T16:45:02Z"
     },
     "twitter-piko-newx-v12.54.3-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
