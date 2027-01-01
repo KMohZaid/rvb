@@ -63,8 +63,8 @@
     "stable_date": "2026-12-26T13:55:58Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.9.0-dev.8",
-    "beta_date": "2026-12-31T11:40:05Z",
+    "beta": "v2.9.0-dev.9",
+    "beta_date": "2027-01-01T15:40:42Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -626,8 +626,8 @@
     "blocked": false,
     "host": "github",
     "repo": "lavinhoque33/revanced-patches",
-    "stable": "v1.77.0",
-    "stable_date": "2026-12-28T08:41:06Z"
+    "stable": "v1.78.0",
+    "stable_date": "2027-01-01T14:24:27Z"
   },
   "liongalahad/nuviotv-morphe-patches": {
     "beta": "v1.0.0-beta.3",
