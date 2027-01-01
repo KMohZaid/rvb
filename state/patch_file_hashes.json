@@ -250,7 +250,10 @@
   },
   "imxeren/mix-patches": {
     "beta": {},
-    "stable": {}
+    "stable": {
+      "shared": "ce74fe8942ab5acd25d2d15e4d807e92",
+      "tv.trakt.trakt": "fa04b0fd0cb0be98010e3bed40a184e7"
+    }
   },
   "ineednotitle/proteus-patches": {
     "beta": {},
