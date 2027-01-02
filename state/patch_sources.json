@@ -243,8 +243,8 @@
     "stable_date": "2026-12-28T01:14:11Z"
   },
   "XBadFellaX/BadFella-Patches": {
-    "beta": "v3.2.1-dev.1",
-    "beta_date": "2026-12-31T00:40:22Z",
+    "beta": "v3.2.2-dev.1",
+    "beta_date": "2027-01-02T05:35:55Z",
     "blocked": false,
     "host": "github",
     "repo": "XBadFellaX/BadFella-Patches",
@@ -293,8 +293,8 @@
     "blocked": false,
     "host": "github",
     "repo": "bearinmindcat/morphe-patches",
-    "stable": "v2.11.1",
-    "stable_date": "2026-12-30T17:32:30Z"
+    "stable": "v2.12.0",
+    "stable_date": "2027-01-02T04:46:32Z"
   },
   "binarymend/morphe-patches": {
     "beta": "v1.3.1-dev.1",
@@ -486,13 +486,13 @@
     "stable_date": "2027-01-01T20:54:29Z"
   },
   "hyzor/hyzor-morphe-patches": {
-    "beta": "v1.30.0-dev.1",
-    "beta_date": "2027-01-02T00:52:29Z",
+    "beta": "v1.30.0-dev.4",
+    "beta_date": "2027-01-02T02:14:12Z",
     "blocked": false,
     "host": "github",
     "repo": "hyzor/hyzor-morphe-patches",
-    "stable": "v1.29.1",
-    "stable_date": "2027-01-01T10:25:56Z"
+    "stable": "v1.30.0",
+    "stable_date": "2027-01-02T02:30:46Z"
   },
   "hyzor/hyzor-morphe-patchess": {
     "beta": "",
@@ -540,8 +540,8 @@
     "stable_date": "2026-09-10T16:33:50Z"
   },
   "jasonwu1994/Gboard-patches": {
-    "beta": "v5.4.0-dev.3",
-    "beta_date": "2026-12-31T05:18:30Z",
+    "beta": "v5.5.0-dev.1",
+    "beta_date": "2027-01-02T04:33:45Z",
     "blocked": false,
     "host": "github",
     "repo": "jasonwu1994/Gboard-patches",
