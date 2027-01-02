@@ -1,6 +1,6 @@
 {
-  "version": "v26.44.06.1006895251 (patches 2.10.9.mpp)",
-  "versionCode": 260412,
+  "version": "v26.44.06.1006895251 (patches 2.12.0.mpp)",
+  "versionCode": 270010,
   "zipUrl": "https://github.com/KMohZaid/rvb/releases/download/stable/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip",
-  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/260412.md"
+  "changelog": "https://raw.githubusercontent.com/KMohZaid/rvb/update/changelogs/270010.md"
 }
