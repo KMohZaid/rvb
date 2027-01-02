@@ -486,8 +486,8 @@
     "stable_date": "2027-01-01T20:54:29Z"
   },
   "hyzor/hyzor-morphe-patches": {
-    "beta": "v1.29.1-dev.1",
-    "beta_date": "2027-01-01T10:07:50Z",
+    "beta": "v1.30.0-dev.1",
+    "beta_date": "2027-01-02T00:52:29Z",
     "blocked": false,
     "host": "github",
     "repo": "hyzor/hyzor-morphe-patches",
