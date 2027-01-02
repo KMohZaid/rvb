@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2027-01-01T16:46:38Z"
+    "publishedAt": "2027-01-02T06:11:50Z"
   },
   "files": {
     "mimo-awtmods-v9.39-arm-v7a.apk": {
@@ -2111,10 +2111,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.4.0-dev.3.mpp"
+        "jasonwu1994/patches-5.5.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0-dev.3"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.5.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2165,8 +2165,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260428",
-      "publishedAt": "2026-12-31T06:21:34Z"
+      "originBuild": "270009",
+      "publishedAt": "2027-01-02T06:11:18Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -2181,10 +2181,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.4.0-dev.3.mpp"
+        "jasonwu1994/patches-5.5.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0-dev.3"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.5.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2234,8 +2234,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260428",
-      "publishedAt": "2026-12-31T06:21:34Z"
+      "originBuild": "270009",
+      "publishedAt": "2027-01-02T06:11:18Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -2250,10 +2250,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.4.0-dev.3.mpp"
+        "jasonwu1994/patches-5.5.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0-dev.3"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.5.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -2303,8 +2303,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260428",
-      "publishedAt": "2026-12-31T06:21:34Z"
+      "originBuild": "270009",
+      "publishedAt": "2027-01-02T06:11:18Z"
     },
     "truecaller-heval99-module-v26.48.7-arm64-v8a.zip": {
       "name": "truecaller-heval99",
